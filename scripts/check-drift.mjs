@@ -3,19 +3,19 @@
 // API), ADR-0002 (the robots.txt posture and the "not re-scraping needlessly" duty this
 // discharges), SPEC-0007 REQ "Offline, Human-Invoked Stats Scrape", issue #534.
 //
-// TIER 1 — ROSTER DRIFT. Seven fetches, about eleven seconds, safe to schedule.
+// TIER 1 — ROSTER DRIFT. Eight fetches, about twelve seconds, safe to schedule.
 //
 // This answers exactly one question: has the wiki's roster changed since our datasets were built?
-// It reads the six category indexes and the hunter gallery, diffs their membership against the
+// It reads the seven category indexes and the hunter gallery, diffs their membership against the
 // committed data, and reports pages added and removed. It does NOT read a single item page.
 //
 // WHY IT IS CAPPED AND WHY THE CAP IS ENFORCED IN CODE
 //
-// ADR-0016 Confirmation 4: "The roster check must issue no more than the 7 documented fetches. A
+// ADR-0016 Confirmation 4: "The roster check must issue no more than the documented fetches. A
 // regression that walks item pages during the cheap tier turns a scheduled job into the spider
 // robots.txt complains about." That file's own preamble asks visitors not to generate exactly that
 // traffic, so the bound is a promise to someone else's infrastructure rather than a performance
-// target. A test asserting 7 would catch it in CI; a counter that throws catches it in production
+// target. A test asserting the count would catch it in CI; a counter that throws catches it in production
 // too, which is where a scheduled job actually runs. Both exist.
 //
 // This is deliberately NOT `scrape-stats.mjs --discover`. Discovery fetches every unmatched page to
@@ -39,7 +39,7 @@
 // USAGE
 //
 //   node scripts/check-drift.mjs              Run the check; exit 1 if the roster moved
-//   node scripts/check-drift.mjs --dry-run    Resolve URLs and check robots.txt, fetch nothing
+//   node scripts/check-drift.mjs --dry-run    Fetch robots.txt and check every URL against it; fetch no page
 //   node scripts/check-drift.mjs --json       Emit the report as JSON instead of a table
 //
 // Exit codes: 0 clean, 1 drift found, 2 the check itself failed (network, robots, rate limit).
@@ -63,11 +63,11 @@ import { CATEGORY_INDEX, KNOWN_TOMBSTONES, parseCategoryMembers } from "./scrape
 import { HUNTERS_DATA_PATH, ROSTER_PATH, parseRoster, portraitSlugFromFile } from "./scrape-hunters.mjs";
 
 /**
- * The documented cost of tier 1: six category indexes plus the hunter gallery.
+ * The documented cost of tier 1: seven category indexes plus the hunter gallery.
  *
- * Derived from CATEGORY_INDEX rather than written as `7`, so that adding a seventh index page makes
+ * Derived from CATEGORY_INDEX rather than written as `8`, so that adding another index page makes
  * the budget move with it instead of turning a correct change into a spurious failure. The ADR's
- * literal "7" is asserted against this in the tests — if the two ever disagree, that is a decision
+ * literal "8" is asserted against this in the tests — if the two ever disagree, that is a decision
  * to re-make rather than a number to update quietly.
  */
 export const TIER1_FETCH_BUDGET = Object.values(CATEGORY_INDEX).reduce((n, pages) => n + pages.length, 0) + 1;
@@ -168,9 +168,14 @@ export async function runRosterCheck(options = {}, deps = {}) {
   } = deps;
 
   // robots.txt is fetched before anything else and is NOT counted against the budget: it is the
-  // permission to make the other seven, and ADR-0016's figure counts the pages the check reads.
+  // permission to make the other fetches, and the budget counts the pages the check reads.
   // Failing closed here is deliberate — a check that cannot read robots.txt does not get to guess.
-  const robotsGroups = deps.robotsGroups ?? (dryRun ? [] : await fetchRobotsTxt(fetchFn, userAgent));
+  //
+  // A dry run fetches it too. SPEC-0007's dry-run scenario says the check SHALL "resolve every URL
+  // and check robots.txt" and issue no PAGE fetch — robots.txt is not a page under that count. An
+  // empty rule set here would make the dry run's robots check vacuous: every URL passes, so the one
+  // thing a dry run exists to prove (that the real run would be permitted) goes unproven.
+  const robotsGroups = deps.robotsGroups ?? (await fetchRobotsTxt(fetchFn, userAgent));
 
   const budgeted = budgetedFetch(fetchFn, TIER1_FETCH_BUDGET);
 
@@ -181,7 +186,7 @@ export async function runRosterCheck(options = {}, deps = {}) {
   targets.push({ kind: "roster", category: "hunters", page: ROSTER_PATH, url: buildItemPageUrl(ROSTER_PATH) });
 
   // Every URL is consented to before any of them is fetched. Checking each as we go would leave a
-  // disallowed seventh page discovered only after six requests had gone out.
+  // disallowed eighth page discovered only after seven requests had gone out.
   for (const { page, url } of targets) {
     if (!isAllowedByRobots(robotsGroups, userAgent, new URL(url).pathname)) {
       throw new RobotsDisallowedError(`robots.txt disallows the tier 1 index ${page} at ${url}`, { url });
@@ -200,7 +205,7 @@ export async function runRosterCheck(options = {}, deps = {}) {
     };
   }
 
-  // --- the six item indexes ------------------------------------------------
+  // --- the seven item indexes ----------------------------------------------
   const membersByCategory = new Map();
   for (const target of targets.filter((t) => t.kind === "category")) {
     await rateLimiter.wait();
@@ -279,7 +284,7 @@ export async function runRosterCheck(options = {}, deps = {}) {
 export function formatRosterReport(report) {
   const lines = [];
   if (report.dryRun) {
-    lines.push(`tier 1 dry run — ${report.urls.length} page(s) would be fetched, none were:`);
+    lines.push(`tier 1 dry run — robots.txt permits all ${report.urls.length} page(s); none were fetched:`);
     for (const url of report.urls) lines.push(`  ${url}`);
     return lines.join("\n");
   }
@@ -357,7 +362,7 @@ async function main() {
   }
   if (options.help) {
     console.log("usage: node scripts/check-drift.mjs [--dry-run] [--json]");
-    console.log("  Tier 1 roster-drift check (ADR-0016). Seven fetches. Exit 1 if the roster moved.");
+    console.log("  Tier 1 roster-drift check (ADR-0016). Eight fetches. Exit 1 if the roster moved.");
     return;
   }
 

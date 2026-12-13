@@ -108,12 +108,38 @@ The same hazard was confirmed during this spec's authoring: `/wiki/Traits/Iron_R
 
 `Pact` exists with zero members and states no axis, so guessing would be endorsed by the cost-0 check rather than caught by it. Recording no class is the direction that fails loudly.
 
+### Throttling is detected on the body, before anything parses it
+
+*(Added 2026-12-13 with ADR-0016 tier 1, #534.)*
+
+**Choice**: `assertNotRateLimited` in `scripts/lib/wiki.mjs` is called at every site that reads a wiki response body — page, category index, gallery and `robots.txt` — and runs before the body is parsed. A `ratelimited` envelope raises `RateLimitedError`; any other API-style `error.code` raises `NetworkFailureError`.
+
+**Rationale**: The wiki answers a throttled request with HTTP 200, so `res.ok` cannot distinguish a rejected page from a real one. Ordering is the whole point: an error envelope has no infobox, no `mw-pages` anchor and no gallery, so a parse-first ordering turns a throttle into a confident claim about the wiki ("this category is empty", "robots.txt has no rules"). The `robots.txt` case is the sharpest, because an empty rule set reads as allow-all.
+
+**Alternatives considered**:
+- *Check status codes and retry on 429*: the wiki never sends 429 for this, which is the defect being designed around.
+- *Validate after parsing* ("a category with zero members is suspicious"): catches the category case only, and only when the real category is non-empty; it says nothing about a single page or `robots.txt`.
+
+### Roster drift is a separate, bounded script rather than a `--discover` mode
+
+*(Added 2026-12-13 with ADR-0016 tier 1, #534.)*
+
+**Choice**: `scripts/check-drift.mjs` reads the `CATEGORY_INDEX` pages and the hunter gallery and nothing else. It wraps `fetch` in a counter whose budget is derived from `CATEGORY_INDEX` (eight as of 2026-12-13) and throws on the first fetch past it. Every URL is checked against `robots.txt` before any is fetched, and a `--dry-run` fetches `robots.txt`, checks every URL against it, and fetches no page.
+
+**Rationale**: `scrape-stats.mjs --discover` answers a richer question by fetching every unmatched page — around 160 requests — which ADR-0016 rules out for anything schedulable. A separate script keeps the cheap tier from inheriting discovery's cost by accident. The bound is enforced in code and not only in a test, because a scheduled job runs where no test is watching. Deriving the budget from `CATEGORY_INDEX` lets a correct index addition move it, while a literal assertion in the tests forces ADR-0016's documented figure to be revisited when that happens — which is how the missing `Category:Traits/Burn` index was caught and the figure corrected from seven to eight. The dry run fetches `robots.txt` because a robots check against an empty rule set passes every URL and proves nothing.
+
+**Alternatives considered**:
+- *A `--tier1` flag on `scrape-stats.mjs`*: shares discovery's code path, which is exactly the path that walks item pages.
+- *Count fetches only in a test*: catches the regression in CI but not in the scheduled run that would actually generate the traffic.
+
+**Known limits**: additions are *candidates*, because the wiki keeps pages for removed items in their original category; `classifyPage` is the follow-up step. Tier 2 — the per-page `wgCurRevisionId` sweep — is not built, so content drift (a price change with no page added or removed) remains undetected. The robots gate compares raw prefixes and the URL builder percent-encodes a namespace colon, so the gate is correct only because the live `robots.txt` lists both spellings; the tests pin that.
+
 ## Architecture
 
 ```mermaid
 flowchart TD
     subgraph wiki["huntshowdown.wiki.gg — human-invoked, rate-limited, robots-respecting"]
-        CAT["Category:Weapons<br/>Category:Tools<br/>Category:Consumables<br/>Category:Traits/Regular<br/>Category:Traits/Scarce<br/>Category:Traits/Event"]
+        CAT["Category:Weapons<br/>Category:Tools<br/>Category:Consumables<br/>Category:Traits/Regular<br/>Category:Traits/Scarce<br/>Category:Traits/Event<br/>Category:Traits/Burn"]
         PAGE["item pages<br/>(infobox + prose + progression table)"]
     end
 
@@ -166,7 +192,7 @@ flowchart TD
 - **A hand-authored `0` cost is indistinguishable from a price nobody supplied** → the bidirectional test in "A Zero Cost Is Evidenced as Unpurchasable" is the whole mitigation, and it is asserted in both directions because the reverse direction is what catches a reclassifying re-scrape leaving a stale price. Residual risk: the test can only run once cost-0 rows exist, so it lands with the roster import rather than ahead of it.
 - **A `$0` build is ambiguous to any UI that reads a low total as "cheap"** → accepted and unmitigated in this spec. "Costs nothing" and "made of things you cannot buy" are different claims, and nothing currently distinguishes them in the totals line.
 - **Two scripts fetch the same page twice when both run** → accepted as a bootstrap cost. Once the revision-driven backend lands, both-payloads-for-one-item is the rare case.
-- **Stat data goes stale between runs with no visible fallback** → unlike a missing image, which falls back to an SVG icon, a stale stat just reads wrong. Provenance capture is what makes staleness detectable at all; nothing in this spec makes it visible in the UI.
+- **Stat data goes stale between runs with no visible fallback** → unlike a missing image, which falls back to an SVG icon, a stale stat just reads wrong. Provenance capture is what makes staleness detectable at all; nothing in this spec makes it visible in the UI. *(2026-12-13: ADR-0016 tier 1, `npm run check:drift`, now detects roster drift — pages added or removed — in eight fetches. Content drift within an existing page still needs tier 2, which is unbuilt.)*
 - **Committing a generated blob adds repo churn** → accepted; it is the same trade ADR-0007 made, and it is what keeps `git diff` able to separate wiki changes from human ones.
 
 ## Migration Plan

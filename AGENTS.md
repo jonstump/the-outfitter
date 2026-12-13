@@ -40,7 +40,7 @@ Run from the repo root.
 | `npm test -w client` | Client vitest only (jsdom) |
 | `npm test -w server` | Server vitest only. Sets `OUTFITTER_DB_FILE` to a throwaway file |
 | `npm run test:scrape` | Scrape-script tests only (`node --test scripts/*.test.mjs`) |
-| `npm run check:drift` | **Tier 1 roster-drift check** (ADR-0016). Eight live wiki fetches, ~12 s. Exits 1 if wiki membership moved. `--dry-run` fetches nothing. The one script here that **does** hit the network — not part of `npm test` |
+| `npm run check:drift` | **Tier 1 roster-drift check** (ADR-0016). Eight live wiki fetches, ~12 s. Exits 1 if wiki membership moved. `--dry-run` fetches only `robots.txt` and checks every URL against it — no page. The one script here that **does** hit the network — not part of `npm test` |
 | `npm run build` | Production client build (`vite build`) |
 | `npm start` | Production server: serves the built client from `client/dist` and the API on `PORT` (default 4100) from **one origin** |
 | `npm run build -w client` | Client build (CI also runs this separately) |

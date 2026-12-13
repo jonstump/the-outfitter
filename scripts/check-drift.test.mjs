@@ -13,6 +13,7 @@ import { describe, it } from "node:test";
 import {
   NetworkFailureError,
   RateLimitedError,
+  RobotsDisallowedError,
   assertNotRateLimited,
   isAllowedByRobots,
   parseRobotsTxt,
@@ -77,7 +78,15 @@ describe("ADR-0016 Confirmation 1: the robots gate covers the access mode", () =
     });
   }
 
-  for (const allowed of ["/wiki/Weapons/Sparks_LRR", "/wiki/Category:Weapons", "/wiki/Hunters"]) {
+  // The spelling production actually sends. buildItemPageUrl encodes each segment, so a namespace
+  // colon reaches the gate as %3A — and the gate compares raw prefixes without decoding. The live
+  // file is safe only because wiki.gg lists both spellings (`/wiki/Special:` AND `/wiki/Special%3A`);
+  // this pins that dependency so a fixture refresh that drops the encoded rule fails here.
+  it("disallows the percent-encoded spelling /wiki/Special%3ARecentChanges", () => {
+    assert.equal(isAllowedByRobots(groups, UA, "/wiki/Special%3ARecentChanges"), false);
+  });
+
+  for (const allowed of ["/wiki/Weapons/Sparks_LRR", "/wiki/Category:Weapons", "/wiki/Category%3AWeapons", "/wiki/Hunters"]) {
     it(`allows ${allowed}`, () => {
       assert.equal(isAllowedByRobots(groups, UA, allowed), true);
     });
@@ -199,12 +208,12 @@ describe("ADR-0016 Confirmation 4: tier 1 is tier 1", () => {
     //
     // Asserted as a literal on purpose. The budget is DERIVED, so this test does not stop anyone
     // adding an index; it stops an index being added without someone noticing that ADR-0016's cost
-    // figure and its Confirmation 4 both need amending. That amendment is owed and not yet made.
+    // figure and its Confirmation 4 both need amending. That amendment was made alongside #534.
     assert.equal(TIER1_FETCH_BUDGET, 8);
     assert.equal(TIER1_FETCH_BUDGET, Object.values(CATEGORY_INDEX).flat().length + 1);
   });
 
-  it("issues exactly 7 fetches and never touches an item page", async () => {
+  it("issues exactly TIER1_FETCH_BUDGET (8) fetches and never touches an item page", async () => {
     const { fetchFn, calls } = fixtureWiki({
       categoryPages: ["Weapons/Sparks LRR"],
       rosterEntries: [{ page: "Hunters/The_Revenant", label: "The Revenant", file: "Hunter_The_Revenant.png" }],
@@ -249,11 +258,37 @@ describe("ADR-0016 Confirmation 4: tier 1 is tier 1", () => {
     assert.throws(() => budgeted("c"), FetchBudgetExceededError);
   });
 
-  it("fetches nothing under --dry-run", async () => {
-    const { fetchFn, calls } = fixtureWiki();
+  it("fetches robots.txt and no page under --dry-run", async () => {
+    // SPEC-0007 scenario "Nothing is fetched under a dry run": the check SHALL resolve every URL and
+    // check robots.txt, and SHALL issue no page fetch. robots.txt is not a page under that count.
+    const calls = [];
+    const fetchFn = async (url) => {
+      calls.push(new URL(String(url)).pathname);
+      return ok(String(url).endsWith("/robots.txt") ? ROBOTS_FIXTURE : "<html></html>");
+    };
     const report = await runRosterCheck({ dryRun: true }, { fetchFn, log: () => {} });
-    assert.equal(calls.length, 0);
+    assert.deepEqual(calls, ["/robots.txt"]);
+    assert.equal(report.fetches, 0);
     assert.equal(report.urls.length, TIER1_FETCH_BUDGET);
+  });
+
+  it("fails a dry run that robots.txt would refuse, rather than passing it vacuously", async () => {
+    // The regression this guards: a dry run that checked URLs against an EMPTY rule set, under which
+    // every URL is allowed and the dry run's robots check proves nothing.
+    // `/wiki/` rather than `/wiki/Category:`: buildItemPageUrl percent-encodes the colon, and the
+    // gate compares raw prefixes, so a rule must be spelled the way the URL is (see Confirmation 1).
+    const fetchFn = async () => ok("User-agent: *\nDisallow: /wiki/\n");
+    await assert.rejects(
+      () => runRosterCheck({ dryRun: true }, { fetchFn, log: () => {} }),
+      (err) => err instanceof RobotsDisallowedError
+    );
+  });
+
+  it("fails a dry run closed when robots.txt is throttled", async () => {
+    await assert.rejects(
+      () => runRosterCheck({ dryRun: true }, { fetchFn: async () => ok(RATE_LIMITED_BODY), log: () => {} }),
+      (err) => err instanceof RateLimitedError
+    );
   });
 
   it("fails closed when the throttled index would otherwise read as an empty category", async () => {

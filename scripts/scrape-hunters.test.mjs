@@ -53,7 +53,10 @@ import {
   scrapeHunterPage,
 } from "./scrape-hunters.mjs";
 
-import { ImageAssetNotFoundError, ItemPageNotFoundError, RateLimiter } from "./lib/wiki.mjs";
+import { ImageAssetNotFoundError, ItemPageNotFoundError, RateLimitedError, RateLimiter } from "./lib/wiki.mjs";
+
+/** ADR-0016's documented throttle: HTTP 200 with a JSON error envelope. */
+const RATE_LIMITED_BODY = JSON.stringify({ error: { code: "ratelimited" } });
 
 /**
  * Real sharp, if it is installed.
@@ -1185,6 +1188,14 @@ describe("scrapeHunterPage", () => {
     );
   });
 
+  it("fails a throttled hunter page as a rate limit, not as a page with no revision (ADR-0016 C2)", async () => {
+    const fetchFn = makeFetch([[/\/wiki\/Hunters\/Bad_Hand$/, () => response(RATE_LIMITED_BODY)], ...DEFAULT_ROUTES]);
+    await assert.rejects(
+      () => scrapeHunterPage({ wikiPath: "Hunters/Bad_Hand" }, pageDeps({ fetchFn, namesOnly: true })),
+      RateLimitedError
+    );
+  });
+
   it("skips re-encoding a portrait already on disk unless forced", async () => {
     const fs = memoryFs();
     fs.files.set("/images/hunters/caitlyn-hammond.avif", Buffer.alloc(10));
@@ -1202,6 +1213,13 @@ describe("runScrape", () => {
     const fetchFn = makeFetch([[/robots\.txt$/, () => response("boom", { status: 500 })]], { calls });
     await assert.rejects(() => runScrape(RUN_OPTS, baseDeps({ fetchFn })), /robots\.txt/);
     assert.deepEqual(calls.filter((u) => /\/wiki\//.test(u)), [], "no wiki page was fetched");
+  });
+
+  it("fails a throttled roster rather than reading it as zero hunters (ADR-0016 C2)", async () => {
+    const calls = [];
+    const fetchFn = makeFetch([[/\/wiki\/Hunters$/, () => response(RATE_LIMITED_BODY)], ...DEFAULT_ROUTES], { calls });
+    await assert.rejects(() => runScrape({ ...RUN_OPTS, namesOnly: true }, baseDeps({ fetchFn })), RateLimitedError);
+    assert.deepEqual(calls.filter((u) => /\/wiki\/Hunters\//.test(u)), [], "no hunter page was fetched");
   });
 
   it("fetches the roster once and each hunter page once", async () => {

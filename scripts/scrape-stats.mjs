@@ -594,10 +594,10 @@ export function buildStatsRecord(result, { now = () => new Date().toISOString() 
  * The name is what hid it: "Purchasable Traits" reads as every trait you can obtain and means the
  * Regular ones. (#231, ADR-0013.)
  *
- * Burn and Catalyst are deliberately absent. Five of the six Burn traits are members of the Scarce
- * or Event indexes and Necromancer is already in the catalog, so Burn adds no page a union of these
- * three would miss; Catalyst is on the functional axis per SPEC-0007 and its five members are
- * already modelled as Regular traits.
+ * Burn is crawled; Catalyst is deliberately absent. Burn was once excluded on the reasoning that its
+ * members were all cross-listed under Scarce or Event — wrong for the two Burn-only pages, and #534's
+ * first live tier-1 run caught it (see the comment on `traits` below). Catalyst is on the functional
+ * axis per SPEC-0007 and its five members are already modelled as Regular traits.
  *
  * Governing: ADR-0013, SPEC-0007 REQ "Roster Coverage Is Reported Against the Wiki's Own Categories"
  */

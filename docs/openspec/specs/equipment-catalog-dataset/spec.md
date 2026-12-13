@@ -148,11 +148,11 @@ SHALL be enforced at runtime and not only in tests, because a scheduled job is e
 regression would otherwise run unobserved against someone else's infrastructure. `robots.txt` is
 fetched in addition and is not counted against the bound; it is the permission to make the others.
 
-> **ADR-0016 documents this bound as seven, and that figure is stale rather than wrong-in-spirit.**
+> **ADR-0016 originally documented this bound as seven; it was amended to eight on 2026-12-13.**
 > Its 2026-08-12 survey counted a `CATEGORY_INDEX` that was missing `Category:Traits/Burn`, so the
 > cost figure inherited the index's own gap. The decision — crawl the category indexes and the
-> gallery, and nothing else — is unchanged. ADR-0016's cost figure and its Confirmation 4 both owe a
-> one-line amendment.
+> gallery, and nothing else — is unchanged, and ADR-0016's cost figure, diagram and Confirmation 4 now
+> read eight.
 
 The trait indexes SHALL include **Burn**. Six of the eight Burn pages are cross-listed under Scarce
 or Event, so omitting the index is silent for those six and wrong in both directions for the two that
@@ -164,7 +164,10 @@ fail closed when `robots.txt` cannot be read. A test SHALL assert, against a com
 live `robots.txt`, that the gate returns false for `/api.php`, `/api.php?action=query`, `/rest.php`
 and `/wiki/Special:RecentChanges`, and true for `/wiki/{Page}` and `/wiki/Category:{Name}` — the
 MediaWiki API is disallowed by the source, and this is the test that catches that before a design is
-built on top of it.
+built on top of it. Because the page-URL builder percent-encodes a namespace colon and the gate
+compares raw prefixes, the test SHALL also assert the encoded spelling the scripts actually send
+(`/wiki/Special%3ARecentChanges` disallowed, `/wiki/Category%3A{Name}` allowed); the live file is
+safe only because it lists both spellings.
 
 Pages recorded in `KNOWN_TOMBSTONES` SHALL be suppressed from *added* but not from *removed*: a page
 this project has already decided not to carry is not news when the wiki still lists it, whereas its
@@ -176,7 +179,8 @@ reports hunters we already carry as both added and removed.
 
 Tier 1 detects roster changes only. A price that moved with no page added or removed is invisible to
 it, and that is the documented trade-off for the robots.txt constraint rather than a defect — tier 2
-(the per-page revision sweep, below) is what detects content drift.
+(the per-page revision sweep ADR-0016 decides, which is not yet specified here — see the
+implementation-status note below) is what detects content drift.
 
 #### Scenario: The check spends exactly its budget and touches no item page
 
@@ -447,7 +451,7 @@ Purchasability SHALL be recorded three ways, not two: purchasable, stated-unpurc
 
 The run summary SHALL state coverage against the wiki's own category indexes — the wiki's membership counts against the catalog's row counts, per catalog category.
 
-A catalog category MAY map to more than one wiki index, and traits SHALL map to every index that enumerates an in-scope rarity: `Category:Traits/Regular`, `Category:Traits/Scarce` and `Category:Traits/Event`. A single index per category SHALL NOT be relied on where several exist.
+A catalog category MAY map to more than one wiki index, and traits SHALL map to every index that enumerates an in-scope rarity: `Category:Traits/Regular`, `Category:Traits/Scarce`, `Category:Traits/Event` and `Category:Traits/Burn` *(Burn added 2026-12-13 — see REQ "Roster Drift Is Detected by a Bounded, Schedulable Check" for why its omission was silent)*. A single index per category SHALL NOT be relied on where several exist.
 
 > **Amended 2026-08-12 per ADR-0013.** This requirement previously named `Category:Purchasable_Traits` as the trait index. That page is a **redirect to `Category:Traits/Regular`**, so a crawl of it enumerates the Regular traits and nothing else, while reporting a coverage figure that looks complete. Fourteen Scarce, eighteen Event, six Burn and five Catalyst members sat outside the frame, and a Scarce trait could therefore not appear as missing, as unpurchasable, or as a tombstone. The redirect is why the gap survived review: the name reads as "every trait you can obtain" and means "the Regular ones".
 

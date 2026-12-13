@@ -103,6 +103,7 @@ import {
   RobotsDisallowedError,
   ScrapeError,
   USER_AGENT,
+  assertNotRateLimited,
   WIKI_ORIGIN,
   decodeEntities,
   fetchRobotsTxt,
@@ -1022,6 +1023,10 @@ export async function scrapeHunterPage(target, deps) {
   }
 
   const html = await pageRes.text();
+  // Governing: ADR-0016 Confirmation 2, SPEC-0007 REQ "Throttling Is Detected on Content, Not
+  // Status". A throttled page answers HTTP 200 with an error envelope, which would parse below as a
+  // hunter page with no revision and no prose rather than failing.
+  assertNotRateLimited(html, { item: wikiPath, url: pageUrl });
 
   // Canonical identity, not the URL we asked for: roster links are frequently redirects.
   const canonicalPage = readRlconf(html, "wgPageName") || wikiPath;
@@ -1223,7 +1228,11 @@ export async function runScrape(options = {}, deps = {}) {
   if (!rosterRes.ok) {
     throw new NetworkFailureError(`failed to fetch roster: HTTP ${rosterRes.status} at ${rosterUrl}`, { url: rosterUrl });
   }
-  const rosterEntries = parseRoster(await rosterRes.text());
+  const rosterHtml = await rosterRes.text();
+  // Governing: ADR-0016 Confirmation 2. Checked before parseRoster, which would read a throttled
+  // gallery as a roster with zero hunters.
+  assertNotRateLimited(rosterHtml, { url: rosterUrl });
+  const rosterEntries = parseRoster(rosterHtml);
 
   const labelsByFile = new Map();
   for (const entry of rosterEntries) {
