@@ -19,6 +19,7 @@ import { readFile, readdir } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 
+import { RateLimitedError } from "./lib/wiki.mjs";
 import {
   CATEGORIES,
   InfoboxFieldNotFoundError,
@@ -367,6 +368,27 @@ test("scrapeItemStats: a body-read failure is a NetworkFailureError carrying the
   assert.match(err.url, /Weapons\/Ranger_73$/);
   assert.match(err.message, /terminated/);
   assert.equal(err.cause.name, "TypeError");
+});
+
+test("runStatsScrape: a throttled page ends the run rather than failing one item and continuing (ADR-0016 C2)", async () => {
+  const pageCalls = [];
+  await assert.rejects(
+    () =>
+      runStatsScrape(
+        { categories: ["traits"], delayMs: 0 },
+        {
+          fetchFn: fakeFetch(null, {
+            onPage: (url) => {
+              pageCalls.push(url);
+              return okResponse(JSON.stringify({ error: { code: "ratelimited" } }));
+            },
+          }),
+          log: () => {},
+        }
+      ),
+    RateLimitedError
+  );
+  assert.equal(pageCalls.length, 1, "no further page was requested after the throttle");
 });
 
 test("runStatsScrape: a body-read failure records the url, not an unclassified error", async () => {
@@ -1891,6 +1913,24 @@ test("runDiscovery: classifies unmatched members and never proposes a tombstone 
   assert.deepEqual(tools.missing.map((m) => m.page), ["Tools/Brand New Thing"]);
 });
 
+test("runDiscovery: a throttled classification page ends the run, not recorded as unreadable (ADR-0016 C2)", async () => {
+  // SPEC-0007 REQ "Throttling Is Detected on Content, Not Status": an error envelope SHALL fail the
+  // run loudly. The per-page catch used to turn the RateLimitedError into `state: "unreadable"` and
+  // keep crawling every remaining unmatched page against a wiki that was already refusing us.
+  const members = ["Tools/First New Thing", "Tools/Second New Thing", "Tools/Third New Thing"];
+  const pageCalls = [];
+  const fetchFn = async (url) => {
+    if (decodeURIComponent(url).includes("Category:Tools")) return okResponse(categoryPage(members));
+    pageCalls.push(url);
+    return okResponse(JSON.stringify({ error: { code: "ratelimited" } }));
+  };
+  await assert.rejects(
+    () => runDiscovery({ categories: ["tools"], delayMs: 0 }, { fetchFn, robotsGroups: allowAll, rateLimiter: noWait, log: () => {} }),
+    RateLimitedError
+  );
+  assert.equal(pageCalls.length, 1, "the crawl stopped at the first throttled page");
+});
+
 test("runDiscovery: a page with no price field is unresolved, not proposed as missing", async () => {
   // `purchasable` was two-valued, so "the page says its price is Scarce" (a determination the wiki
   // made) and "no Price or Cost field was found at all" (no evidence either way) both produced
@@ -1915,12 +1955,19 @@ test("runDiscovery: a page with no price field is unresolved, not proposed as mi
 test("CATEGORY_INDEX: traits are enumerated by every in-scope rarity index, not one redirect", () => {
   // A regression guard with a specific target. `Category:Purchasable_Traits` is a REDIRECT to
   // `Category:Traits/Regular`, so crawling it returned 58 members and a coverage figure that read as
-  // complete while 14 Scarce and 18 Event traits were never enumerated. Naming the three indexes here
+  // complete while 14 Scarce and 18 Event traits were never enumerated. Naming the indexes here
   // means reverting to the redirect fails a test rather than quietly shrinking the roster. (#231)
+  //
+  // FOUR since #534, not three. This test pinned three and passed for a month while the list was
+  // still incomplete: `Category:Traits/Burn` was never crawled, which is the same class of defect
+  // #231 fixed, one index further on. Worth keeping in view — the list was pinned as complete twice
+  // and was wrong both times, so a passing assertion here is evidence about regressions and not a
+  // proof that the wiki has no other trait index.
   assert.deepEqual(CATEGORY_INDEX.traits, [
     "Category:Traits/Regular",
     "Category:Traits/Scarce",
     "Category:Traits/Event",
+    "Category:Traits/Burn",
   ]);
   for (const [category, indexes] of Object.entries(CATEGORY_INDEX)) {
     assert.ok(Array.isArray(indexes) && indexes.length > 0, `${category} maps to a non-empty list`);
@@ -2092,15 +2139,16 @@ test("runDiscovery: --dry-run resolves the indexes it would crawl and fetches no
 });
 
 test("runDiscovery: --dry-run names every index a multi-index category would crawl", async () => {
-  // Traits map to three indexes. Reporting only the first would make the cheap mode the one that
-  // hides the very thing #231 fixed.
+  // Traits map to four indexes (Regular, Scarce, Event, Burn). Reporting only the first would make
+  // the cheap mode the one that hides the very thing #231 fixed.
   const report = await runDiscovery(
     { categories: ["traits"], delayMs: 0, dryRun: true },
     { fetchFn: async () => okResponse(""), robotsGroups: allowAll, rateLimiter: noWait, log: () => {} }
   );
-  assert.equal(report.traits.indexUrls.length, 3);
+  // Derived, so adding an index cannot leave this asserting the old count.
+  assert.equal(report.traits.indexUrls.length, CATEGORY_INDEX.traits.length);
   const out = formatCoverage(report);
-  for (const name of ["Traits/Regular", "Traits/Scarce", "Traits/Event"]) {
+  for (const name of ["Traits/Regular", "Traits/Scarce", "Traits/Event", "Traits/Burn"]) {
     assert.ok(out.includes(name), `${name} is named in the dry-run output`);
   }
 });

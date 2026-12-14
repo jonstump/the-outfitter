@@ -21,12 +21,24 @@ extends: [ADR-0002, ADR-0005]
 > without drift detection the dataset simply rots again and the next audit re-discovers the same class of
 > findings by hand.
 >
-> **State: the inputs exist, the detection does not.** `sourceRevision` is recorded per row (already
-> required by SPEC-0007 REQ "Provenance Is Recorded and Ids Are Never Wiki-Derived"), and
-> `wgCurRevisionId` and `CATEGORY_INDEX` are both parsed in `scripts/scrape-stats.mjs`. What is missing
-> is the comparison that uses them: no tier-1 membership diff, no tier-2 revision sweep, and no scheduled
-> job — `.github/workflows/ci.yml` fires on push and pull request only, with no `schedule:` trigger. The
-> expensive groundwork is done and the cheap part on top of it was never written.
+> **State (updated 2026-12-13, #534): tier 1 is built; tier 2 and the schedule are not.**
+> `scripts/check-drift.mjs` (`npm run check:drift`) is the tier-1 membership diff, with its fetch bound
+> enforced at runtime, and `assertNotRateLimited` in `scripts/lib/wiki.mjs` is Confirmation 2's guard at
+> every body-read site. Confirmations 1, 2, 4 and 5 are asserted in `scripts/check-drift.test.mjs`. Still
+> missing: the tier-2 revision sweep (so Confirmation 3 has nothing to assert against yet), and the weekly
+> trigger — `.github/workflows/ci.yml` still fires on push and pull request only, with no `schedule:`.
+> SPEC-0007 REQs "Throttling Is Detected on Content, Not Status" and "Roster Drift Is Detected by a
+> Bounded, Schedulable Check" now carry this decision. *(This paragraph previously read "the inputs
+> exist, the detection does not", which was true until #534.)*
+>
+> **Amended 2026-12-13 — tier 1 costs eight fetches, not seven.** The 2026-08-12 survey behind every
+> "7" in this ADR counted a `CATEGORY_INDEX` that was missing `Category:Traits/Burn`. Two Burn traits
+> are listed under no other trait index, so the omission was silent in both directions: #534's first
+> live run reported Necromancer (Burn-only, carried) as removed from the wiki, and never surfaced
+> Chupacabra (Burn-only, not carried). The decision is unchanged — crawl the category indexes and the
+> hunter gallery and nothing else — and the figures below are corrected to **seven item indexes + the
+> gallery = 8**. The bound is derived from `CATEGORY_INDEX` in code and asserted against this figure as
+> a literal in the tests, so the next index added fails a test until this paragraph is revisited.
 >
 > **No new spec.** SPEC-0007 already owns the scrape — REQ "Offline, Human-Invoked Stats Scrape" and the
 > provenance requirement that mandates the very revision identifier tier 2 compares against. This extends
@@ -83,8 +95,8 @@ So: what change detection is possible using only allowed paths, and who is allow
   everything downstream: regenerating 3 rows instead of 498, a reviewable diff instead of an
   unreadable one, and skipping the image tier (5.45 MB across 498 assets) for unchanged items.
 * **There is exactly one cheap allowed signal, and it answers a different question.** The category
-  index pages are allowed (`/wiki/Category:Weapons` → `ALLOWED`). Six of them cover items
-  (`CATEGORY_INDEX`) and one gallery page covers hunters, so **7 fetches** detect *roster* drift —
+  index pages are allowed (`/wiki/Category:Weapons` → `ALLOWED`). Seven of them cover items
+  (`CATEGORY_INDEX`) and one gallery page covers hunters, so **8 fetches** detect *roster* drift —
   pages added or removed — without touching the other 491. `--discover` already does this.
 * **A and B both multiply the payload.** ADR-0014's per-weapon ammo means reading every weapon page
   for its `== Ammo Types ==` section; the 89 variant rows already tripled the weapon count. The
@@ -107,10 +119,10 @@ So: what change detection is possible using only allowed paths, and who is allow
 
 Chosen option: **two-tier detection over allowed HTML paths.**
 
-* **Tier 1 — roster drift. 7 fetches, may be scheduled.** Re-crawl the six `CATEGORY_INDEX` pages
+* **Tier 1 — roster drift. 8 fetches, may be scheduled.** Re-crawl the seven `CATEGORY_INDEX` pages
   and the `/wiki/Hunters` gallery, and diff the membership against the committed datasets. This
   detects added and removed pages — new weapons, new variants, new hunters, tombstones — which is the
-  drift a game update produces most often. At the governed 1500 ms delay this is about **11 seconds**
+  drift a game update produces most often. At the governed 1500 ms delay this is about **12 seconds**
   of traffic, which is proportionate to run on a schedule.
 * **Tier 2 — content drift. 498 fetches, human-invoked.** Fetch each page already in the datasets,
   read `wgCurRevisionId`, and compare to the stored `sourceRevision`. Regenerate and commit **only
@@ -161,7 +173,7 @@ and quietly adopted on the strength of how much better it is.
   removed is invisible until someone runs tier 2 — and price changes are exactly what a balance patch
   produces.
 * Neutral, because a scheduled tier 1 makes this project a periodic automated visitor to the wiki for
-  the first time. ADR-0002 permits it explicitly, the volume is seven requests, and the user agent
+  the first time. ADR-0002 permits it explicitly, the volume is eight requests, and the user agent
   already identifies the project and a contact address — but the character of the relationship
   changes from "one-time" to "recurring", and that is worth having stated.
 
@@ -187,7 +199,7 @@ client" needs.
 3. **The watermark comparison is asserted in both directions**: a page whose `wgCurRevisionId` equals
    the stored `sourceRevision` must be skipped, and one that differs must be regenerated. A run that
    regenerates everything is a failure of this decision even though its output is correct.
-4. **Tier 1 is asserted to be tier 1.** The roster check must issue no more than the 7 documented
+4. **Tier 1 is asserted to be tier 1.** The roster check must issue no more than the 8 documented
    fetches. A regression that walks item pages during the cheap tier turns a scheduled job into the
    spider `robots.txt` complains about.
 5. `npm test` covers 1–4 offline against fixtures, consistent with ADR-0005's posture that the app and
@@ -268,7 +280,7 @@ graph TD
     RB -->|"Disallow: /api.php, /rest.php,<br/>/*?action=, /wiki/Special:"| BLOCKED["MediaWiki API<br/>10 requests, ~15s<br/>measured and NOT USED"]
     RB -->|"Allow: /wiki/*"| OK["allowed HTML paths"]
 
-    OK --> T1["TIER 1 — roster drift<br/>6 CATEGORY_INDEX pages<br/>+ /wiki/Hunters<br/>= 7 fetches, ~11s"]
+    OK --> T1["TIER 1 — roster drift<br/>7 CATEGORY_INDEX pages<br/>+ /wiki/Hunters<br/>= 8 fetches, ~12s"]
     OK --> T2["TIER 2 — content drift<br/>498 pages, read wgCurRevisionId<br/>= ~12.5 min"]
 
     T1 -->|"may be SCHEDULED<br/>(weekly)"| DIFF1{"membership<br/>differs?"}
@@ -305,7 +317,7 @@ graph TD
   "periodic, on-demand" download and its duty of "not re-scraping needlessly"; the clause that
   constrains it is "MUST respect `robots.txt`".
 * **The hunter roster is in scope on identical terms.** All 242 `hunters.json` entries carry
-  `sourceRevision`, so the 498 figure is 256 items plus 242 hunters and tier 1's seventh fetch is the
+  `sourceRevision`, so the 498 figure is 256 items plus 242 hunters and tier 1's eighth fetch is the
   `/wiki/Hunters` gallery. ADR-0007 scoped that dataset; nothing here changes its shape.
 * **What the API experiment measured, kept as a record of the road not taken.** 50 titles per request
   (the limit is stated by the API itself — asking for 60 returns
@@ -328,7 +340,7 @@ graph TD
   `robots.txt` changes its disallow list. Either makes tier 2 a scheduled 10-request check and this
   decision's two Bad consequences largely disappear. `robots.txt` is dated "Last updated: 30/05/2025"
   in the file itself, so it is not static.
-* **Provenance.** The robots findings, the 498/7 fetch counts and the full-dataset watermark
+* **Provenance.** The robots findings, the 498/7 fetch counts (7 then; 8 per the 2026-12-13 amendment above) and the full-dataset watermark
   verification come from a pass over the live wiki on 2026-08-12, recorded in
   `docs/reports/suggested-adrs.md` § 4 and § G, which arrives on `main` with **#266**. That report's
   § 4 recommends the API and is **corrected by this ADR** — the first of its findings to be overturned

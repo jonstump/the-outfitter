@@ -61,10 +61,12 @@ import {
   ItemPageNotFoundError,
   KNOWN_CATALOG_DUPLICATES,
   NetworkFailureError,
+  RateLimitedError,
   RateLimiter,
   RobotsDisallowedError,
   ScrapeError,
   USER_AGENT,
+  assertNotRateLimited,
   buildItemPageUrl,
   collectCatalogItems,
   fetchRobotsTxt,
@@ -274,6 +276,10 @@ export async function scrapeItem(target, deps) {
   }
 
   const html = await pageRes.text();
+  // Governing: ADR-0016 Confirmation 2. extractImageUrl finds no <img> in an error envelope, so an
+  // unguarded throttled response raises ImageAssetNotFoundError — which reads as "this page has no
+  // usable art", a claim about the wiki's content made from a response that carried none.
+  assertNotRateLimited(html, { item, url: pageUrl });
   const rawImageUrl = extractImageUrl(html);
   if (!rawImageUrl) {
     throw new ImageAssetNotFoundError(`image asset not found on page for "${item}" at ${pageUrl}`, {
@@ -388,6 +394,13 @@ export async function runScrape(options, deps) {
         ...(result.path ? { path: result.path } : {}),
       });
     } catch (err) {
+      // Governing: SPEC-0007 REQ "Throttling Is Detected on Content, Not Status", ADR-0016
+      // Confirmation 2. A throttle is run-level, not per-item: every later request would be refused
+      // too, so continuing only adds traffic the wiki has already asked us to stop sending.
+      if (err instanceof RateLimitedError) {
+        log({ level: "error", event: "rate-limited", item: target.name, url: err.url, reason: err.message });
+        throw err;
+      }
       recordResult(summary, {
         status: "failed",
         category: target.category,

@@ -104,6 +104,8 @@ import {
   KNOWN_CATALOG_DUPLICATES,
   NetworkFailureError,
   RateLimiter,
+  RateLimitedError,
+  assertNotRateLimited,
   RobotsDisallowedError,
   ScrapeError,
   USER_AGENT,
@@ -458,6 +460,11 @@ export async function scrapeItemStats(target, deps) {
     );
   }
 
+  // Governing: ADR-0016 Confirmation 2. Before extractInfoboxes, deliberately: a throttled response
+  // is valid JSON with no infobox in it, so parsing first reports InfoboxNotFoundError — a real and
+  // much more plausible-looking failure that sends the reader after the page instead of the pacing.
+  assertNotRateLimited(html, { item, url: pageUrl });
+
   const infoboxes = extractInfoboxes(html);
   if (infoboxes.length === 0) {
     throw new InfoboxNotFoundError(`no infobox on page for "${item}" at ${pageUrl}`, { item, url: pageUrl });
@@ -588,17 +595,28 @@ export function buildStatsRecord(result, { now = () => new Date().toISOString() 
  * The name is what hid it: "Purchasable Traits" reads as every trait you can obtain and means the
  * Regular ones. (#231, ADR-0013.)
  *
- * Burn and Catalyst are deliberately absent. Five of the six Burn traits are members of the Scarce
- * or Event indexes and Necromancer is already in the catalog, so Burn adds no page a union of these
- * three would miss; Catalyst is on the functional axis per SPEC-0007 and its five members are
- * already modelled as Regular traits.
+ * Burn is crawled; Catalyst is deliberately absent. Burn was once excluded on the reasoning that its
+ * members were all cross-listed under Scarce or Event — wrong for the two Burn-only pages, and #534's
+ * first live tier-1 run caught it (see the comment on `traits` below). Catalyst is on the functional
+ * axis per SPEC-0007 and its five members are already modelled as Regular traits.
  *
  * Governing: ADR-0013, SPEC-0007 REQ "Roster Coverage Is Reported Against the Wiki's Own Categories"
  */
 export const CATEGORY_INDEX = {
   weapons: ["Category:Weapons"],
   tools: ["Category:Tools"],
-  traits: ["Category:Traits/Regular", "Category:Traits/Scarce", "Category:Traits/Event"],
+  // FOUR trait indexes, not three. Burn was missing until #534's first live tier-1 run, and its
+  // absence was silent in both directions: Necromancer (Burn-only, and in our catalog) was reported
+  // as REMOVED FROM THE WIKI when it is simply categorised somewhere we never looked, and Chupacabra
+  // (Burn-only, and NOT in our catalog) was never surfaced at all. Six of the eight Burn pages are
+  // cross-listed under Scarce or Event, which is exactly why the gap went unnoticed for so long —
+  // only the two that are Burn-only ever expose it.
+  traits: [
+    "Category:Traits/Regular",
+    "Category:Traits/Scarce",
+    "Category:Traits/Event",
+    "Category:Traits/Burn",
+  ],
   consumables: ["Category:Consumables"],
 };
 
@@ -1592,7 +1610,12 @@ export async function runDiscovery(options, deps) {
         throw new NetworkFailureError(`failed to fetch ${page}: HTTP ${res.status} at ${url}`, { url });
       }
       // eslint-disable-next-line no-await-in-loop
-      const listed = parseCategoryMembers(await res.text());
+      const indexHtml = await res.text();
+      // Governing: ADR-0016 Confirmation 2. parseCategoryMembers returns [] for anything without an
+      // "mw-pages" anchor, so an unguarded throttled index reads as a category that lost every
+      // member — drift that looks like the wiki deleting a whole weapon class.
+      assertNotRateLimited(indexHtml, { url });
+      const listed = parseCategoryMembers(indexHtml);
       for (const member of listed) {
         const key = norm(member);
         // Which indexes listed a page is recorded rather than discarded: it is the difference between
@@ -1635,6 +1658,10 @@ export async function runDiscovery(options, deps) {
             const pageRes = await fetchFn(url, { headers: { "User-Agent": userAgent } });
             if (pageRes.ok) {
               const html = await pageRes.text();
+              // Governing: ADR-0016 Confirmation 2. classifyPage scans prose for removal language,
+              // and an error envelope contains none — so a throttled page classifies as "live" and
+              // the run reports a confident verdict it never read a page to reach.
+              assertNotRateLimited(html, { item: page, url });
               classification = classifyPage(html, { page: page.replace(/ /g, "_") });
               // The page is already in hand, so purchasability costs nothing extra — and it is what
               // separates "the catalog is missing this" from "the catalog excludes this on purpose".
@@ -1660,6 +1687,15 @@ export async function runDiscovery(options, deps) {
               classification = { state: "unreadable", reason: `HTTP ${pageRes.status}`, evidence: null };
             }
           } catch (err) {
+            // A throttle is the exception to the per-page posture below. Governing: SPEC-0007 REQ
+            // "Throttling Is Detected on Content, Not Status" (an error envelope SHALL fail the run
+            // loudly) and ADR-0016 Confirmation 2. Recording it as "unreadable" and moving on would
+            // keep requesting ~160 pages from a wiki that is already refusing us — the 136-of-147
+            // run ADR-0016 records — and the report would still read as a finished crawl.
+            if (err instanceof RateLimitedError) {
+              log({ level: "error", event: "rate-limited", page, url, reason: err.message });
+              throw err;
+            }
             // Per-page, matching runStatsScrape's own posture: one page's transport failure must not
             // end a ~160-page crawl the way an uncaught throw here did.
             classification = { state: "unreadable", reason: err.message, evidence: null };
@@ -2248,6 +2284,13 @@ export async function runStatsScrape(options, deps) {
       });
       if (result.renamed) renames.push({ id: target.id, ...result.renamed, url: result.url });
     } catch (err) {
+      // Governing: SPEC-0007 REQ "Throttling Is Detected on Content, Not Status", ADR-0016
+      // Confirmation 2. A throttle is run-level, not per-item: every later request would be refused
+      // too, so continuing only adds traffic the wiki has already asked us to stop sending.
+      if (err instanceof RateLimitedError) {
+        log({ level: "error", event: "rate-limited", item: target.name, url: err.url, reason: err.message });
+        throw err;
+      }
       recordResult(summary, {
         status: "failed",
         category: target.category,

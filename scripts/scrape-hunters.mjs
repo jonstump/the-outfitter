@@ -99,10 +99,12 @@ import {
   ImageAssetNotFoundError,
   ItemPageNotFoundError,
   NetworkFailureError,
+  RateLimitedError,
   RateLimiter,
   RobotsDisallowedError,
   ScrapeError,
   USER_AGENT,
+  assertNotRateLimited,
   WIKI_ORIGIN,
   decodeEntities,
   fetchRobotsTxt,
@@ -301,7 +303,10 @@ export function parseRoster(html) {
     const img = box.match(/<img[^>]+src="\/images\/thumb\/([^/"]+)\//) || box.match(/<img[^>]+src="\/images\/([^/"?]+)/);
     const file = img ? decodeURIComponent(img[1]) : null;
 
-    const key = `${wikiPath} ${label}`;
+    // The separator is a NUL, written as an escape rather than as a raw byte: a literal NUL in
+    // the source makes grep classify this whole file as binary, which silently hides it from
+    // every grep-driven tool including /sdd:audit (#531). The runtime value is unchanged.
+    const key = `${wikiPath}\u0000${label}`;
     if (seen.has(key)) continue;
     seen.add(key);
 
@@ -1019,6 +1024,10 @@ export async function scrapeHunterPage(target, deps) {
   }
 
   const html = await pageRes.text();
+  // Governing: ADR-0016 Confirmation 2, SPEC-0007 REQ "Throttling Is Detected on Content, Not
+  // Status". A throttled page answers HTTP 200 with an error envelope, which would parse below as a
+  // hunter page with no revision and no prose rather than failing.
+  assertNotRateLimited(html, { item: wikiPath, url: pageUrl });
 
   // Canonical identity, not the URL we asked for: roster links are frequently redirects.
   const canonicalPage = readRlconf(html, "wgPageName") || wikiPath;
@@ -1220,7 +1229,11 @@ export async function runScrape(options = {}, deps = {}) {
   if (!rosterRes.ok) {
     throw new NetworkFailureError(`failed to fetch roster: HTTP ${rosterRes.status} at ${rosterUrl}`, { url: rosterUrl });
   }
-  const rosterEntries = parseRoster(await rosterRes.text());
+  const rosterHtml = await rosterRes.text();
+  // Governing: ADR-0016 Confirmation 2. Checked before parseRoster, which would read a throttled
+  // gallery as a roster with zero hunters.
+  assertNotRateLimited(rosterHtml, { url: rosterUrl });
+  const rosterEntries = parseRoster(rosterHtml);
 
   const labelsByFile = new Map();
   for (const entry of rosterEntries) {
@@ -1335,6 +1348,13 @@ export async function runScrape(options = {}, deps = {}) {
       // write more of exactly the thing the budget forbids.
       if (err instanceof BudgetExceededError && /total ceiling/.test(err.message)) {
         log({ level: "error", event: "total-budget-exceeded", reason: err.message });
+        throw err;
+      }
+      // Likewise a throttle. Governing: SPEC-0007 REQ "Throttling Is Detected on Content, Not
+      // Status", ADR-0016 Confirmation 2 — every later page would be refused too, so continuing
+      // only adds traffic the wiki has already asked us to stop sending.
+      if (err instanceof RateLimitedError) {
+        log({ level: "error", event: "rate-limited", hunter: wikiPath, url: err.url, reason: err.message });
         throw err;
       }
       recordResult(summary, {
