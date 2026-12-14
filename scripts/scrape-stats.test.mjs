@@ -50,6 +50,8 @@ import {
   CATEGORY_INDEX,
   classifyPage,
   dualWieldFrom,
+  DUAL_WIELD_ATTESTED,
+  resolveDualWield,
   classifyPageFetchError,
   createSummary,
   extractInfoboxTitle,
@@ -1611,9 +1613,9 @@ test("parseDescription: the table of contents is not a section boundary", () => 
 });
 
 test("parseDescription: several lead paragraphs are kept, newline-joined", () => {
-  // Necromancer's shape, and not only Necromancer's: 9 of the 58 traits carry a second paragraph,
+  // Necromancer's shape, and not only Necromancer's: 12 of the 58 traits carry a second paragraph,
   // each a conditional rule (`SOLO:`, `CATALYST:`, `SOLO CATALYST:`) that replaces the base effect
-  // rather than restating it. Collapsing to the first paragraph would drop a mechanic from nine
+  // rather than restating it. Collapsing to the first paragraph would drop a mechanic from twelve
   // of them.
   const html = TRAIT_PAGE_SHAPE(
     "<p>Using Dark Sight, revive a downed teammate from a distance. (25m)</p>" +
@@ -2377,6 +2379,46 @@ test("buildStatsRecord: carries dualWield beside the description it was lifted f
   assert.equal(buildStatsRecord({ ...base, description: "Can be dual wielded." }, { now: () => "t" }).dualWield, true);
   assert.equal(buildStatsRecord({ ...base, description: "A rifle." }, { now: () => "t" }).dualWield, false);
   assert.equal(buildStatsRecord(base, { now: () => "t" }).dualWield, null, "no description, no verdict");
+});
+
+// Governing: SPEC-0007 REQ "Budget-Affecting Attributes Are Stored, Never Inferred". The Lancaster
+// pages are silent on pairing; the owner confirmed in-game that both pair (2026-12-14).
+test("buildStatsRecord: an owner-attested dualWield wins over a silent page, and only for its id", () => {
+  const base = {
+    item: "X", canonicalTitle: "X", url: "u", revision: "1", infoboxCount: 1,
+    selection: { index: 0, method: "canonical-title", title: "X" }, fields: {},
+    description: "A break-action pistol.",
+  };
+  assert.equal(buildStatsRecord({ ...base, id: "lancaster" }, { now: () => "t" }).dualWield, true);
+  assert.equal(buildStatsRecord({ ...base, id: "lancaster-cleaver" }, { now: () => "t" }).dualWield, true);
+  assert.equal(buildStatsRecord({ ...base, id: "some-other-pistol" }, { now: () => "t" }).dualWield, false);
+  assert.equal(resolveDualWield(undefined, "Can be dual wielded."), true, "no id still reads the page");
+  // An attestation fills a read-and-silent page, never an unread one: no description stays null.
+  assert.equal(resolveDualWield("lancaster", null), null, "nothing read stays unresolved, attested or not");
+  assert.equal(resolveDualWield("lancaster", ""), null);
+});
+
+test("DUAL_WIELD_ATTESTED: every entry is a catalog pistol the wiki still does not state", async () => {
+  const { WEAPONS } = await import("../client/src/data/catalog.js");
+  const { readFileSync } = await import("node:fs");
+  const stats = JSON.parse(readFileSync(new URL("../client/src/data/itemStats.json", import.meta.url), "utf8"));
+  const records = stats.items ?? stats;
+  for (const [id, entry] of Object.entries(DUAL_WIELD_ATTESTED)) {
+    const row = WEAPONS.find((w) => w[0] === id);
+    assert.ok(row, `${id} is attested but is not a catalog weapon`);
+    assert.equal(row[5], "Pistols", `${id} is attested but is not a pistol`);
+    assert.equal(typeof entry.value, "boolean", `${id} needs a boolean value`);
+    assert.ok(entry.ground && entry.ground.length > 10, `${id} needs a recorded ground`);
+    // The retirement check: once the page says it, the attestation is redundant — delete the entry.
+    // Guarded first: a missing record or description would make dualWieldFrom return null and pass
+    // the check vacuously.
+    assert.ok(records[id]?.description, `${id} has no stored description to check retirement against`);
+    assert.notEqual(
+      dualWieldFrom(records[id]?.description),
+      true,
+      `${id}'s wiki page now states pairing itself — delete its DUAL_WIELD_ATTESTED entry`
+    );
+  }
 });
 
 // ---------------------------------------------------------------------------

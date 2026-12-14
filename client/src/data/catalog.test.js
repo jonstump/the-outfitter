@@ -128,14 +128,14 @@ describe("the AMMO wire-format pin (WIRE-FORMAT GATE, catalog.js ~37-58)", () =>
     });
   });
 
-  it("pins every weapon's id -> ammoClass mapping, all 147 rows", () => {
+  it("pins every weapon's id -> ammoClass mapping, all 152 rows", () => {
     // A failure here means some weapon's ammoClass changed (or a weapon was added/removed). Per the
     // WIRE-FORMAT GATE comment in catalog.js, changing a weapon's ammoClass has the exact same
     // migration shape as editing an AMMO pool — it re-points that weapon's saved ammo selections at
     // a different pool's index space — so this needs a FORMAT_VERSION bump too, on the terms the
     // comment already states.
     const idToAmmoClass = Object.fromEntries(WEAPONS.map((w) => [w[0], w[4]]));
-    expect(WEAPONS, "WEAPONS row count changed — update this pin deliberately, in step with a FORMAT_VERSION bump if any ammoClass moved").toHaveLength(147);
+    expect(WEAPONS, "WEAPONS row count changed — update this pin deliberately, in step with a FORMAT_VERSION bump if any ammoClass moved").toHaveLength(152);
     expect(idToAmmoClass, "a weapon's ammoClass changed — see the WIRE-FORMAT GATE comment in catalog.js and bump FORMAT_VERSION").toEqual({
       "nagant-m1895": "compact", "caldwell-conversion-pistol": "compact", "scottfield-model-3": "medium",
       "bornheim-no-3": "compact", "caldwell-pax": "medium", "hand-crossbow": "hxbow",
@@ -186,6 +186,9 @@ describe("the AMMO wire-format pin (WIRE-FORMAT GATE, catalog.js ~37-58)", () =>
       "uppercut-deadeye": "long", "uppercut-precision": "long", "vandal-73c-bullseye": "compact",
       "vandal-73c-striker": "compact", "vetterli-71-bayonet": "medium", "vetterli-71-cyclone": "medium",
       "vetterli-71-deadeye": "medium", "vetterli-71-marksman": "medium", "vetterli-71-silencer": "medium",
+      // Update 2.9 / 2.9.1 — appended rows, no existing ammoClass moved, so no FORMAT_VERSION bump.
+      "burgess": "shotgun", "burgess-bayonet": "shotgun", "burgess-trauma": "shotgun",
+      "lancaster": "medium", "lancaster-cleaver": "medium",
     });
   });
 });
@@ -360,22 +363,26 @@ describe("hand-authored data regression pins (corrected per #36/#37/#40; not liv
     expect(entry(CONS, "Fire Beetle")).toEqual(["fire-beetle", "Fire Beetle", 57, "Throwable", "Fire"]);
   });
 
+  // Prices here moved 2026-12-14 with the Update 2.9/2.9.1 scrape, applied through scrape-stats'
+  // own write-through plan (SPEC-0007 "Catalog Write-Through Is Bounded, Reviewable, and Opt-In"):
+  // Bear Traps 70 -> 35, Throwing Spear 80 -> 145, Derringer Pennyshot 63 -> 100, Tool Box 70 -> 25,
+  // Medical Pack 35 -> 15. Each is its page's own infobox Price at the revision in itemStats.json.
   it("adds Bear Traps and other current Tools (#38)", () => {
-    expect(entry(TOOLS, "Bear Traps")).toEqual(["bear-traps", "Bear Traps", 70, "Traps"]);
+    expect(entry(TOOLS, "Bear Traps")).toEqual(["bear-traps", "Bear Traps", 35, "Traps"]);
     expect(entry(TOOLS, "Knuckle Knife")).toEqual(["knuckle-knife", "Knuckle Knife", 50, "Melee"]);
-    expect(entry(TOOLS, "Throwing Spear")).toEqual(["throwing-spear", "Throwing Spear", 80, "Throwing"]);
-    expect(entry(TOOLS, "Derringer Pennyshot")).toEqual(["derringer-pennyshot", "Derringer Pennyshot", 63, "Sidearms"]);
+    expect(entry(TOOLS, "Throwing Spear")).toEqual(["throwing-spear", "Throwing Spear", 145, "Throwing"]);
+    expect(entry(TOOLS, "Derringer Pennyshot")).toEqual(["derringer-pennyshot", "Derringer Pennyshot", 100, "Sidearms"]);
   });
 
   it("adds the missing consumables and Weak-shot variants (#37)", () => {
     const expected = {
       "Ammo Box": ["ammo-box", "Ammo Box", 65, "Placeable", "Utility"],
-      "Tool Box": ["tool-box", "Tool Box", 70, "Placeable", "Utility"],
+      "Tool Box": ["tool-box", "Tool Box", 25, "Placeable", "Utility"],
       "Hellfire Bomb": ["hellfire-bomb", "Hellfire Bomb", 70, "Throwable", "Explosives"],
       "Waxed Dynamite Stick": ["waxed-dynamite-stick", "Waxed Dynamite Stick", 24, "Throwable", "Explosives"],
       "Dark Dynamite Satchel": ["dark-dynamite-satchel", "Dark Dynamite Satchel", 100, "Placeable", "Explosives"],
       "Poison Bomb": ["poison-bomb", "Poison Bomb", 25, "Throwable", "Gas"],
-      "Medical Pack": ["medical-pack", "Medical Pack", 35, "Placeable", "Shots"],
+      "Medical Pack": ["medical-pack", "Medical Pack", 15, "Placeable", "Shots"],
       "Recovery Shot": ["recovery-shot", "Recovery Shot", 140, "Shot", "Shots"],
       "Vitality Shot (Weak)": ["vitality-shot-weak", "Vitality Shot (Weak)", 20, "Shot", "Shots"],
       "Regeneration Shot (Weak)": ["regeneration-shot-weak", "Regeneration Shot (Weak)", 40, "Shot", "Shots"],

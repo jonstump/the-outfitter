@@ -322,8 +322,8 @@ export const WEAPONS = [
   ["mosin-nagant-m1891", "Mosin-Nagant", 4, 620, "slong", "Rifles"],
   ["lebel-1886", "Lebel 1886", 4, 397, "slong", "Rifles"],
   ["crown-king-auto-5", "Auto-5", 5, 600, "shotgun", "Shotguns"],
-  ["mosin-nagant-avtomat", "Mosin-Nagant Avtomat", 5, 1250, "slong", "Rifles"],
-  ["nitro-express", "Nitro Express", 5, 1015, "special", "Rifles"],
+  ["mosin-nagant-avtomat", "Mosin-Nagant Avtomat", 5, 850, "slong", "Rifles"],
+  ["nitro-express", "Nitro Express", 5, 715, "special", "Rifles"],
   // Update 2.8 additions — appended (never inserted) so legacy index-based
   // encodings keep resolving to the same items they did before (issue #35/#36).
   ["haymaker", "Haymaker", 2, 279, "long", "Pistols"],
@@ -536,6 +536,18 @@ export const WEAPONS = [
   ["vetterli-71-deadeye", "Vetterli 71 Deadeye", 3, 110, "medium", "Rifles"],
   ["vetterli-71-marksman", "Vetterli 71 Marksman", 3, 116, "medium", "Rifles"],
   ["vetterli-71-silencer", "Vetterli 71 Silencer", 3, 150, "medium", "Rifles"],
+
+  // ---------------------------------------------------------------------------
+  // Appended 2026-12-14, never inserted. Update 2.9 (Burgess family) and Update 2.9.1 (Lancaster
+  // family), found by ADR-0016 tier 1 (`npm run check:drift`) and confirmed live — no removal
+  // language — by classifyPage against each page. Size, cost and ammo class are each page's own
+  // infobox values (Size / Price / AmmoType), not the family's; per-weapon ammo, dual-wield and
+  // stats come from the scrape into itemStats.json, never from this tuple.
+  ["burgess", "Burgess", 3, 300, "shotgun", "Shotguns"],
+  ["burgess-bayonet", "Burgess Bayonet", 3, 320, "shotgun", "Shotguns"],
+  ["burgess-trauma", "Burgess Trauma", 3, 340, "shotgun", "Shotguns"],
+  ["lancaster", "Lancaster", 1, 100, "medium", "Pistols"],
+  ["lancaster-cleaver", "Lancaster Cleaver", 1, 110, "medium", "Pistols"],
 ];
 
 export const WEAPON_GROUPS = ["Pistols", "Rifles", "Shotguns", "Melee", "Bows"];
@@ -546,13 +558,13 @@ export const TOOLS = [
   ["heavy-knife", "Heavy Knife", 20, "Melee"],
   ["dusters", "Dusters", 30, "Melee"],
   ["throwing-knives", "Throwing Knives", 30, "Throwing"],
-  ["throwing-axes", "Throwing Axes", 50, "Throwing"],
+  ["throwing-axes", "Throwing Axes", 80, "Throwing"],
   ["flare-pistol", "Flare Pistol", 36, "Utility"],
   ["fusees", "Fusees", 10, "Utility"],
   ["spyglass", "Spyglass", 8, "Utility"],
   ["decoys", "Decoys", 6, "Decoys"],
   ["blank-fire-decoys", "Blank Fire Decoys", 45, "Decoys"],
-  ["decoy-fuses", "Decoy Fuses", 30, "Decoys"],
+  ["decoy-fuses", "Decoy Fuses", 15, "Decoys"],
   ["alert-trip-mine", "Alert Trip Mines", 30, "Traps"],
   ["concertina-trip-mine", "Concertina Trip Mines", 90, "Traps"],
   ["poison-trip-mine", "Poison Trip Mines", 30, "Traps"],
@@ -562,16 +574,21 @@ export const TOOLS = [
   // Choke Beetle / Stalker Beetle moved to CONS below; loadoutCodec.js's legacy
   // decoder explicitly drops their old tool-slot positions (18/19) rather than
   // letting them silently resolve to these new entries.
-  ["throwing-spear", "Throwing Spear", 80, "Throwing"],
+  ["throwing-spear", "Throwing Spear", 145, "Throwing"],
   ["knuckle-knife", "Knuckle Knife", 50, "Melee"],
   ["choke-bombs", "Choke Bombs", 25, "Utility"],
-  ["derringer-pennyshot", "Derringer Pennyshot", 63, "Sidearms"],
-  ["bear-traps", "Bear Traps", 70, "Traps"],
+  ["derringer-pennyshot", "Derringer Pennyshot", 100, "Sidearms"],
+  ["bear-traps", "Bear Traps", 35, "Traps"],
+  // Update 2.9.1, appended 2026-12-14. A small pistol carried as a tool, like the two derringers
+  // already in Sidearms; confirmed live by classifyPage. Its Long ammo is scraped per tool into
+  // itemStats.json like Derringer Pennyshot's, not modelled here.
+  ["long-derringer", "Long Derringer", 100, "Sidearms"],
 ];
 
 // SEVEN buckets since #166, which split a `Utility` holding 9 of 22 tools — the picker's catch-all
 // rather than a category. The distribution is now Melee 4, Traps 4, Utility 4, Decoys 3, Throwing 3,
-// Sidearms 2, Medical 1: largest bucket 4 of 21, where it was 9.
+// Sidearms 2, Medical 1: largest bucket 4 of 21, where it was 9. (Sidearms became 3, and the total
+// 22, when Long Derringer arrived in Update 2.9.1 — 2026-12-14.)
 //
 // The two new names are cut on what the tools DO, read from their own wiki descriptions rather than
 // from the shape of the leftovers:
@@ -579,14 +596,14 @@ export const TOOLS = [
 //   Decoys    Decoys, Blank Fire Decoys, Decoy Fuses — all three are named Decoy and all three
 //             distract by sound ("the noise can be effectively used to distract", "imitates the
 //             sound of a gunshot"). The most self-evident group in the file.
-//   Sidearms  Quad Derringer, Derringer Pennyshot — each description opens "A small, light pistol",
+//   Sidearms  Quad Derringer, Derringer Pennyshot, Long Derringer — each description opens "A small, light pistol",
 //             which is a different thing from every other tool here.
 //
 // WHY NOT MORE. #166 also suggested a light/vision split and moving Choke Bombs to `Throwing`. Both
 // were declined, and the reason is the same one #166 itself uses to reject the wiki's scheme: its 11
 // tool subcategories "average under two members each across 21 live tools — a worse picker, not a
 // better one." Cutting Flare Pistol + Fusees + Spyglass into one or two more buckets pushes this file
-// toward that same failure, and 7 groups over 21 rows is already 3 per group.
+// toward that same failure, and 7 groups over 22 rows is already 3 per group.
 //
 // Choke Bombs stays out of `Throwing` deliberately. That group means retrievable projectile weapons —
 // every member's description ends "Can be retrieved and reused" — and a gas device that extinguishes
@@ -677,7 +694,7 @@ export const CONS = [
   ["stamina-shot-weak", "Stamina Shot (Weak)", 60, "Shot", "Shots"],
   ["antidote-shot-weak", "Antidote Shot (Weak)", 30, "Shot", "Shots"],
   ["recovery-shot", "Recovery Shot", 140, "Shot", "Shots"],
-  ["medical-pack", "Medical Pack", 35, "Placeable", "Shots"],
+  ["medical-pack", "Medical Pack", 15, "Placeable", "Shots"],
   ["waxed-dynamite-stick", "Waxed Dynamite Stick", 24, "Throwable", "Explosives"],
   // Retyped `Throwable` -> `Placeable` (#375), resolving the disagreement #377's scraped
   // cap-category axis surfaced: the wiki files this page under `Placeable Consumables`, not
@@ -689,7 +706,7 @@ export const CONS = [
   ["hellfire-bomb", "Hellfire Bomb", 70, "Throwable", "Explosives"],
   ["poison-bomb", "Poison Bomb", 25, "Throwable", "Gas"],
   ["ammo-box", "Ammo Box", 65, "Placeable", "Utility"],
-  ["tool-box", "Tool Box", 70, "Placeable", "Utility"],
+  ["tool-box", "Tool Box", 25, "Placeable", "Utility"],
   ["choke-beetle", "Choke Beetle", 22, "Throwable", "Gas"],
   ["stalker-beetle", "Stalker Beetle", 45, "Throwable", "Utility"],
   ["fire-beetle", "Fire Beetle", 57, "Throwable", "Fire"],

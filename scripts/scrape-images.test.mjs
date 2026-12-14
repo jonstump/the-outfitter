@@ -249,6 +249,29 @@ test("extractImageUrl: falls back to an infobox image when there's no og:image",
   assert.equal(extractImageUrl(html), "/images/b/bc/Item.jpg");
 });
 
+// Weapons/Lancaster's shape on 2026-12-14: no og:image (the wiki has no art for it yet), and the
+// first image container on the page holds the price's Hunt Dollars glyph.
+test("extractImageUrl: never returns a wiki UI glyph as an item's art", () => {
+  const glyphsOnly =
+    `<div class="image"><img src="/images/thumb/Currency_Hunt_Dollars.png/16px-Currency_Hunt_Dollars.png?e9b470"></div>` +
+    `<div class="image"><img src="/images/thumb/Icon_Filter_Size_1_Slot.png/35px-Icon_Filter_Size_1_Slot.png"></div>` +
+    `<div class="image"><img src="/images/thumb/Ammo_Medium_Poison.png/16px-Ammo_Medium_Poison.png"></div>`;
+  assert.equal(extractImageUrl(glyphsOnly), null);
+});
+
+test("extractImageUrl: skips a leading UI glyph to reach the item's own art", () => {
+  const html =
+    `<div class="image"><img src="/images/thumb/Currency_Hunt_Dollars.png/16px-Currency_Hunt_Dollars.png"></div>` +
+    `<div class="pi-image"><img src="/images/Weapon_Burgess.png?b5cd92"></div>`;
+  assert.equal(extractImageUrl(html), "/images/Weapon_Burgess.png?b5cd92");
+});
+
+test("extractImageUrl: an item whose own art is named like a glyph prefix is not rejected", () => {
+  // The Ammo Box consumable: a one-part `Ammo_Box` name is item art, not a two-part ammo glyph.
+  const html = `<div class="pi-image"><img src="/images/thumb/Ammo_Box.png/256px-Ammo_Box.png"></div>`;
+  assert.equal(extractImageUrl(html), "/images/thumb/Ammo_Box.png/256px-Ammo_Box.png");
+});
+
 test("extractImageUrl: returns null when nothing matches", () => {
   const html = `<html><body><p>No images here.</p></body></html>`;
   assert.equal(extractImageUrl(html), null);
@@ -804,11 +827,23 @@ test("WIKI_TITLE_OVERRIDES: what remains is only what the default cannot express
 //
 // Read from disk on purpose. The failure mode is a missing or misnamed FILE, so a fixture would test
 // the wrong thing — this is the one place where touching the filesystem is the point.
+// Rows whose wiki page has no item art YET, so the row shows its group glyph for now — exempt from the
+// "every row has art" half below, and only that half. Deliberately not KNOWN_CATALOG_DUPLICATES: those
+// are skipped by the scrape, while these are still fetched on every run, so their art lands on its
+// own the day the wiki uploads it. Self-retiring: an entry whose file now exists fails the test.
+const AWAITING_WIKI_ART = {
+  // Update 2.9.1. Pages revs 17578 / 17575 carry no og:image and no Weapon_*.png infobox art, only a
+  // 3D render (2026-12-14). Owner's call: ship on the Pistols glyph rather than the render.
+  lancaster: "Weapons/Lancaster has no item art yet (2026-12-14)",
+  "lancaster-cleaver": "Weapons/Lancaster/Cleaver has no item art yet (2026-12-14)",
+};
+
 test("image coverage: every catalog row has art, and no file is orphaned", async () => {
   const { readdirSync } = await import("node:fs");
   const rows = { weapons: WEAPONS, tools: TOOLS, traits: TRAITS, consumables: CONS };
   const missing = [];
   const orphaned = [];
+  const staleExemptions = [];
   for (const [category, items] of Object.entries(rows)) {
     const dir = new URL(`../client/public/images/${category}/`, import.meta.url);
     const onDisk = new Set(readdirSync(dir).map((f) => f.replace(/\.[a-z0-9]+$/i, "")));
@@ -816,12 +851,20 @@ test("image coverage: every catalog row has art, and no file is orphaned", async
       // A known duplicate has no wiki page of its own, so it has no art to fetch. That is the same
       // list the scrape skips against, so the exemption cannot drift from the reason for it.
       if (Object.prototype.hasOwnProperty.call(KNOWN_CATALOG_DUPLICATES, row[0])) continue;
+      if (Object.prototype.hasOwnProperty.call(AWAITING_WIKI_ART, row[0])) {
+        if (onDisk.has(slugify(row[1]))) staleExemptions.push(`${category}/${slugify(row[1])} (${row[0]})`);
+        continue;
+      }
       if (!onDisk.has(slugify(row[1]))) missing.push(`${category}/${slugify(row[1])} (${row[0]})`);
     }
     const wanted = new Set(items.map((r) => slugify(r[1])));
     for (const file of onDisk) if (!wanted.has(file)) orphaned.push(`${category}/${file}`);
   }
   assert.deepEqual(missing, [], "a row with no art falls back to its GROUP's icon, so items share a glyph");
+  assert.deepEqual(staleExemptions, [], "art has landed for an AWAITING_WIKI_ART row — delete its entry");
+  // Every exemption must name a real row, or it is silently exempting nothing.
+  const allIds = new Set(Object.values(rows).flat().map((r) => r[0]));
+  assert.deepEqual(Object.keys(AWAITING_WIKI_ART).filter((id) => !allIds.has(id)), []);
   // Orphans are the rename half: a file left behind under an old slug is dead weight, and its
   // presence means nothing is pointing at it.
   assert.deepEqual(orphaned, [], "an image no catalog row resolves to should be deleted or renamed");

@@ -122,13 +122,27 @@ export function extractImageUrl(html) {
     html.match(/<meta[^>]+content=["']([^"']+)["'][^>]+property=["']og:image["'][^>]*>/i);
   if (ogMatch) return ogMatch[1];
 
-  const infoboxMatch = html.match(
-    /<(?:figure|div)[^>]*class=["'][^"']*\b(?:pi-image|infobox-image|image)\b[^"']*["'][^>]*>[\s\S]*?<img[^>]+src=["']([^"']+)["']/i
+  // The fallback walks EVERY candidate container rather than taking the first, and skips the wiki's
+  // own UI glyphs. Found on Weapons/Lancaster (Update 2.9.1, 2026-12-14): a page with no item art yet
+  // has no og:image, and the first image the fallback reached was the 16x16 Hunt Dollars currency
+  // icon beside the price — which the scrape then saved as the weapon's thumbnail, with no error.
+  // A page with no art must come back null so the row falls back to its glyph and the coverage test
+  // says so, rather than shipping a currency icon as a gun.
+  const containers = html.matchAll(
+    /<(?:figure|div)[^>]*class=["'][^"']*\b(?:pi-image|infobox-image|image)\b[^"']*["'][^>]*>[\s\S]*?<img[^>]+src=["']([^"']+)["']/gi
   );
-  if (infoboxMatch) return infoboxMatch[1];
+  for (const match of containers) {
+    if (!WIKI_UI_GLYPH.test(match[1])) return match[1];
+  }
 
   return null;
 }
+
+// File-name prefixes of the wiki's interface glyphs (price, slot-size filter, ammo type), which sit inside
+// image containers on every item page but are never the item's own art. Ammo glyphs are always
+// two-part (`Ammo_{Family}_{Round}`), so a one-part name like an `Ammo_Box.png` item image is not
+// mistaken for one; case-sensitive, since the wiki's glyph files are consistently capitalised.
+const WIKI_UI_GLYPH = /\/(?:Currency_|Icon_Filter_|Ammo_[A-Za-z]+_)[^/?]*/;
 
 const CONTENT_TYPE_EXT = {
   "image/jpeg": "jpg",

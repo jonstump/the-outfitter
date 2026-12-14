@@ -540,7 +540,8 @@ export function buildStatsRecord(result, { now = () => new Date().toISOString() 
     // Lifted OUT of the description string, which is the point of #178: "a scraper that captures the
     // description string satisfies §3.0 while leaving dual-wieldability locked inside a blob of text —
     // it must be lifted to its own boolean to be queryable." Three-valued; see dualWieldFrom.
-    dualWield: dualWieldFrom(result.description),
+    // An owner-attested value wins over a silent page; see DUAL_WIELD_ATTESTED.
+    dualWield: resolveDualWield(result.id, result.description),
     // Per-weapon ammo compatibility, price and slot signals (SPEC-0010, issue #341). `null` on the
     // eight pages with no Ammo Types section; see buildAmmoRecord. Never derived into ammoClass or
     // AMMO — both stay NEVER_DERIVED, per SPEC-0007 and this issue's own AGENTS.md correction.
@@ -946,6 +947,42 @@ const DUAL_WIELD_SIGNAL = /can be dual[-\s]?wielded/i;
 export function dualWieldFrom(description) {
   if (description === null || description === undefined || String(description).trim() === "") return null;
   return DUAL_WIELD_SIGNAL.test(String(description));
+}
+
+/**
+ * Pairability the wiki does not state but the owner has confirmed in-game, keyed by catalog id.
+ *
+ * Governing: SPEC-0007 REQ "Budget-Affecting Attributes Are Stored, Never Inferred"; ADR-0005
+ * (itemStats.json is generated, never hand-edited — which is why this lives in the generator). An
+ * entry here is a STORED value with a recorded ground — the opposite of inference — and it exists because a silent
+ * page is "read, and not stated", not "denied" (see dualWieldFrom). It is the same shape as
+ * KNOWN_LIVE: a human-attested fact the scrape cannot read, kept in one auditable table rather than
+ * hand-edited into the generated dataset.
+ *
+ * Each entry is meant to be temporary. Once the page itself starts saying "Can be dual wielded", the
+ * entry is redundant and `scrape-stats.test.mjs` fails on it so it gets deleted rather than lingering
+ * as an override nobody can tell is still needed.
+ */
+export const DUAL_WIELD_ATTESTED = {
+  // Update 2.9.1 (2026-12). Both pages (revisions 17578 / 17575) are silent on pairing everywhere —
+  // description, body, and update history — while every other unscoped pistol states it. Confirmed
+  // pairable in-game by the repo owner, 2026-12-14.
+  lancaster: { value: true, ground: "owner-confirmed in-game, 2026-12-14; wiki silent at rev 17578" },
+  "lancaster-cleaver": { value: true, ground: "owner-confirmed in-game, 2026-12-14; wiki silent at rev 17575" },
+};
+
+/**
+ * The stored dualWield for one item: the page's own reading, with an attested value applied only
+ * over a read-and-silent `false`. Never over `null` — a page whose description was not read stays
+ * unresolved and reported, exactly as SPEC-0007 requires, because an attestation is about what a
+ * silent page leaves out, not a licence to skip reading the page. And never over a page-stated `true`.
+ */
+export function resolveDualWield(id, description) {
+  const read = dualWieldFrom(description);
+  if (read === false && id !== undefined && Object.prototype.hasOwnProperty.call(DUAL_WIELD_ATTESTED, id)) {
+    return DUAL_WIELD_ATTESTED[id].value;
+  }
+  return read;
 }
 
 // ---------------------------------------------------------------------------
@@ -1465,10 +1502,10 @@ const HATNOTE_PREFIXES = [/^see also\b/i, /^for (?:the|other)\b/i, /^not to be c
  * page that has a TOC and reported no description at all.
  *
  * Multiple paragraphs are joined with a newline rather than collapsed, because the second one is
- * load-bearing where it exists. 9 of the 58 traits carry one — beastface, conduit, frontiersman,
- * kiteskin, magpie, necromancer, pain-sense, serpent, vigilant — and each is a conditional rule
+ * load-bearing where it exists. 12 of the 58 traits carry one — beastface, conduit, frontiersman,
+ * kiteskin, lightfoot, magpie, necromancer, pain-sense, serpent, shadow-leap, vigilant, vulture — and each is a conditional rule
  * (`SOLO:`, `CATALYST:` or `SOLO CATALYST:`) that replaces the base effect rather than restating
- * it. Collapsing to the first paragraph would drop a mechanic from nine of them.
+ * it. Collapsing to the first paragraph would drop a mechanic from twelve of them.
  *
  * The result is plain text with tags stripped. SPEC-0003 already requires the hunter descriptions be
  * treated as untrusted and never inserted as markup; the same applies here, and stripping at the
