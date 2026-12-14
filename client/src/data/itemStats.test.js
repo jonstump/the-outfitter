@@ -78,10 +78,16 @@ describe("the generated dataset", () => {
   // all three came back byte-identical to what's already committed here. Pinned below so a future
   // regeneration that silently changes one of these is visible as a real, reviewable diff rather
   // than reopening this as "still unverified."
+  //
+  // That is what happened on 2026-12-14 (Update 2.9/2.9.1 re-scrape): all three pages had been
+  // edited since (10076 -> 16865, 10096 -> 17372, 10105 -> 16967), and the diff was reviewed — no
+  // field and no description of any of the three changed, only the revision. They are no longer
+  // the three least-recently-edited pages; the pins now record the reviewed revisions so the next
+  // edit to any of them is again a visible, reviewable diff.
   it("confirms the three least-recently-edited pages checked out unchanged on live re-scrape (#378)", () => {
-    expect(ITEM_STATS["decoys"].sourceRevision).toBe("10076");
-    expect(ITEM_STATS["chaos-bomb"].sourceRevision).toBe("10096");
-    expect(ITEM_STATS["flash-bomb"].sourceRevision).toBe("10105");
+    expect(ITEM_STATS["decoys"].sourceRevision).toBe("16865");
+    expect(ITEM_STATS["chaos-bomb"].sourceRevision).toBe("17372");
+    expect(ITEM_STATS["flash-bomb"].sourceRevision).toBe("16967");
   });
 
   // Governing: SPEC-0007 REQ "Catalog Write-Through Is Bounded, Reviewable, and Opt-In"
@@ -260,10 +266,10 @@ describe("descriptionFor", () => {
   });
 
   it("keeps multi-paragraph descriptions newline-joined rather than collapsed", () => {
-    // 9 of the 58 traits carry a second paragraph — beastface, conduit, frontiersman, kiteskin,
-    // magpie, necromancer, pain-sense, serpent, vigilant. Each is a conditional rule (`SOLO:`,
+    // 12 of the 58 traits carry a second paragraph — beastface, conduit, frontiersman, kiteskin,
+    // lightfoot, magpie, necromancer, pain-sense, serpent, shadow-leap, vigilant, vulture. Each is a conditional rule (`SOLO:`,
     // `CATALYST:`, `SOLO CATALYST:`) that replaces the base effect rather than restating it, so
-    // collapsing to the first paragraph would drop a mechanic from nine of them.
+    // collapsing to the first paragraph would drop a mechanic from twelve of them.
     const multi = Object.keys(ITEM_STATS).filter((k) => ITEM_STATS[k].description?.includes("\n"));
     for (const id of multi) {
       expect(descriptionFor(id)).toContain("\n");
@@ -274,7 +280,7 @@ describe("descriptionFor", () => {
   it("pins the trait catalog size that comment prose elsewhere cites by number (#369)", () => {
     // Several comments across this codebase — this file, LoadoutListsPanel.jsx, global.css,
     // scripts/scrape-stats.mjs and its test — state the trait catalog's size in prose ("58
-    // traits", "9 of the 58 traits carry a second paragraph") rather than deriving it inline,
+    // traits", "12 of the 58 traits carry a second paragraph") rather than deriving it inline,
     // because deriving it would bury each comment's actual point in a length computation.
     // That makes every one of those prose numbers a hardcoded copy of TRAITS.length, which is
     // exactly how issue #369 went stale: the catalog grew from 32 to 58 traits and five live
@@ -285,7 +291,8 @@ describe("descriptionFor", () => {
     const multiParagraphTraits = Object.keys(ITEM_STATS).filter(
       (k) => traitIds.has(k) && ITEM_STATS[k].description?.includes("\n")
     );
-    expect(multiParagraphTraits.length).toBe(9);
+    // 9 -> 12 on 2026-12-14: Lightfoot, Shadow Leap and Vulture gained a `CATALYST:` paragraph.
+    expect(multiParagraphTraits.length).toBe(12);
   });
 
   it("never leaves a space before punctuation from an inline link", () => {
@@ -499,7 +506,7 @@ describe("dualWieldFor", () => {
     expect(dualWieldFor(undefined)).toBeNull();
   });
 
-  it("marks exactly the weapons whose pages state it", () => {
+  it("marks exactly the weapons whose pages state it, plus the owner-attested", () => {
     // Was eleven rows, all pistols. #254 imported the weapon variants, and a variant of a pairable
     // pistol states pairing on its own page just as its parent does — so the Dolch 96 Claw is here
     // for the same reason the Dolch 96 is, read from its own description rather than inherited.
@@ -510,6 +517,8 @@ describe("dualWieldFor", () => {
       "Bornheim No. 3", "Bornheim No. 3 Extended", "Bornheim No. 3 Silencer",
       "Conversion", "Conversion Chain Pistol",
       "Dolch 96", "Dolch 96 Bullseye", "Dolch 96 Claw",
+      // Owner-attested, not page-stated: see DUAL_WIELD_ATTESTED in scripts/scrape-stats.mjs.
+      "Lancaster", "Lancaster Cleaver",
       "LeMat", "Nagant M1895", "Nagant M1895 Silencer",
       "New Army", "New Army Swift", "Officer", "Officer Brawler",
       "Pax", "Pax Claw", "Pax Trueshot",
@@ -600,7 +609,7 @@ describe("dualWieldFor", () => {
     // would have put a `true` in Rifles and failed this line.
     const pairable = WEAPONS.filter((w) => dualWieldFor(w[0]) === true);
     expect([...new Set(pairable.map((w) => w[5]))]).toEqual(["Pistols"]);
-    expect(pairable).toHaveLength(25);
+    expect(pairable).toHaveLength(27); // 25 page-stated + Lancaster, Lancaster Cleaver (owner-attested)
   });
 
   it("resolves every weapon the dataset covers, leaving none merely unread", () => {

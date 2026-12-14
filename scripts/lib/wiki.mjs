@@ -302,6 +302,10 @@ export const WIKI_TITLE_OVERRIDES = {
     "vetterli-71-deadeye": "Weapons/Vetterli_71/Deadeye",
     "vetterli-71-marksman": "Weapons/Vetterli_71/Marksman",
     "vetterli-71-silencer": "Weapons/Vetterli_71/Silencer",
+    // Update 2.9 / 2.9.1 variants (2026-12-14).
+    "burgess-bayonet": "Weapons/Burgess/Bayonet",
+    "burgess-trauma": "Weapons/Burgess/Trauma",
+    "lancaster-cleaver": "Weapons/Lancaster/Cleaver",
   },
   tools: {
     // Empty, and it emptied from both ends within a day. #232 removed the three trip-mine entries:

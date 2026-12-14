@@ -106,7 +106,7 @@ The game catalog is a set of **tuple arrays** (`WEAPONS`, `TOOLS`, `CONS`, `TRAI
 Style/rules that matter a great deal:
 
 - **Items are referenced by stable slug `id`, never by array position.** The wire format
-  (`utils/loadoutCodec.js`), localStorage, saved loadout records, and share URLs all key on
+  (`utils/loadoutCodec.js`), localStorage, saved loadout records, and loadout codes all key on
   `id`. Reordering/inserting/removing entries is safe **only** because ids are stable.
 - **`AMMO` is now a plain display-grouping fallback with no rules authority at all — the
   historical foot-gun this section used to warn about is retired, not merely reduced.** As of
@@ -145,13 +145,16 @@ Style/rules that matter a great deal:
   `d`-less weapons for pre-v3 records. Pairability is read from the scraped itemStats
   attribute (`dualWieldFor`, never derived from size/name). A pair costs `size + 1`
   (`weaponSize` in `utils/calc.js`) and doubles only the weapon's price in `totalCost`.
-- **Decoders clamp rather than throw.** The store's localStorage `subscribe` persists a decoded
-  loadout *before* it is rendered, so a decoder that refused would write the very record it
-  rejects and then fail on it on every visit. The pre-v4 ammo index and the 15-trait cap are
-  applied in the decoder (`boundedAmmo`, `boundedTraits`) so nothing bad can persist; a v4
-  ammo id that no longer names a real round isn't bounded at decode time at all (there's no
-  index to clamp) — it degrades where it's actually consumed, via `ammoRoundFor` returning
-  null.
+- **Decoders repair rather than throw — and never enforce a game rule.** The store's localStorage
+  `subscribe` persists a decoded loadout *before* it is rendered, so a decoder that refused would
+  write the very record it rejects and then fail on it on every visit. Syntactic repairs happen in
+  the decoder: a pre-v4 ammo index out of range becomes `-1` (`boundedAmmo`), duplicate trait ids
+  collapse (`boundedTraits`). **Game-rule caps do not** — per ADR-0024 ("loadable, not legal",
+  #472/#499) the decoder keeps a sixteen-trait or over-capacity loadout intact and the UI's
+  over-capacity warnings (`traitOverCapacity`, `equipOverCapacity` in `calc.js`) make it visible.
+  A v4 ammo id that no longer names a real round isn't bounded at decode time at all — it
+  degrades where it's actually consumed, via `ammoRoundFor` returning null. (There is no
+  share-URL path any more; #495 removed it. Loadout codes are pasted and copied instead.)
 - Loadout shape invariants (fixed capacities) are also validated by `loadoutSlice.js`
   (`isValidLoadoutShape`) and all cost/capacity predicates live once in `utils/calc.js`
   (`TRAIT_MAX = 15`, `capMax`, `consAllowed`, `hasFreeCell`, `heldItems`, `weaponSize`) — **import

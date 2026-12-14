@@ -10,7 +10,7 @@
       "wikiUrl": "https://huntshowdown.wiki.gg/wiki/Weapons/1865_Carbine",
       "infoboxTitle": "1865 Carbine",
       "selectedBy": "canonical-title",
-      "variantCount": 6,
+      "variantCount": 7,
       "description": "Specter Arms made, repeating rifle. Well-balanced and fast reloads make this effective at medium range, but lacks Levering.",
       "dualWield": false,
       "ammo": {
@@ -63,15 +63,15 @@
         "HeavyMeleeDamage": "54",
         "HeavyStaminaConsumption": "25"
       },
-      "sourceRevision": "16147",
-      "ingestedAt": "2026-08-16T06:52:39.437Z"
+      "sourceRevision": "17619",
+      "ingestedAt": "2026-12-14T02:17:56.268Z"
     },
     "1865-carbine-aperture": {
       "name": "1865 Carbine Aperture",
       "wikiUrl": "https://huntshowdown.wiki.gg/wiki/Weapons/1865_Carbine/Aperture",
       "infoboxTitle": "1865 Carbine Aperture",
       "selectedBy": "canonical-title",
-      "variantCount": 3,
+      "variantCount": 4,
       "description": "Specter Arms made, repeating rifle. Well-balanced and fast reloads make this effective at medium range, but lacks Levering. Modified with an enhanced toggle-able sight.",
       "dualWield": false,
       "ammo": {
@@ -124,15 +124,15 @@
         "HeavyMeleeDamage": "54",
         "HeavyStaminaConsumption": "25"
       },
-      "sourceRevision": "16148",
-      "ingestedAt": "2026-08-16T06:53:09.460Z"
+      "sourceRevision": "17621",
+      "ingestedAt": "2026-12-14T02:18:26.386Z"
     },
     "1865-carbine-silencer": {
       "name": "1865 Carbine Silencer",
       "wikiUrl": "https://huntshowdown.wiki.gg/wiki/Weapons/1865_Carbine/Silencer",
       "infoboxTitle": "1865 Carbine Silencer",
       "selectedBy": "canonical-title",
-      "variantCount": 4,
+      "variantCount": 5,
       "description": "Specter Arms made, repeating rifle. Well-balanced and fast reloads make this effective at medium range, but lacks Levering. Modified with a silencer.",
       "dualWield": false,
       "ammo": {
@@ -185,15 +185,15 @@
         "HeavyMeleeDamage": "54",
         "HeavyStaminaConsumption": "25"
       },
-      "sourceRevision": "16149",
-      "ingestedAt": "2026-08-16T06:53:10.952Z"
+      "sourceRevision": "17626",
+      "ingestedAt": "2026-12-14T02:18:27.816Z"
     },
     "1890-cavalry": {
       "name": "1890 Cavalry",
       "wikiUrl": "https://huntshowdown.wiki.gg/wiki/Weapons/1890_Cavalry",
       "infoboxTitle": "1890 Cavalry",
       "selectedBy": "canonical-title",
-      "variantCount": 3,
+      "variantCount": 4,
       "description": "Springfield made, breech-loading trapdoor cavalry carbine. Fires single shots at medium range with high damage.",
       "dualWield": false,
       "ammo": {
@@ -246,8 +246,8 @@
         "HeavyMeleeDamage": "54",
         "StaminaConsumption": "25"
       },
-      "sourceRevision": "16387",
-      "ingestedAt": "2026-08-16T06:52:37.927Z"
+      "sourceRevision": "16658",
+      "ingestedAt": "2026-12-14T02:17:54.880Z"
     },
     "adrenaline": {
       "name": "Adrenaline",
@@ -271,7 +271,7 @@
         "Type": "Regular"
       },
       "sourceRevision": "15618",
-      "ingestedAt": "2026-08-16T06:56:42.608Z"
+      "ingestedAt": "2026-12-14T02:22:08.541Z"
     },
     "alert-trip-mine": {
       "name": "Alert Trip Mines",
@@ -295,8 +295,8 @@
         "MeleeDamage": "13",
         "HeavyMeleeDamage": "27"
       },
-      "sourceRevision": "16057",
-      "ingestedAt": "2026-08-16T06:55:41.063Z"
+      "sourceRevision": "16891",
+      "ingestedAt": "2026-12-14T02:21:05.514Z"
     },
     "ambidextrous": {
       "name": "Ambidextrous",
@@ -320,14 +320,14 @@
         "Type": "Regular"
       },
       "sourceRevision": "15632",
-      "ingestedAt": "2026-08-16T06:56:38.107Z"
+      "ingestedAt": "2026-12-14T02:22:04.023Z"
     },
     "ammo-box": {
       "name": "Ammo Box",
       "wikiUrl": "https://huntshowdown.wiki.gg/wiki/Consumables/Ammo_Box",
       "infoboxTitle": "Ammo Box",
       "selectedBy": "canonical-title",
-      "variantCount": 7,
+      "variantCount": 8,
       "description": "This small portable Ammo Box partially refills your weapons' extra ammunition, including special ammunition types.",
       "dualWield": false,
       "ammo": null,
@@ -335,6 +335,9 @@
       "acquisitionClasses": [],
       "priceStated": "65",
       "purchasable": true,
+      "capCategories": [
+        "Placeable"
+      ],
       "fields": {
         "Price": "65",
         "Update": "Update Early Access 6.0",
@@ -342,11 +345,8 @@
         "MeleeDamage": "31",
         "HeavyMeleeDamage": "90"
       },
-      "sourceRevision": "15275",
-      "ingestedAt": "2026-08-16T06:57:59.210Z",
-      "capCategories": [
-        "Placeable"
-      ]
+      "sourceRevision": "17093",
+      "ingestedAt": "2026-12-14T02:23:25.107Z"
     },
     "antidote-shot": {
       "name": "Antidote Shot",
@@ -361,6 +361,7 @@
       "acquisitionClasses": [],
       "priceStated": "55",
       "purchasable": true,
+      "capCategories": [],
       "fields": {
         "Price": "55",
         "Update": "Update Early Access 0.1",
@@ -369,9 +370,8 @@
         "MeleeDamage": "13",
         "HeavyMeleeDamage": "27"
       },
-      "sourceRevision": "15190",
-      "ingestedAt": "2026-08-16T06:57:26.155Z",
-      "capCategories": []
+      "sourceRevision": "16957",
+      "ingestedAt": "2026-12-14T02:22:52.065Z"
     },
     "antidote-shot-weak": {
       "name": "Antidote Shot (Weak)",
@@ -386,6 +386,7 @@
       "acquisitionClasses": [],
       "priceStated": "30",
       "purchasable": true,
+      "capCategories": [],
       "fields": {
         "Price": "30",
         "Update": "Update 1.0",
@@ -394,9 +395,8 @@
         "MeleeDamage": "13",
         "HeavyMeleeDamage": "27"
       },
-      "sourceRevision": "15191",
-      "ingestedAt": "2026-08-16T06:57:48.681Z",
-      "capCategories": []
+      "sourceRevision": "16958",
+      "ingestedAt": "2026-12-14T02:23:14.591Z"
     },
     "assailant": {
       "name": "Assailant",
@@ -420,14 +420,14 @@
         "Type": "Regular"
       },
       "sourceRevision": "15464",
-      "ingestedAt": "2026-08-16T06:56:44.122Z"
+      "ingestedAt": "2026-12-14T02:22:10.015Z"
     },
     "auto-4-shorty": {
       "name": "Auto-4 Shorty",
       "wikiUrl": "https://huntshowdown.wiki.gg/wiki/Weapons/Auto-4_Shorty",
       "infoboxTitle": "Auto-4 Shorty",
       "selectedBy": "canonical-title",
-      "variantCount": 4,
+      "variantCount": 5,
       "description": "Crown & King made, semi-automatic shotgun. Dominates close range with high power and fire-rate, but has a strong recoil. Shortened stock and barrel with one less round than the Auto-5.",
       "dualWield": false,
       "ammo": {
@@ -488,8 +488,8 @@
         "HeavyMeleeDamage": "31",
         "StaminaConsumption": "20"
       },
-      "sourceRevision": "16187",
-      "ingestedAt": "2026-08-16T06:52:40.934Z"
+      "sourceRevision": "16619",
+      "ingestedAt": "2026-12-14T02:17:57.884Z"
     },
     "baseball-bat": {
       "name": "Baseball Bat",
@@ -514,23 +514,23 @@
         "HeavyStaminaConsumption": "10"
       },
       "sourceRevision": "15021",
-      "ingestedAt": "2026-08-16T06:52:42.444Z"
+      "ingestedAt": "2026-12-14T02:17:59.366Z"
     },
     "bear-traps": {
       "name": "Bear Traps",
       "wikiUrl": "https://huntshowdown.wiki.gg/wiki/Tools/Bear_Traps",
       "infoboxTitle": "Bear Traps",
       "selectedBy": "canonical-title",
-      "variantCount": 3,
-      "description": "This portable foothold trap clamps loudly shut when its trigger plate is touched, inflicting bleeding damage on its victim. Comes in a pack of three.",
+      "variantCount": 4,
+      "description": "This portable foothold trap clamps loudly shut when its trigger plate is touched, inflicting bleeding damage on its victim. Comes in a pack of two.",
       "dualWield": false,
       "ammo": null,
       "acquisition": null,
       "acquisitionClasses": [],
-      "priceStated": "70",
+      "priceStated": "35",
       "purchasable": true,
       "fields": {
-        "Price": "70",
+        "Price": "35",
         "Quantity": "2",
         "Update": "Update 2.0",
         "Unlock": "Bloodline Rank 35",
@@ -539,8 +539,8 @@
         "MeleeDamage": "31",
         "HeavyMeleeDamage": "67"
       },
-      "sourceRevision": "15182",
-      "ingestedAt": "2026-08-16T06:55:53.087Z"
+      "sourceRevision": "17610",
+      "ingestedAt": "2026-12-14T02:21:17.501Z"
     },
     "beastface": {
       "name": "Beastface",
@@ -548,7 +548,7 @@
       "infoboxTitle": "Beastface",
       "selectedBy": "canonical-title",
       "variantCount": 1,
-      "description": "Reduce reaction range of animals (doesn't affect Monsters like Hellhounds ).\nCATALYST: Your Hunter will not be noticed at all by animals, and won't break Branches.",
+      "description": "Reduce reaction range of animals (doesn't affect Monsters like Hellhounds ).\nCATALYST: Your Hunter will not be noticed by animals at all.",
       "dualWield": false,
       "ammo": null,
       "acquisition": "Regular",
@@ -564,8 +564,8 @@
         "Type": "Regular",
         "ConditionalEffect": "Catalyst"
       },
-      "sourceRevision": "15705",
-      "ingestedAt": "2026-08-16T06:56:24.597Z"
+      "sourceRevision": "16577",
+      "ingestedAt": "2026-12-14T02:21:50.543Z"
     },
     "berserker": {
       "name": "Berserker",
@@ -583,11 +583,12 @@
       "priceStated": null,
       "purchasable": null,
       "fields": {
+        "SealedCost": "2",
         "Category": "Offensive",
         "Type": "Scarce"
       },
-      "sourceRevision": "15616",
-      "ingestedAt": "2026-08-16T06:57:09.630Z"
+      "sourceRevision": "17501",
+      "ingestedAt": "2026-12-14T02:22:35.556Z"
     },
     "berthier-1892": {
       "name": "Berthier 1892",
@@ -647,8 +648,8 @@
         "HeavyMeleeDamage": "54",
         "StaminaConsumption": "25"
       },
-      "sourceRevision": "15765",
-      "ingestedAt": "2026-08-16T06:52:24.431Z"
+      "sourceRevision": "16450",
+      "ingestedAt": "2026-12-14T02:17:41.260Z"
     },
     "berthier-1892-deadeye": {
       "name": "Berthier 1892 Deadeye",
@@ -708,8 +709,8 @@
         "HeavyMeleeDamage": "54",
         "StaminaConsumption": "25"
       },
-      "sourceRevision": "15763",
-      "ingestedAt": "2026-08-16T06:53:12.443Z"
+      "sourceRevision": "16454",
+      "ingestedAt": "2026-12-14T02:18:29.383Z"
     },
     "berthier-1892-marksman": {
       "name": "Berthier 1892 Marksman",
@@ -769,15 +770,15 @@
         "HeavyMeleeDamage": "54",
         "StaminaConsumption": "25"
       },
-      "sourceRevision": "15766",
-      "ingestedAt": "2026-08-16T06:53:13.953Z"
+      "sourceRevision": "16452",
+      "ingestedAt": "2026-12-14T02:18:30.897Z"
     },
     "berthier-1892-riposte": {
       "name": "Berthier 1892 Riposte",
       "wikiUrl": "https://huntshowdown.wiki.gg/wiki/Weapons/Berthier_1892/Riposte",
       "infoboxTitle": "Berthier 1892 Riposte",
       "selectedBy": "canonical-title",
-      "variantCount": 3,
+      "variantCount": 4,
       "description": "French made, bolt-action carbine. High power for its light barrel. Partial reloads are punishing. Modified with a long bladed saber.",
       "dualWield": false,
       "ammo": {
@@ -827,18 +828,18 @@
         "ReloadSpeed": "2.7",
         "MuzzleVelocity": "590",
         "MeleeDamage": "82",
-        "HeavyMeleeDamage": "168",
+        "HeavyMeleeDamage": "238",
         "StaminaConsumption": "25"
       },
-      "sourceRevision": "15764",
-      "ingestedAt": "2026-08-16T06:53:15.461Z"
+      "sourceRevision": "17684",
+      "ingestedAt": "2026-12-14T02:18:32.401Z"
     },
     "big-dynamite-bundle": {
       "name": "Big Dynamite Bundle",
       "wikiUrl": "https://huntshowdown.wiki.gg/wiki/Consumables/Big_Dynamite_Bundle",
       "infoboxTitle": "Big Dynamite Bundle",
       "selectedBy": "canonical-title",
-      "variantCount": 3,
+      "variantCount": 4,
       "description": "A bundle of seven dynamite sticks, for when something really needs to be blown up.",
       "dualWield": false,
       "ammo": null,
@@ -846,6 +847,9 @@
       "acquisitionClasses": [],
       "priceStated": "110",
       "purchasable": true,
+      "capCategories": [
+        "Throwable"
+      ],
       "fields": {
         "Price": "110",
         "Update": "Update Early Access 0.1",
@@ -857,11 +861,8 @@
         "MeleeDamage": "13",
         "HeavyMeleeDamage": "27"
       },
-      "sourceRevision": "16069",
-      "ingestedAt": "2026-08-16T06:57:30.658Z",
-      "capCategories": [
-        "Throwable"
-      ]
+      "sourceRevision": "17580",
+      "ingestedAt": "2026-12-14T02:22:56.586Z"
     },
     "blade-seer": {
       "name": "Blade Seer",
@@ -885,7 +886,7 @@
         "Type": "Regular"
       },
       "sourceRevision": "15634",
-      "ingestedAt": "2026-08-16T06:56:45.604Z"
+      "ingestedAt": "2026-12-14T02:22:11.527Z"
     },
     "blank-fire-decoys": {
       "name": "Blank Fire Decoys",
@@ -910,8 +911,8 @@
         "MeleeDamage": "13",
         "HeavyMeleeDamage": "27"
       },
-      "sourceRevision": "13984",
-      "ingestedAt": "2026-08-16T06:55:38.077Z"
+      "sourceRevision": "16863",
+      "ingestedAt": "2026-12-14T02:21:02.521Z"
     },
     "blast-sense": {
       "name": "Blast Sense",
@@ -935,7 +936,7 @@
         "Type": "Regular"
       },
       "sourceRevision": "15635",
-      "ingestedAt": "2026-08-16T06:56:47.112Z"
+      "ingestedAt": "2026-12-14T02:22:13.019Z"
     },
     "bloodless": {
       "name": "Bloodless",
@@ -959,7 +960,7 @@
         "Type": "Regular"
       },
       "sourceRevision": "15607",
-      "ingestedAt": "2026-08-16T06:56:48.618Z"
+      "ingestedAt": "2026-12-14T02:22:14.765Z"
     },
     "bolt-thrower": {
       "name": "Bolt Thrower",
@@ -983,14 +984,14 @@
         "Type": "Regular"
       },
       "sourceRevision": "15465",
-      "ingestedAt": "2026-08-16T06:56:14.094Z"
+      "ingestedAt": "2026-12-14T02:21:40.187Z"
     },
     "bomb-lance": {
       "name": "Bomb Lance",
       "wikiUrl": "https://huntshowdown.wiki.gg/wiki/Weapons/Bomb_Lance",
       "infoboxTitle": "Bomb Lance",
       "selectedBy": "canonical-title",
-      "variantCount": 6,
+      "variantCount": 8,
       "description": "Bladed harpoon launcher, adapted to fire projectiles with a delayed explosive. Lethal at short range but cumbersome to reload.",
       "dualWield": false,
       "ammo": {
@@ -1050,16 +1051,16 @@
         "DropRange": "5",
         "RateofFire": "9",
         "CycleTime": "7.3",
-        "Spread": "37.5",
+        "Spread": "25",
         "ReloadSpeed": "6.9",
         "MuzzleVelocity": "60",
-        "MeleeDamage": "180",
-        "HeavyMeleeDamage": "360",
+        "MeleeDamage": "225",
+        "HeavyMeleeDamage": "450",
         "StaminaConsumption": "11",
-        "HeavyStaminaConsumption": "50"
+        "HeavyStaminaConsumption": "25"
       },
-      "sourceRevision": "15026",
-      "ingestedAt": "2026-08-16T06:52:12.416Z"
+      "sourceRevision": "17688",
+      "ingestedAt": "2026-12-14T02:17:29.349Z"
     },
     "bomb-launcher": {
       "name": "Bomb Launcher",
@@ -1134,14 +1135,14 @@
         "StaminaConsumption": "25"
       },
       "sourceRevision": "16194",
-      "ingestedAt": "2026-08-16T06:52:43.936Z"
+      "ingestedAt": "2026-12-14T02:18:00.893Z"
     },
     "bornheim-no-3": {
       "name": "Bornheim No. 3",
       "wikiUrl": "https://huntshowdown.wiki.gg/wiki/Weapons/Bornheim_No._3",
       "infoboxTitle": "Bornheim No. 3",
       "selectedBy": "canonical-title",
-      "variantCount": 8,
+      "variantCount": 9,
       "description": "German made, semi-automatic pistol. High fire-rate and velocity, and low recoil. Balanced by low power and wasteful reloads. Can be dual wielded.",
       "dualWield": true,
       "ammo": {
@@ -1202,15 +1203,15 @@
         "HeavyMeleeDamage": "31",
         "StaminaConsumption": "20"
       },
-      "sourceRevision": "16399",
-      "ingestedAt": "2026-08-16T06:51:46.893Z"
+      "sourceRevision": "16685",
+      "ingestedAt": "2026-12-14T02:17:03.745Z"
     },
     "bornheim-no-3-extended": {
       "name": "Bornheim No. 3 Extended",
       "wikiUrl": "https://huntshowdown.wiki.gg/wiki/Weapons/Bornheim_No._3/Extended",
       "infoboxTitle": "Bornheim No. 3 Extended",
       "selectedBy": "canonical-title",
-      "variantCount": 5,
+      "variantCount": 6,
       "description": "German made, semi-automatic pistol. High fire-rate and velocity, and low recoil. Balanced by low power and wasteful reloads. Modified with an extended ammo capacity. Can be dual wielded.",
       "dualWield": true,
       "ammo": {
@@ -1271,8 +1272,8 @@
         "HeavyMeleeDamage": "31",
         "StaminaConsumption": "20"
       },
-      "sourceRevision": "16403",
-      "ingestedAt": "2026-08-16T06:53:16.954Z"
+      "sourceRevision": "16687",
+      "ingestedAt": "2026-12-14T02:18:33.812Z"
     },
     "bornheim-no-3-match": {
       "name": "Bornheim No. 3 Match",
@@ -1341,14 +1342,14 @@
         "StaminaConsumption": "25"
       },
       "sourceRevision": "16287",
-      "ingestedAt": "2026-08-16T06:53:18.484Z"
+      "ingestedAt": "2026-12-14T02:18:35.298Z"
     },
     "bornheim-no-3-silencer": {
       "name": "Bornheim No. 3 Silencer",
       "wikiUrl": "https://huntshowdown.wiki.gg/wiki/Weapons/Bornheim_No._3/Silencer",
       "infoboxTitle": "Bornheim No. 3 Silencer",
       "selectedBy": "canonical-title",
-      "variantCount": 7,
+      "variantCount": 8,
       "description": "German made, semi-automatic pistol. High fire-rate and velocity, and low recoil. Balanced by low power and wasteful reloads. Modified with a silencer. Can be dual wielded.",
       "dualWield": true,
       "ammo": {
@@ -1409,8 +1410,8 @@
         "HeavyMeleeDamage": "31",
         "StaminaConsumption": "20"
       },
-      "sourceRevision": "16401",
-      "ingestedAt": "2026-08-16T06:53:19.962Z"
+      "sourceRevision": "16686",
+      "ingestedAt": "2026-12-14T02:18:36.812Z"
     },
     "bulletgrubber": {
       "name": "Bulletgrubber",
@@ -1433,8 +1434,8 @@
         "Category": "Supportive",
         "Type": "Regular"
       },
-      "sourceRevision": "15636",
-      "ingestedAt": "2026-08-16T06:56:11.090Z"
+      "sourceRevision": "17020",
+      "ingestedAt": "2026-12-14T02:21:37.002Z"
     },
     "bulwark": {
       "name": "Bulwark",
@@ -1458,14 +1459,245 @@
         "Type": "Regular"
       },
       "sourceRevision": "15608",
-      "ingestedAt": "2026-08-16T06:56:50.137Z"
+      "ingestedAt": "2026-12-14T02:22:16.033Z"
+    },
+    "burgess": {
+      "name": "Burgess",
+      "wikiUrl": "https://huntshowdown.wiki.gg/wiki/Weapons/Burgess",
+      "infoboxTitle": "Burgess",
+      "selectedBy": "canonical-title",
+      "variantCount": 2,
+      "description": "Burgess designed, slide-action, single barrel shotgun. Folding makes it a compact carry while still packing a punch.",
+      "dualWield": false,
+      "ammo": {
+        "accepted": [
+          {
+            "name": "Dragon Breath",
+            "id": "ammo-shotgun-dragon-breath",
+            "family": "shotgun",
+            "iconSlug": "Shell_Dragon_Breath",
+            "scarce": false,
+            "price": 20
+          },
+          {
+            "name": "Flechette",
+            "id": "ammo-shotgun-flechette",
+            "family": "shotgun",
+            "iconSlug": "Shell_Flechette",
+            "scarce": false,
+            "price": 40
+          },
+          {
+            "name": "Penny Shot Ammo",
+            "id": "ammo-shotgun-penny-shot",
+            "family": "shotgun",
+            "iconSlug": "Shell_Penny_Shot",
+            "scarce": false,
+            "price": 10
+          },
+          {
+            "name": "Slug",
+            "id": "ammo-shotgun-slug",
+            "family": "shotgun",
+            "iconSlug": "Shell_Slug",
+            "scarce": false,
+            "price": 130
+          }
+        ],
+        "reserve": {
+          "loaded": "6+1",
+          "extra": "6",
+          "perSlotOf": null,
+          "familySplit": false
+        }
+      },
+      "acquisition": null,
+      "acquisitionClasses": [],
+      "priceStated": "300",
+      "purchasable": true,
+      "fields": {
+        "Price": "300",
+        "Size": "3",
+        "Update": "Update 2.9",
+        "AmmoType": "Shells",
+        "Loaded": "6+1",
+        "Extra": "6",
+        "Damage": "207",
+        "DropRange": "25",
+        "RateofFire": "25",
+        "CycleTime": "1.4",
+        "Spread": "30",
+        "Sway": "77",
+        "VerticalRecoil": "26",
+        "ReloadSpeed": "9.2",
+        "MuzzleVelocity": "425",
+        "MeleeDamage": "27",
+        "HeavyMeleeDamage": "54",
+        "StaminaConsumption": "25"
+      },
+      "sourceRevision": "17342",
+      "ingestedAt": "2026-12-14T02:20:39.878Z"
+    },
+    "burgess-bayonet": {
+      "name": "Burgess Bayonet",
+      "wikiUrl": "https://huntshowdown.wiki.gg/wiki/Weapons/Burgess/Bayonet",
+      "infoboxTitle": "Burgess Bayonet",
+      "selectedBy": "canonical-title",
+      "variantCount": 2,
+      "description": "Burgess designed, slide-action, single barrel shotgun. Folding makes it a compact carry while still packing a punch. Modified with a bayonet for melee.",
+      "dualWield": false,
+      "ammo": {
+        "accepted": [
+          {
+            "name": "Dragon Breath",
+            "id": "ammo-shotgun-dragon-breath",
+            "family": "shotgun",
+            "iconSlug": "Shell_Dragon_Breath",
+            "scarce": false,
+            "price": 20
+          },
+          {
+            "name": "Flechette",
+            "id": "ammo-shotgun-flechette",
+            "family": "shotgun",
+            "iconSlug": "Shell_Flechette",
+            "scarce": false,
+            "price": 40
+          },
+          {
+            "name": "Penny Shot Ammo",
+            "id": "ammo-shotgun-penny-shot",
+            "family": "shotgun",
+            "iconSlug": "Shell_Penny_Shot",
+            "scarce": false,
+            "price": 10
+          },
+          {
+            "name": "Slug",
+            "id": "ammo-shotgun-slug",
+            "family": "shotgun",
+            "iconSlug": "Shell_Slug",
+            "scarce": false,
+            "price": 130
+          }
+        ],
+        "reserve": {
+          "loaded": "6+1",
+          "extra": "6",
+          "perSlotOf": null,
+          "familySplit": false
+        }
+      },
+      "acquisition": null,
+      "acquisitionClasses": [],
+      "priceStated": "320",
+      "purchasable": true,
+      "fields": {
+        "Price": "320",
+        "Size": "3",
+        "Update": "Update 2.9",
+        "AmmoType": "Shells",
+        "Loaded": "6+1",
+        "Extra": "6",
+        "Damage": "207",
+        "DropRange": "25",
+        "RateofFire": "25",
+        "CycleTime": "1.4",
+        "Spread": "30",
+        "Sway": "77",
+        "VerticalRecoil": "26",
+        "ReloadSpeed": "9.2",
+        "MuzzleVelocity": "425",
+        "MeleeDamage": "27",
+        "HeavyMeleeDamage": "238",
+        "StaminaConsumption": "25"
+      },
+      "sourceRevision": "17546",
+      "ingestedAt": "2026-12-14T02:20:41.399Z"
+    },
+    "burgess-trauma": {
+      "name": "Burgess Trauma",
+      "wikiUrl": "https://huntshowdown.wiki.gg/wiki/Weapons/Burgess/Trauma",
+      "infoboxTitle": "Burgess Trauma",
+      "selectedBy": "canonical-title",
+      "variantCount": 2,
+      "description": "Burgess designed, slide-action, single barrel shotgun. Folding makes it a compact carry while still packing a punch. Modified with a stock mounted bludgeon.",
+      "dualWield": false,
+      "ammo": {
+        "accepted": [
+          {
+            "name": "Dragon Breath",
+            "id": "ammo-shotgun-dragon-breath",
+            "family": "shotgun",
+            "iconSlug": "Shell_Dragon_Breath",
+            "scarce": false,
+            "price": 20
+          },
+          {
+            "name": "Flechette",
+            "id": "ammo-shotgun-flechette",
+            "family": "shotgun",
+            "iconSlug": "Shell_Flechette",
+            "scarce": false,
+            "price": 40
+          },
+          {
+            "name": "Penny Shot Ammo",
+            "id": "ammo-shotgun-penny-shot",
+            "family": "shotgun",
+            "iconSlug": "Shell_Penny_Shot",
+            "scarce": false,
+            "price": 10
+          },
+          {
+            "name": "Slug",
+            "id": "ammo-shotgun-slug",
+            "family": "shotgun",
+            "iconSlug": "Shell_Slug",
+            "scarce": false,
+            "price": 130
+          }
+        ],
+        "reserve": {
+          "loaded": "6+1",
+          "extra": "6",
+          "perSlotOf": null,
+          "familySplit": false
+        }
+      },
+      "acquisition": null,
+      "acquisitionClasses": [],
+      "priceStated": "340",
+      "purchasable": true,
+      "fields": {
+        "Price": "340",
+        "Size": "3",
+        "Update": "Update 2.9",
+        "AmmoType": "Shells",
+        "Loaded": "6+1",
+        "Extra": "6",
+        "Damage": "207",
+        "DropRange": "25",
+        "RateofFire": "25",
+        "CycleTime": "1.4",
+        "Spread": "30",
+        "Sway": "77",
+        "VerticalRecoil": "26",
+        "ReloadSpeed": "9.2",
+        "MuzzleVelocity": "425",
+        "MeleeDamage": "27",
+        "HeavyMeleeDamage": "216",
+        "StaminaConsumption": "25"
+      },
+      "sourceRevision": "17346",
+      "ingestedAt": "2026-12-14T02:20:42.878Z"
     },
     "caldwell-conversion-pistol": {
       "name": "Conversion",
       "wikiUrl": "https://huntshowdown.wiki.gg/wiki/Weapons/Conversion",
       "infoboxTitle": "Conversion",
       "selectedBy": "canonical-title",
-      "variantCount": 12,
+      "variantCount": 15,
       "description": "Caldwell made, single-action revolver. Slow to reload, but reliable and accurate. Converted to fire cartridges. Can be dual wielded.",
       "dualWield": true,
       "ammo": {
@@ -1518,15 +1750,15 @@
         "HeavyMeleeDamage": "31",
         "StaminaConsumption": "20"
       },
-      "sourceRevision": "16153",
-      "ingestedAt": "2026-08-16T06:51:43.889Z"
+      "sourceRevision": "17639",
+      "ingestedAt": "2026-12-14T02:17:00.838Z"
     },
     "caldwell-conversion-uppercut": {
       "name": "Uppercut",
       "wikiUrl": "https://huntshowdown.wiki.gg/wiki/Weapons/Uppercut",
       "infoboxTitle": "Uppercut",
       "selectedBy": "canonical-title",
-      "variantCount": 11,
+      "variantCount": 13,
       "description": "Caldwell made, single-action revolver. Based on the Conversion, this fires Long Ammo for more damage, but kicks like a mule. Can be dual wielded.",
       "dualWield": true,
       "ammo": {
@@ -1587,15 +1819,15 @@
         "HeavyMeleeDamage": "31",
         "StaminaConsumption": "20"
       },
-      "sourceRevision": "16179",
-      "ingestedAt": "2026-08-16T06:51:58.897Z"
+      "sourceRevision": "17680",
+      "ingestedAt": "2026-12-14T02:17:15.843Z"
     },
     "caldwell-pax": {
       "name": "Pax",
       "wikiUrl": "https://huntshowdown.wiki.gg/wiki/Weapons/Pax",
       "infoboxTitle": "Pax",
       "selectedBy": "canonical-title",
-      "variantCount": 11,
+      "variantCount": 13,
       "description": "Caldwell made, single-action revolver. Reliable, accurate, and sturdy. Once brought peace to the lawless west. Can be dual wielded.",
       "dualWield": true,
       "ammo": {
@@ -1672,15 +1904,15 @@
         "HeavyMeleeDamage": "31",
         "StaminaConsumption": "20"
       },
-      "sourceRevision": "16266",
-      "ingestedAt": "2026-08-16T06:51:48.413Z"
+      "sourceRevision": "17434",
+      "ingestedAt": "2026-12-14T02:17:05.233Z"
     },
     "caldwell-rival-78": {
       "name": "Rival 78",
       "wikiUrl": "https://huntshowdown.wiki.gg/wiki/Weapons/Rival_78",
       "infoboxTitle": "Rival 78",
       "selectedBy": "canonical-title",
-      "variantCount": 9,
+      "variantCount": 10,
       "description": "Caldwell made, break-action shotgun with two barrels. High damage but high pellet spread, two-tapping gives it an edge.",
       "dualWield": false,
       "ammo": {
@@ -1749,8 +1981,8 @@
         "HeavyMeleeDamage": "54",
         "StaminaConsumption": "25"
       },
-      "sourceRevision": "15751",
-      "ingestedAt": "2026-08-16T06:52:13.907Z"
+      "sourceRevision": "17458",
+      "ingestedAt": "2026-12-14T02:17:30.763Z"
     },
     "catalyst": {
       "name": "Catalyst",
@@ -1758,7 +1990,7 @@
       "infoboxTitle": "Catalyst",
       "selectedBy": "canonical-title",
       "variantCount": 1,
-      "description": "Unlock Conditional Trait Effects on the Beastface, Kiteskin, Vigilant, Pain Sense, and Frontiersman Traits. Conditional Effects activate when their base Trait is equipped.",
+      "description": "Unlock Conditional Trait Effects on the Beastface, Kiteskin, Vigilant, Pain Sense, Frontiersman, Lightfoot, Vulture and Shadow Leap Traits. Conditional Effects activate when their base Trait is equipped.",
       "dualWield": false,
       "ammo": null,
       "acquisition": "Scarce",
@@ -1768,18 +2000,19 @@
       "priceStated": null,
       "purchasable": null,
       "fields": {
+        "SealedCost": "2",
         "Category": "Supportive",
         "Type": "Scarce"
       },
-      "sourceRevision": "15637",
-      "ingestedAt": "2026-08-16T06:57:11.132Z"
+      "sourceRevision": "17505",
+      "ingestedAt": "2026-12-14T02:22:37.049Z"
     },
     "cavalry-saber": {
       "name": "Cavalry Saber",
       "wikiUrl": "https://huntshowdown.wiki.gg/wiki/Weapons/Cavalry_Saber",
       "infoboxTitle": "Cavalry Saber",
       "selectedBy": "canonical-title",
-      "variantCount": 7,
+      "variantCount": 8,
       "description": "One-handed saber in use since the Civil War. Lightweight with good reach.",
       "dualWield": false,
       "ammo": null,
@@ -1796,15 +2029,15 @@
         "StaminaConsumption": "10",
         "HeavyStaminaConsumption": "25"
       },
-      "sourceRevision": "15966",
-      "ingestedAt": "2026-08-16T06:51:51.419Z"
+      "sourceRevision": "16534",
+      "ingestedAt": "2026-12-14T02:17:08.327Z"
     },
     "centennial-pointman": {
       "name": "Centennial Pointman",
       "wikiUrl": "https://huntshowdown.wiki.gg/wiki/Weapons/Centennial/Pointman",
       "infoboxTitle": "Centennial Pointman",
       "selectedBy": "canonical-title",
-      "variantCount": 4,
+      "variantCount": 5,
       "description": "Winfield made, lever-action repeating rifle. High muzzle velocity and good damage at range. Shortened stock and modified with a mid-to-long-range scope.",
       "dualWield": false,
       "ammo": {
@@ -1881,15 +2114,15 @@
         "HeavyMeleeDamage": "31",
         "StaminaConsumption": "25"
       },
-      "sourceRevision": "15434",
-      "ingestedAt": "2026-08-16T06:53:21.470Z"
+      "sourceRevision": "17634",
+      "ingestedAt": "2026-12-14T02:18:38.395Z"
     },
     "centennial-shorty": {
       "name": "Centennial Shorty",
       "wikiUrl": "https://huntshowdown.wiki.gg/wiki/Weapons/Centennial/Shorty",
       "infoboxTitle": "Centennial Shorty",
       "selectedBy": "canonical-title",
-      "variantCount": 5,
+      "variantCount": 6,
       "description": "Winfield made, lever-action repeating rifle. High muzzle velocity and good damage at range. Shortened stock and barrel.",
       "dualWield": false,
       "ammo": {
@@ -1966,15 +2199,15 @@
         "HeavyMeleeDamage": "31",
         "StaminaConsumption": "25"
       },
-      "sourceRevision": "15214",
-      "ingestedAt": "2026-08-16T06:53:22.962Z"
+      "sourceRevision": "17630",
+      "ingestedAt": "2026-12-14T02:18:39.916Z"
     },
     "centennial-shorty-silencer": {
       "name": "Centennial Shorty Silencer",
       "wikiUrl": "https://huntshowdown.wiki.gg/wiki/Weapons/Centennial/Shorty_Silencer",
       "infoboxTitle": "Centennial Shorty Silencer",
       "selectedBy": "canonical-title",
-      "variantCount": 6,
+      "variantCount": 7,
       "description": "Winfield made, lever-action repeating rifle. High muzzle velocity and good damage at range. Shortened and modified with a silencer.",
       "dualWield": false,
       "ammo": {
@@ -2051,8 +2284,8 @@
         "HeavyMeleeDamage": "31",
         "StaminaConsumption": "25"
       },
-      "sourceRevision": "15215",
-      "ingestedAt": "2026-08-16T06:53:24.453Z"
+      "sourceRevision": "17632",
+      "ingestedAt": "2026-12-14T02:18:41.398Z"
     },
     "centennial-sniper": {
       "name": "Centennial Sniper",
@@ -2136,15 +2369,15 @@
         "HeavyMeleeDamage": "54",
         "StaminaConsumption": "25"
       },
-      "sourceRevision": "16151",
-      "ingestedAt": "2026-08-16T06:53:25.969Z"
+      "sourceRevision": "16509",
+      "ingestedAt": "2026-12-14T02:18:42.891Z"
     },
     "centennial-trauma": {
       "name": "Centennial Trauma",
       "wikiUrl": "https://huntshowdown.wiki.gg/wiki/Weapons/Centennial/Trauma",
       "infoboxTitle": "Centennial Trauma",
       "selectedBy": "canonical-title",
-      "variantCount": 6,
+      "variantCount": 7,
       "description": "Winfield made, lever-action repeating rifle. High muzzle velocity and good damage at range. Modified with a stock mounted bludgeon.",
       "dualWield": false,
       "ammo": {
@@ -2221,15 +2454,15 @@
         "HeavyMeleeDamage": "216",
         "StaminaConsumption": "40"
       },
-      "sourceRevision": "16152",
-      "ingestedAt": "2026-08-16T06:53:27.458Z"
+      "sourceRevision": "16511",
+      "ingestedAt": "2026-12-14T02:18:44.403Z"
     },
     "chaos-bomb": {
       "name": "Chaos Bomb",
       "wikiUrl": "https://huntshowdown.wiki.gg/wiki/Consumables/Chaos_Bomb",
       "infoboxTitle": "Chaos Bomb",
       "selectedBy": "canonical-title",
-      "variantCount": 1,
+      "variantCount": 2,
       "description": "Set of firecrackers that can be used to temporarily distract nearby enemies. Duration of about 30 seconds.",
       "dualWield": false,
       "ammo": null,
@@ -2237,6 +2470,9 @@
       "acquisitionClasses": [],
       "priceStated": "15",
       "purchasable": true,
+      "capCategories": [
+        "Throwable"
+      ],
       "fields": {
         "Price": "15",
         "Update": "Update Early Access 2.2",
@@ -2247,18 +2483,15 @@
         "MeleeDamage": "13",
         "HeavyMeleeDamage": "27"
       },
-      "sourceRevision": "10096",
-      "ingestedAt": "2026-08-16T06:57:39.662Z",
-      "capCategories": [
-        "Throwable"
-      ]
+      "sourceRevision": "17372",
+      "ingestedAt": "2026-12-14T02:23:05.575Z"
     },
     "choke-beetle": {
       "name": "Choke Beetle",
       "wikiUrl": "https://huntshowdown.wiki.gg/wiki/Consumables/Choke_Beetle",
       "infoboxTitle": "Choke Beetle",
       "selectedBy": "canonical-title",
-      "variantCount": 1,
+      "variantCount": 3,
       "description": "Choke Beetles are bred to find and track prey, giving Hunters a view from above. They have also evolved to explode into a cloud of suffocating gas, which they themselves are immune to.",
       "dualWield": false,
       "ammo": null,
@@ -2266,6 +2499,9 @@
       "acquisitionClasses": [],
       "priceStated": "22",
       "purchasable": true,
+      "capCategories": [
+        "Throwable"
+      ],
       "fields": {
         "Price": "22",
         "Update": "Update 1.13",
@@ -2278,11 +2514,8 @@
         "MeleeDamage": "13",
         "HeavyMeleeDamage": "27"
       },
-      "sourceRevision": "14806",
-      "ingestedAt": "2026-08-16T06:58:02.214Z",
-      "capCategories": [
-        "Throwable"
-      ]
+      "sourceRevision": "17605",
+      "ingestedAt": "2026-12-14T02:23:28.032Z"
     },
     "choke-bombs": {
       "name": "Choke Bombs",
@@ -2309,8 +2542,8 @@
         "MeleeDamage": "13",
         "HeavyMeleeDamage": "27"
       },
-      "sourceRevision": "16047",
-      "ingestedAt": "2026-08-16T06:55:50.083Z"
+      "sourceRevision": "17404",
+      "ingestedAt": "2026-12-14T02:21:14.518Z"
     },
     "chu-ko-nu": {
       "name": "Chu Ko Nu",
@@ -2371,14 +2604,14 @@
         "StaminaConsumption": "25"
       },
       "sourceRevision": "15216",
-      "ingestedAt": "2026-08-16T06:52:45.442Z"
+      "ingestedAt": "2026-12-14T02:18:02.274Z"
     },
     "combat-axe": {
       "name": "Combat Axe",
       "wikiUrl": "https://huntshowdown.wiki.gg/wiki/Weapons/Combat_Axe",
       "infoboxTitle": "Combat Axe",
       "selectedBy": "canonical-title",
-      "variantCount": 4,
+      "variantCount": 6,
       "description": "Two-handed axe that swings slowly but splits skulls.",
       "dualWield": false,
       "ammo": null,
@@ -2395,15 +2628,15 @@
         "StaminaConsumption": "17",
         "HeavyStaminaConsumption": "25"
       },
-      "sourceRevision": "15042",
-      "ingestedAt": "2026-08-16T06:51:52.894Z"
+      "sourceRevision": "17409",
+      "ingestedAt": "2026-12-14T02:17:09.833Z"
     },
     "concertina-bomb": {
       "name": "Concertina Bomb",
       "wikiUrl": "https://huntshowdown.wiki.gg/wiki/Consumables/Concertina_Bomb",
       "infoboxTitle": "Concertina Bomb",
       "selectedBy": "canonical-title",
-      "variantCount": 4,
+      "variantCount": 5,
       "description": "Spring-loaded razorwire coil that unfolded violently when thrown. Shreds and entangles anything that tries to move through.",
       "dualWield": false,
       "ammo": null,
@@ -2411,6 +2644,9 @@
       "acquisitionClasses": [],
       "priceStated": "38",
       "purchasable": true,
+      "capCategories": [
+        "Throwable"
+      ],
       "fields": {
         "Price": "38",
         "Update": "Update Early Access 0.1",
@@ -2421,11 +2657,8 @@
         "MeleeDamage": "52",
         "HeavyMeleeDamage": "112"
       },
-      "sourceRevision": "15277",
-      "ingestedAt": "2026-08-16T06:57:42.677Z",
-      "capCategories": [
-        "Throwable"
-      ]
+      "sourceRevision": "17425",
+      "ingestedAt": "2026-12-14T02:23:08.574Z"
     },
     "concertina-trip-mine": {
       "name": "Concertina Trip Mines",
@@ -2450,8 +2683,8 @@
         "MeleeDamage": "13",
         "HeavyMeleeDamage": "27"
       },
-      "sourceRevision": "16058",
-      "ingestedAt": "2026-08-16T06:55:42.560Z"
+      "sourceRevision": "16927",
+      "ingestedAt": "2026-12-14T02:21:06.986Z"
     },
     "conduit": {
       "name": "Conduit",
@@ -2476,14 +2709,14 @@
         "ConditionalEffect": "Solo"
       },
       "sourceRevision": "15706",
-      "ingestedAt": "2026-08-16T06:56:35.100Z"
+      "ingestedAt": "2026-12-14T02:22:01.022Z"
     },
     "conversion-chain-pistol": {
       "name": "Conversion Chain Pistol",
       "wikiUrl": "https://huntshowdown.wiki.gg/wiki/Weapons/Conversion/Chain_Pistol",
       "infoboxTitle": "Conversion Chain Pistol",
       "selectedBy": "canonical-title",
-      "variantCount": 14,
+      "variantCount": 17,
       "description": "Caldwell made, single-action revolver. Slow to reload, but reliable and accurate. Converted to fire cartridges. Modified with an extended chain cylinder. Can be dual wielded.",
       "dualWield": true,
       "ammo": {
@@ -2536,15 +2769,15 @@
         "HeavyMeleeDamage": "31",
         "StaminaConsumption": "20"
       },
-      "sourceRevision": "16154",
-      "ingestedAt": "2026-08-16T06:53:28.968Z"
+      "sourceRevision": "17637",
+      "ingestedAt": "2026-12-14T02:18:45.902Z"
     },
     "crossbow": {
       "name": "Crossbow",
       "wikiUrl": "https://huntshowdown.wiki.gg/wiki/Weapons/Crossbow",
       "infoboxTitle": "Crossbow",
       "selectedBy": "canonical-title",
-      "variantCount": 8,
+      "variantCount": 9,
       "description": "Crossbow that fires powerful bolts. Quiet at range, but cumbersome with a long reload. Bolts can be recovered and reused.",
       "dualWield": false,
       "ammo": {
@@ -2605,15 +2838,15 @@
         "HeavyMeleeDamage": "54",
         "StaminaConsumption": "25"
       },
-      "sourceRevision": "15045",
-      "ingestedAt": "2026-08-16T06:52:09.424Z"
+      "sourceRevision": "16521",
+      "ingestedAt": "2026-12-14T02:17:26.330Z"
     },
     "crossbow-deadeye": {
       "name": "Crossbow Deadeye",
       "wikiUrl": "https://huntshowdown.wiki.gg/wiki/Weapons/Crossbow/Deadeye",
       "infoboxTitle": "Crossbow Deadeye",
       "selectedBy": "canonical-title",
-      "variantCount": 3,
+      "variantCount": 4,
       "description": "Crossbow that fires powerful bolts. Quiet at range, but cumbersome with a long reload. Bolts can be recovered and reused. Modified with a mid-range scope.",
       "dualWield": false,
       "ammo": {
@@ -2674,15 +2907,15 @@
         "HeavyMeleeDamage": "54",
         "StaminaConsumption": "25"
       },
-      "sourceRevision": "15046",
-      "ingestedAt": "2026-08-16T06:53:30.472Z"
+      "sourceRevision": "16522",
+      "ingestedAt": "2026-12-14T02:18:47.392Z"
     },
     "crown-king-auto-5": {
       "name": "Auto-5",
       "wikiUrl": "https://huntshowdown.wiki.gg/wiki/Weapons/Auto-5",
       "infoboxTitle": "Auto-5",
       "selectedBy": "canonical-title",
-      "variantCount": 5,
+      "variantCount": 7,
       "description": "Crown & King made, semi-automatic shotgun. Dominates close range with high power and fire-rate, but has a strong recoil.",
       "dualWield": false,
       "ammo": {
@@ -2743,8 +2976,8 @@
         "HeavyMeleeDamage": "54",
         "StaminaConsumption": "25"
       },
-      "sourceRevision": "16186",
-      "ingestedAt": "2026-08-16T06:52:31.921Z"
+      "sourceRevision": "16618",
+      "ingestedAt": "2026-12-14T02:17:48.787Z"
     },
     "dark-dynamite-satchel": {
       "name": "Dark Dynamite Satchel",
@@ -2759,6 +2992,9 @@
       "acquisitionClasses": [],
       "priceStated": "100",
       "purchasable": true,
+      "capCategories": [
+        "Placeable"
+      ],
       "fields": {
         "Price": "100",
         "Update": "Update 2.1",
@@ -2769,11 +3005,8 @@
         "MeleeDamage": "13",
         "HeavyMeleeDamage": "27"
       },
-      "sourceRevision": "16070",
-      "ingestedAt": "2026-08-16T06:57:54.698Z",
-      "capCategories": [
-        "Placeable"
-      ]
+      "sourceRevision": "16921",
+      "ingestedAt": "2026-12-14T02:23:20.593Z"
     },
     "dauntless": {
       "name": "Dauntless",
@@ -2797,7 +3030,7 @@
         "Type": "Regular"
       },
       "sourceRevision": "15609",
-      "ingestedAt": "2026-08-16T06:56:39.601Z"
+      "ingestedAt": "2026-12-14T02:22:05.534Z"
     },
     "death-cheat": {
       "name": "Death Cheat",
@@ -2816,12 +3049,12 @@
       "priceStated": null,
       "purchasable": null,
       "fields": {
-        "StackLimit": "1",
+        "SealedCost": "3",
         "Category": "Supportive",
         "Type": "Burn, Scarce"
       },
-      "sourceRevision": "15641",
-      "ingestedAt": "2026-08-16T06:57:12.647Z"
+      "sourceRevision": "16845",
+      "ingestedAt": "2026-12-14T02:22:38.551Z"
     },
     "decoy-fuses": {
       "name": "Decoy Fuses",
@@ -2834,10 +3067,10 @@
       "ammo": null,
       "acquisition": null,
       "acquisitionClasses": [],
-      "priceStated": "30",
+      "priceStated": "15",
       "purchasable": true,
       "fields": {
-        "Price": "30",
+        "Price": "15",
         "Quantity": "5",
         "Update": "Update 1.3",
         "Unlock": "Bloodline Rank 52",
@@ -2847,8 +3080,8 @@
         "MeleeDamage": "13",
         "HeavyMeleeDamage": "27"
       },
-      "sourceRevision": "15183",
-      "ingestedAt": "2026-08-16T06:55:39.555Z"
+      "sourceRevision": "17250",
+      "ingestedAt": "2026-12-14T02:21:03.998Z"
     },
     "decoy-supply": {
       "name": "Decoy Supply",
@@ -2872,7 +3105,7 @@
         "Type": "Regular"
       },
       "sourceRevision": "15642",
-      "ingestedAt": "2026-08-16T06:56:51.612Z"
+      "ingestedAt": "2026-12-14T02:22:17.547Z"
     },
     "decoys": {
       "name": "Decoys",
@@ -2897,24 +3130,24 @@
         "MeleeDamage": "13",
         "HeavyMeleeDamage": "27"
       },
-      "sourceRevision": "10076",
-      "ingestedAt": "2026-08-16T06:55:36.552Z"
+      "sourceRevision": "16865",
+      "ingestedAt": "2026-12-14T02:21:00.983Z"
     },
     "derringer-pennyshot": {
       "name": "Derringer Pennyshot",
       "wikiUrl": "https://huntshowdown.wiki.gg/wiki/Tools/Derringer_Pennyshot",
       "infoboxTitle": "Derringer Pennyshot",
       "selectedBy": "canonical-title",
-      "variantCount": 4,
+      "variantCount": 6,
       "description": "A small, light pistol tool that holds two Penny Shot Ammo rounds. Perfect in a pinch.",
       "dualWield": false,
       "ammo": null,
       "acquisition": null,
       "acquisitionClasses": [],
-      "priceStated": "63",
+      "priceStated": "100",
       "purchasable": true,
       "fields": {
-        "Price": "63",
+        "Price": "100",
         "Update": "Update 1.14",
         "Unlock": "Bloodline Rank 17",
         "AmmoType": "Penny Shot",
@@ -2932,8 +3165,8 @@
         "MeleeDamage": "13",
         "HeavyMeleeDamage": "27"
       },
-      "sourceRevision": "16044",
-      "ingestedAt": "2026-08-16T06:55:51.563Z"
+      "sourceRevision": "17338",
+      "ingestedAt": "2026-12-14T02:21:15.993Z"
     },
     "determination": {
       "name": "Determination",
@@ -2957,7 +3190,7 @@
         "Type": "Regular"
       },
       "sourceRevision": "15643",
-      "ingestedAt": "2026-08-16T06:56:18.583Z"
+      "ingestedAt": "2026-12-14T02:21:44.550Z"
     },
     "doctor": {
       "name": "Doctor",
@@ -2981,7 +3214,7 @@
         "Type": "Regular"
       },
       "sourceRevision": "15610",
-      "ingestedAt": "2026-08-16T06:55:59.096Z"
+      "ingestedAt": "2026-12-14T02:21:24.997Z"
     },
     "dolch-96": {
       "name": "Dolch 96",
@@ -3033,8 +3266,8 @@
         "HeavyMeleeDamage": "31",
         "StaminaConsumption": "20"
       },
-      "sourceRevision": "15217",
-      "ingestedAt": "2026-08-16T06:52:03.429Z"
+      "sourceRevision": "16439",
+      "ingestedAt": "2026-12-14T02:17:20.334Z"
     },
     "dolch-96-bullseye": {
       "name": "Dolch 96 Bullseye",
@@ -3086,8 +3319,8 @@
         "HeavyMeleeDamage": "31",
         "StaminaConsumption": "20"
       },
-      "sourceRevision": "15218",
-      "ingestedAt": "2026-08-16T06:53:31.970Z"
+      "sourceRevision": "16441",
+      "ingestedAt": "2026-12-14T02:18:48.818Z"
     },
     "dolch-96-claw": {
       "name": "Dolch 96 Claw",
@@ -3135,12 +3368,12 @@
         "VerticalRecoil": "14",
         "ReloadSpeed": "6",
         "MuzzleVelocity": "440",
-        "MeleeDamage": "52",
+        "MeleeDamage": "59",
         "HeavyMeleeDamage": "105",
         "StaminaConsumption": "25"
       },
-      "sourceRevision": "16078",
-      "ingestedAt": "2026-08-16T06:53:33.461Z"
+      "sourceRevision": "17547",
+      "ingestedAt": "2026-12-14T02:18:50.306Z"
     },
     "dolch-96-precision": {
       "name": "Dolch 96 Precision",
@@ -3192,15 +3425,15 @@
         "HeavyMeleeDamage": "54",
         "StaminaConsumption": "25"
       },
-      "sourceRevision": "16206",
-      "ingestedAt": "2026-08-16T06:53:34.966Z"
+      "sourceRevision": "16442",
+      "ingestedAt": "2026-12-14T02:18:51.811Z"
     },
     "drilling": {
       "name": "Drilling",
       "wikiUrl": "https://huntshowdown.wiki.gg/wiki/Weapons/Drilling",
       "infoboxTitle": "Drilling",
       "selectedBy": "canonical-title",
-      "variantCount": 5,
+      "variantCount": 6,
       "description": "German made, break-action combination firearm with two rifle barrels and single shotgun underbarrel. Highly flexible.",
       "dualWield": false,
       "ammo": {
@@ -3251,7 +3484,7 @@
             "family": "shotgun",
             "iconSlug": "Shell_Slug",
             "scarce": false,
-            "price": 65
+            "price": 40
           }
         ],
         "reserve": {
@@ -3285,15 +3518,15 @@
         "HeavyMeleeDamage": "54",
         "StaminaConsumption": "25"
       },
-      "sourceRevision": "16155",
-      "ingestedAt": "2026-08-16T06:52:25.912Z"
+      "sourceRevision": "17641",
+      "ingestedAt": "2026-12-14T02:17:42.783Z"
     },
     "drilling-hatchet": {
       "name": "Drilling Hatchet",
       "wikiUrl": "https://huntshowdown.wiki.gg/wiki/Weapons/Drilling/Hatchet",
       "infoboxTitle": "Drilling Hatchet",
       "selectedBy": "canonical-title",
-      "variantCount": 4,
+      "variantCount": 5,
       "description": "German made, break-action combination firearm with two rifle barrels and single shotgun underbarrel. Highly flexible. Shortened and modified with an axe blade.",
       "dualWield": false,
       "ammo": {
@@ -3344,7 +3577,7 @@
             "family": "shotgun",
             "iconSlug": "Shell_Slug",
             "scarce": false,
-            "price": 65
+            "price": 40
           }
         ],
         "reserve": {
@@ -3378,15 +3611,15 @@
         "HeavyMeleeDamage": "150",
         "StaminaConsumption": "25"
       },
-      "sourceRevision": "16157",
-      "ingestedAt": "2026-08-16T06:53:36.479Z"
+      "sourceRevision": "17645",
+      "ingestedAt": "2026-12-14T02:18:53.310Z"
     },
     "drilling-shorty": {
       "name": "Drilling Shorty",
       "wikiUrl": "https://huntshowdown.wiki.gg/wiki/Weapons/Drilling/Shorty",
       "infoboxTitle": "Drilling Shorty",
       "selectedBy": "canonical-title",
-      "variantCount": 4,
+      "variantCount": 5,
       "description": "German made, break-action combination firearm with two rifle barrels and single shotgun underbarrel. Highly flexible. Shortened stock and barrel.",
       "dualWield": false,
       "ammo": {
@@ -3437,7 +3670,7 @@
             "family": "shotgun",
             "iconSlug": "Shell_Slug",
             "scarce": false,
-            "price": 65
+            "price": 40
           }
         ],
         "reserve": {
@@ -3471,15 +3704,15 @@
         "HeavyMeleeDamage": "31",
         "StaminaConsumption": "20"
       },
-      "sourceRevision": "16156",
-      "ingestedAt": "2026-08-16T06:53:37.971Z"
+      "sourceRevision": "17643",
+      "ingestedAt": "2026-12-14T02:18:54.807Z"
     },
     "dusters": {
       "name": "Dusters",
       "wikiUrl": "https://huntshowdown.wiki.gg/wiki/Tools/Dusters",
       "infoboxTitle": "Dusters",
       "selectedBy": "canonical-title",
-      "variantCount": 11,
+      "variantCount": 12,
       "description": "Brass knuckles worn on the hand for blunt and brutal punches.",
       "dualWield": false,
       "ammo": null,
@@ -3496,15 +3729,15 @@
         "StaminaConsumption": "5",
         "HeavyStaminaConsumption": "10"
       },
-      "sourceRevision": "16066",
-      "ingestedAt": "2026-08-16T06:55:27.542Z"
+      "sourceRevision": "17612",
+      "ingestedAt": "2026-12-14T02:20:51.976Z"
     },
     "dynamite-bundle": {
       "name": "Dynamite Bundle",
       "wikiUrl": "https://huntshowdown.wiki.gg/wiki/Consumables/Dynamite_Bundle",
       "infoboxTitle": "Dynamite Bundle",
       "selectedBy": "canonical-title",
-      "variantCount": 5,
+      "variantCount": 6,
       "description": "A bundle of several dynamite sticks. Why only bring one?",
       "dualWield": false,
       "ammo": null,
@@ -3512,6 +3745,9 @@
       "acquisitionClasses": [],
       "priceStated": "75",
       "purchasable": true,
+      "capCategories": [
+        "Throwable"
+      ],
       "fields": {
         "Price": "75",
         "Update": "Update Early Access 0.1",
@@ -3523,18 +3759,15 @@
         "MeleeDamage": "13",
         "HeavyMeleeDamage": "27"
       },
-      "sourceRevision": "16068",
-      "ingestedAt": "2026-08-16T06:57:29.164Z",
-      "capCategories": [
-        "Throwable"
-      ]
+      "sourceRevision": "17586",
+      "ingestedAt": "2026-12-14T02:22:55.065Z"
     },
     "dynamite-stick": {
       "name": "Dynamite Stick",
       "wikiUrl": "https://huntshowdown.wiki.gg/wiki/Consumables/Dynamite_Stick",
       "infoboxTitle": "Dynamite Stick",
       "selectedBy": "canonical-title",
-      "variantCount": 5,
+      "variantCount": 6,
       "description": "A dynamite stick that detonates with a massive blast after four seconds.",
       "dualWield": false,
       "ammo": null,
@@ -3542,6 +3775,9 @@
       "acquisitionClasses": [],
       "priceStated": "18",
       "purchasable": true,
+      "capCategories": [
+        "Throwable"
+      ],
       "fields": {
         "Price": "18",
         "Update": "Update Early Access 0.1",
@@ -3553,11 +3789,8 @@
         "MeleeDamage": "13",
         "HeavyMeleeDamage": "27"
       },
-      "sourceRevision": "14715",
-      "ingestedAt": "2026-08-16T06:57:27.658Z",
-      "capCategories": [
-        "Throwable"
-      ]
+      "sourceRevision": "17273",
+      "ingestedAt": "2026-12-14T02:22:53.591Z"
     },
     "fanning": {
       "name": "Fanning",
@@ -3581,7 +3814,7 @@
         "Type": "Regular"
       },
       "sourceRevision": "15466",
-      "ingestedAt": "2026-08-16T06:55:56.096Z"
+      "ingestedAt": "2026-12-14T02:21:22.000Z"
     },
     "fast-fingers": {
       "name": "Fast Fingers",
@@ -3605,14 +3838,14 @@
         "Type": "Regular"
       },
       "sourceRevision": "15644",
-      "ingestedAt": "2026-08-16T06:56:53.125Z"
+      "ingestedAt": "2026-12-14T02:22:19.038Z"
     },
     "fire-beetle": {
       "name": "Fire Beetle",
       "wikiUrl": "https://huntshowdown.wiki.gg/wiki/Consumables/Fire_Beetle",
       "infoboxTitle": "Fire Beetle",
       "selectedBy": "canonical-title",
-      "variantCount": 1,
+      "variantCount": 3,
       "description": "Fire Beetles are bred to find and track prey, giving Hunters a view from above. Upon death or command, they will burst into flames that burn everything they touch.",
       "dualWield": false,
       "ammo": null,
@@ -3620,6 +3853,9 @@
       "acquisitionClasses": [],
       "priceStated": "57",
       "purchasable": true,
+      "capCategories": [
+        "Throwable"
+      ],
       "fields": {
         "Price": "57",
         "Update": "Update 1.14",
@@ -3631,11 +3867,8 @@
         "MeleeDamage": "13",
         "HeavyMeleeDamage": "27"
       },
-      "sourceRevision": "14807",
-      "ingestedAt": "2026-08-16T06:58:05.187Z",
-      "capCategories": [
-        "Throwable"
-      ]
+      "sourceRevision": "17606",
+      "ingestedAt": "2026-12-14T02:23:31.095Z"
     },
     "fire-bomb": {
       "name": "Fire Bomb",
@@ -3650,6 +3883,9 @@
       "acquisitionClasses": [],
       "priceStated": "30",
       "purchasable": true,
+      "capCategories": [
+        "Throwable"
+      ],
       "fields": {
         "Price": "30",
         "Update": "Update Early Access 0.1",
@@ -3661,18 +3897,15 @@
         "MeleeDamage": "13",
         "HeavyMeleeDamage": "27"
       },
-      "sourceRevision": "15394",
-      "ingestedAt": "2026-08-16T06:57:35.157Z",
-      "capCategories": [
-        "Throwable"
-      ]
+      "sourceRevision": "16905",
+      "ingestedAt": "2026-12-14T02:23:01.091Z"
     },
     "first-aid-kit": {
       "name": "First Aid Kit",
       "wikiUrl": "https://huntshowdown.wiki.gg/wiki/Tools/First_Aid_Kit",
       "infoboxTitle": "First Aid Kit",
       "selectedBy": "canonical-title",
-      "variantCount": 15,
+      "variantCount": 18,
       "description": "A bag of medical supplies that heal 50 health and stop bleeding. Can be used three times.",
       "dualWield": false,
       "ammo": null,
@@ -3688,8 +3921,8 @@
         "MeleeDamage": "13",
         "HeavyMeleeDamage": "27"
       },
-      "sourceRevision": "15293",
-      "ingestedAt": "2026-08-16T06:55:23.072Z"
+      "sourceRevision": "17378",
+      "ingestedAt": "2026-12-14T02:20:47.422Z"
     },
     "flame-rifle": {
       "name": "Flame Rifle",
@@ -3724,7 +3957,7 @@
         "StaminaConsumption": "25"
       },
       "sourceRevision": "15222",
-      "ingestedAt": "2026-08-16T06:53:01.938Z"
+      "ingestedAt": "2026-12-14T02:18:18.875Z"
     },
     "flare-pistol": {
       "name": "Flare Pistol",
@@ -3758,8 +3991,8 @@
         "MeleeDamage": "13",
         "HeavyMeleeDamage": "27"
       },
-      "sourceRevision": "16048",
-      "ingestedAt": "2026-08-16T06:55:32.079Z"
+      "sourceRevision": "16869",
+      "ingestedAt": "2026-12-14T02:20:56.495Z"
     },
     "flash-bomb": {
       "name": "Flash Bomb",
@@ -3774,6 +4007,9 @@
       "acquisitionClasses": [],
       "priceStated": "25",
       "purchasable": true,
+      "capCategories": [
+        "Throwable"
+      ],
       "fields": {
         "Price": "25",
         "Update": "Update Early Access 1.0",
@@ -3784,18 +4020,15 @@
         "MeleeDamage": "13",
         "HeavyMeleeDamage": "27"
       },
-      "sourceRevision": "10105",
-      "ingestedAt": "2026-08-16T06:57:41.174Z",
-      "capCategories": [
-        "Throwable"
-      ]
+      "sourceRevision": "16967",
+      "ingestedAt": "2026-12-14T02:23:07.076Z"
     },
     "frag-bomb": {
       "name": "Frag Bomb",
       "wikiUrl": "https://huntshowdown.wiki.gg/wiki/Consumables/Frag_Bomb",
       "infoboxTitle": "Frag Bomb",
       "selectedBy": "canonical-title",
-      "variantCount": 6,
+      "variantCount": 7,
       "description": "Frag bombs send lethal shrapnel over a large area, lacerating nearby enemies. However, unlike Dynamite, the blast is not strong enough to destroy doors or concertina wire.",
       "dualWield": false,
       "ammo": null,
@@ -3803,6 +4036,9 @@
       "acquisitionClasses": [],
       "priceStated": "103",
       "purchasable": true,
+      "capCategories": [
+        "Throwable"
+      ],
       "fields": {
         "Price": "103",
         "Update": "Update Early Access 0.1",
@@ -3814,11 +4050,8 @@
         "MeleeDamage": "13",
         "HeavyMeleeDamage": "27"
       },
-      "sourceRevision": "14717",
-      "ingestedAt": "2026-08-16T06:57:32.155Z",
-      "capCategories": [
-        "Throwable"
-      ]
+      "sourceRevision": "17592",
+      "ingestedAt": "2026-12-14T02:22:58.086Z"
     },
     "frontier-73c": {
       "name": "Frontier 73C",
@@ -3903,7 +4136,7 @@
         "StaminaConsumption": "25"
       },
       "sourceRevision": "16291",
-      "ingestedAt": "2026-08-16T06:52:10.907Z"
+      "ingestedAt": "2026-12-14T02:17:27.884Z"
     },
     "frontier-73c-marksman": {
       "name": "Frontier 73C Marksman",
@@ -3988,7 +4221,7 @@
         "StaminaConsumption": "25"
       },
       "sourceRevision": "16293",
-      "ingestedAt": "2026-08-16T06:53:39.488Z"
+      "ingestedAt": "2026-12-14T02:18:56.404Z"
     },
     "frontier-73c-silencer": {
       "name": "Frontier 73C Silencer",
@@ -4073,7 +4306,7 @@
         "StaminaConsumption": "25"
       },
       "sourceRevision": "16295",
-      "ingestedAt": "2026-08-16T06:53:40.969Z"
+      "ingestedAt": "2026-12-14T02:18:57.903Z"
     },
     "frontiersman": {
       "name": "Frontiersman",
@@ -4098,14 +4331,14 @@
         "ConditionalEffect": "Solo, Catalyst"
       },
       "sourceRevision": "15707",
-      "ingestedAt": "2026-08-16T06:56:03.572Z"
+      "ingestedAt": "2026-12-14T02:21:29.509Z"
     },
     "fusees": {
       "name": "Fusees",
       "wikiUrl": "https://huntshowdown.wiki.gg/wiki/Tools/Fusees",
       "infoboxTitle": "Fusees",
       "selectedBy": "canonical-title",
-      "variantCount": 4,
+      "variantCount": 5,
       "description": "Handheld railroad flares used for illuminating dark areas and for signalling. Can ignite flammable materials. Comes in a pack of five.",
       "dualWield": false,
       "ammo": null,
@@ -4124,8 +4357,8 @@
         "MeleeDamage": "13",
         "HeavyMeleeDamage": "27"
       },
-      "sourceRevision": "14698",
-      "ingestedAt": "2026-08-16T06:55:33.543Z"
+      "sourceRevision": "16871",
+      "ingestedAt": "2026-12-14T02:20:57.991Z"
     },
     "gator-legs": {
       "name": "Gator Legs",
@@ -4149,7 +4382,7 @@
         "Type": "Regular"
       },
       "sourceRevision": "15619",
-      "ingestedAt": "2026-08-16T06:56:54.628Z"
+      "ingestedAt": "2026-12-14T02:22:20.570Z"
     },
     "ghoul": {
       "name": "Ghoul",
@@ -4173,7 +4406,7 @@
         "Type": "Regular"
       },
       "sourceRevision": "15647",
-      "ingestedAt": "2026-08-16T06:56:17.116Z"
+      "ingestedAt": "2026-12-14T02:21:43.009Z"
     },
     "greyhound": {
       "name": "Greyhound",
@@ -4197,14 +4430,14 @@
         "Type": "Regular"
       },
       "sourceRevision": "15620",
-      "ingestedAt": "2026-08-16T06:56:05.097Z"
+      "ingestedAt": "2026-12-14T02:21:31.000Z"
     },
     "hand-crossbow": {
       "name": "Hand Crossbow",
       "wikiUrl": "https://huntshowdown.wiki.gg/wiki/Weapons/Hand_Crossbow",
       "infoboxTitle": "Hand Crossbow",
       "selectedBy": "canonical-title",
-      "variantCount": 6,
+      "variantCount": 7,
       "description": "Hand Crossbow that fires compact bolts. Quiet at range and convenient to carry. Bolts can be retrieved and reused.",
       "dualWield": false,
       "ammo": {
@@ -4273,15 +4506,15 @@
         "HeavyMeleeDamage": "27",
         "StaminaConsumption": "10"
       },
-      "sourceRevision": "16235",
-      "ingestedAt": "2026-08-16T06:51:49.886Z"
+      "sourceRevision": "16660",
+      "ingestedAt": "2026-12-14T02:17:06.833Z"
     },
     "haymaker": {
       "name": "Haymaker",
       "wikiUrl": "https://huntshowdown.wiki.gg/wiki/Weapons/Haymaker",
       "infoboxTitle": "Haymaker",
       "selectedBy": "canonical-title",
-      "variantCount": 5,
+      "variantCount": 7,
       "description": "Re-envisioned, single-action combination revolver with an additional shotgun barrel. A Long Ammo conversion of the LeMat.",
       "dualWield": false,
       "ammo": {
@@ -4316,7 +4549,7 @@
             "family": "shotgun",
             "iconSlug": "Shell_Slug",
             "scarce": false,
-            "price": 65
+            "price": 40
           },
           {
             "name": "Starshell",
@@ -4358,8 +4591,8 @@
         "HeavyMeleeDamage": "31",
         "StaminaConsumption": "20"
       },
-      "sourceRevision": "16189",
-      "ingestedAt": "2026-08-16T06:52:36.417Z"
+      "sourceRevision": "17647",
+      "ingestedAt": "2026-12-14T02:17:53.359Z"
     },
     "heavy-knife": {
       "name": "Heavy Knife",
@@ -4381,10 +4614,10 @@
         "MeleeDamage": "72",
         "HeavyMeleeDamage": "120",
         "StaminaConsumption": "9",
-        "HeavyStaminaConsumption": "25"
+        "HeavyStaminaConsumption": "20"
       },
-      "sourceRevision": "16046",
-      "ingestedAt": "2026-08-16T06:55:26.070Z"
+      "sourceRevision": "17563",
+      "ingestedAt": "2026-12-14T02:20:50.396Z"
     },
     "hellfire-bomb": {
       "name": "Hellfire Bomb",
@@ -4399,6 +4632,9 @@
       "acquisitionClasses": [],
       "priceStated": "70",
       "purchasable": true,
+      "capCategories": [
+        "Throwable"
+      ],
       "fields": {
         "Price": "70",
         "Update": "Update Early Access 2.2",
@@ -4409,11 +4645,8 @@
         "MeleeDamage": "13",
         "HeavyMeleeDamage": "27"
       },
-      "sourceRevision": "15398",
-      "ingestedAt": "2026-08-16T06:57:56.203Z",
-      "capCategories": [
-        "Throwable"
-      ]
+      "sourceRevision": "16930",
+      "ingestedAt": "2026-12-14T02:23:22.089Z"
     },
     "hive-bomb": {
       "name": "Hive Bomb",
@@ -4428,6 +4661,9 @@
       "acquisitionClasses": [],
       "priceStated": "40",
       "purchasable": true,
+      "capCategories": [
+        "Throwable"
+      ],
       "fields": {
         "Price": "40",
         "Update": "Update Early Access 2.0",
@@ -4438,11 +4674,8 @@
         "MeleeDamage": "13",
         "HeavyMeleeDamage": "27"
       },
-      "sourceRevision": "16074",
-      "ingestedAt": "2026-08-16T06:57:38.168Z",
-      "capCategories": [
-        "Throwable"
-      ]
+      "sourceRevision": "16959",
+      "ingestedAt": "2026-12-14T02:23:04.068Z"
     },
     "homestead-78": {
       "name": "Homestead 78",
@@ -4518,8 +4751,8 @@
         "HeavyMeleeDamage": "54",
         "StaminaConsumption": "25"
       },
-      "sourceRevision": "15736",
-      "ingestedAt": "2026-08-16T06:53:03.454Z"
+      "sourceRevision": "17423",
+      "ingestedAt": "2026-12-14T02:18:20.372Z"
     },
     "hornskin": {
       "name": "Hornskin",
@@ -4543,7 +4776,7 @@
         "Type": "Regular"
       },
       "sourceRevision": "15611",
-      "ingestedAt": "2026-08-16T06:56:56.129Z"
+      "ingestedAt": "2026-12-14T02:22:22.036Z"
     },
     "hundred-hands": {
       "name": "Hundred Hands",
@@ -4567,14 +4800,14 @@
         "Type": "Regular"
       },
       "sourceRevision": "15468",
-      "ingestedAt": "2026-08-16T06:56:26.113Z"
+      "ingestedAt": "2026-12-14T02:21:52.020Z"
     },
     "hunting-bow": {
       "name": "Hunting Bow",
       "wikiUrl": "https://huntshowdown.wiki.gg/wiki/Weapons/Hunting_Bow",
       "infoboxTitle": "Hunting Bow",
       "selectedBy": "canonical-title",
-      "variantCount": 10,
+      "variantCount": 11,
       "description": "Hunting Bow that fires arrows a great distance. Perfect for stealth. Arrows can be recovered and reused.",
       "dualWield": false,
       "ammo": {
@@ -4606,8 +4839,8 @@
         ],
         "reserve": {
           "loaded": "1",
-          "extra": "16 (8 per slot)",
-          "perSlotOf": 8,
+          "extra": "12 (6 per slot)",
+          "perSlotOf": 6,
           "familySplit": false
         }
       },
@@ -4621,7 +4854,7 @@
         "Update": "Update 1.6.1",
         "AmmoType": "Special",
         "Loaded": "1",
-        "Extra": "16 (8 per slot)",
+        "Extra": "12 (6 per slot)",
         "Damage": "250",
         "DropRange": "30",
         "RateofFire": "51",
@@ -4635,8 +4868,8 @@
         "HeavyMeleeDamage": "31",
         "StaminaConsumption": "25"
       },
-      "sourceRevision": "16269",
-      "ingestedAt": "2026-08-16T06:52:01.899Z"
+      "sourceRevision": "16623",
+      "ingestedAt": "2026-12-14T02:17:18.845Z"
     },
     "infantry-73l": {
       "name": "Infantry 73L",
@@ -4720,8 +4953,8 @@
         "HeavyMeleeDamage": "54",
         "StaminaConsumption": "25"
       },
-      "sourceRevision": "15263",
-      "ingestedAt": "2026-08-16T06:52:46.940Z"
+      "sourceRevision": "17023",
+      "ingestedAt": "2026-12-14T02:18:03.871Z"
     },
     "infantry-73l-bayonet": {
       "name": "Infantry 73L Bayonet",
@@ -4802,11 +5035,11 @@
         "ReloadSpeed": "17.9",
         "MuzzleVelocity": "400",
         "MeleeDamage": "27",
-        "HeavyMeleeDamage": "168",
+        "HeavyMeleeDamage": "238",
         "StaminaConsumption": "25"
       },
-      "sourceRevision": "15262",
-      "ingestedAt": "2026-08-16T06:53:42.475Z"
+      "sourceRevision": "17548",
+      "ingestedAt": "2026-12-14T02:18:59.413Z"
     },
     "infantry-73l-sniper": {
       "name": "Infantry 73L Sniper",
@@ -4890,8 +5123,8 @@
         "HeavyMeleeDamage": "54",
         "StaminaConsumption": "25"
       },
-      "sourceRevision": "15261",
-      "ingestedAt": "2026-08-16T06:53:43.977Z"
+      "sourceRevision": "17027",
+      "ingestedAt": "2026-12-14T02:19:00.921Z"
     },
     "iron-eye": {
       "name": "Iron Eye",
@@ -4915,14 +5148,14 @@
         "Type": "Regular"
       },
       "sourceRevision": "15591",
-      "ingestedAt": "2026-08-16T06:56:12.580Z"
+      "ingestedAt": "2026-12-14T02:21:38.521Z"
     },
     "katana": {
       "name": "Katana",
       "wikiUrl": "https://huntshowdown.wiki.gg/wiki/Weapons/Katana",
       "infoboxTitle": "Katana",
       "selectedBy": "canonical-title",
-      "variantCount": 5,
+      "variantCount": 6,
       "description": "Two-handed, single-edged sword. Swift and sharp enough to pierce the sturdiest armor.",
       "dualWield": false,
       "ammo": null,
@@ -4939,8 +5172,8 @@
         "StaminaConsumption": "25",
         "HeavyStaminaConsumption": "35"
       },
-      "sourceRevision": "15067",
-      "ingestedAt": "2026-08-16T06:53:07.954Z"
+      "sourceRevision": "16520",
+      "ingestedAt": "2026-12-14T02:18:24.807Z"
     },
     "kiteskin": {
       "name": "Kiteskin",
@@ -4965,14 +5198,14 @@
         "ConditionalEffect": "Catalyst"
       },
       "sourceRevision": "15704",
-      "ingestedAt": "2026-08-16T06:56:06.578Z"
+      "ingestedAt": "2026-12-14T02:21:32.517Z"
     },
     "knife": {
       "name": "Knife",
       "wikiUrl": "https://huntshowdown.wiki.gg/wiki/Tools/Knife",
       "infoboxTitle": "Knife",
       "selectedBy": "canonical-title",
-      "variantCount": 14,
+      "variantCount": 15,
       "description": "An all-purpose tool and melee weapon that has saved many lives – and taken just as many.",
       "dualWield": false,
       "ammo": null,
@@ -4984,20 +5217,20 @@
         "Price": "40",
         "Update": "Update Early Access 0.1",
         "Unlock": "Bloodline Rank 1",
-        "MeleeDamage": "52",
+        "MeleeDamage": "59",
         "HeavyMeleeDamage": "105",
-        "StaminaConsumption": "20",
+        "StaminaConsumption": "13",
         "HeavyStaminaConsumption": "25"
       },
-      "sourceRevision": "16218",
-      "ingestedAt": "2026-08-16T06:55:24.541Z"
+      "sourceRevision": "17564",
+      "ingestedAt": "2026-12-14T02:20:48.969Z"
     },
     "knuckle-knife": {
       "name": "Knuckle Knife",
       "wikiUrl": "https://huntshowdown.wiki.gg/wiki/Tools/Knuckle_Knife",
       "infoboxTitle": "Knuckle Knife",
       "selectedBy": "canonical-title",
-      "variantCount": 10,
+      "variantCount": 11,
       "description": "The savage knuckle knife is a roughshod specialization for close quarters combat, suited for both bludgeoning and brutal thrusting deathblows.",
       "dualWield": false,
       "ammo": null,
@@ -5014,8 +5247,8 @@
         "StaminaConsumption": "8",
         "HeavyStaminaConsumption": "21"
       },
-      "sourceRevision": "16045",
-      "ingestedAt": "2026-08-16T06:55:48.560Z"
+      "sourceRevision": "17615",
+      "ingestedAt": "2026-12-14T02:21:12.993Z"
     },
     "krag-bayonet": {
       "name": "Krag Bayonet",
@@ -5080,18 +5313,18 @@
         "ReloadSpeed": "11.1",
         "MuzzleVelocity": "610",
         "MeleeDamage": "27",
-        "HeavyMeleeDamage": "168",
+        "HeavyMeleeDamage": "238",
         "StaminaConsumption": "25"
       },
-      "sourceRevision": "15567",
-      "ingestedAt": "2026-08-16T06:53:45.491Z"
+      "sourceRevision": "17549",
+      "ingestedAt": "2026-12-14T02:19:02.328Z"
     },
     "krag-m1894": {
       "name": "Krag",
       "wikiUrl": "https://huntshowdown.wiki.gg/wiki/Weapons/Krag",
       "infoboxTitle": "Krag",
       "selectedBy": "canonical-title",
-      "variantCount": 7,
+      "variantCount": 8,
       "description": "Springfield made, bolt-action rifle. High fire-rate and ability to top off are offset by lower damage than other rifles.",
       "dualWield": false,
       "ammo": {
@@ -5152,15 +5385,15 @@
         "HeavyMeleeDamage": "54",
         "StaminaConsumption": "25"
       },
-      "sourceRevision": "15566",
-      "ingestedAt": "2026-08-16T06:52:27.427Z"
+      "sourceRevision": "17474",
+      "ingestedAt": "2026-12-14T02:17:44.265Z"
     },
     "krag-silencer": {
       "name": "Krag Silencer",
       "wikiUrl": "https://huntshowdown.wiki.gg/wiki/Weapons/Krag/Silencer",
       "infoboxTitle": "Krag Silencer",
       "selectedBy": "canonical-title",
-      "variantCount": 4,
+      "variantCount": 5,
       "description": "Springfield made, bolt-action rifle. High fire-rate and ability to top off are offset by lower damage than other rifles. Modified with a silencer.",
       "dualWield": false,
       "ammo": {
@@ -5221,8 +5454,8 @@
         "HeavyMeleeDamage": "54",
         "StaminaConsumption": "25"
       },
-      "sourceRevision": "16195",
-      "ingestedAt": "2026-08-16T06:53:46.971Z"
+      "sourceRevision": "17653",
+      "ingestedAt": "2026-12-14T02:19:03.829Z"
     },
     "krag-sniper": {
       "name": "Krag Sniper",
@@ -5291,14 +5524,136 @@
         "StaminaConsumption": "25"
       },
       "sourceRevision": "15568",
-      "ingestedAt": "2026-08-16T06:53:48.487Z"
+      "ingestedAt": "2026-12-14T02:19:05.396Z"
+    },
+    "lancaster": {
+      "name": "Lancaster",
+      "wikiUrl": "https://huntshowdown.wiki.gg/wiki/Weapons/Lancaster",
+      "infoboxTitle": "Lancaster",
+      "selectedBy": "canonical-title",
+      "variantCount": 1,
+      "description": "Lancaster designed, break-action, multi-barreled pistol. A high powered, fast firing handgun with long reaload.",
+      "dualWield": true,
+      "ammo": {
+        "accepted": [
+          {
+            "name": "High Velocity Ammo",
+            "id": "ammo-medium-high-velocity",
+            "family": "medium",
+            "iconSlug": "Medium_High_Velocity",
+            "scarce": false,
+            "price": 60
+          },
+          {
+            "name": "Poison Ammo",
+            "id": "ammo-medium-poison",
+            "family": "medium",
+            "iconSlug": "Medium_Poison",
+            "scarce": false,
+            "price": 50
+          }
+        ],
+        "reserve": {
+          "loaded": "4",
+          "extra": "12",
+          "perSlotOf": null,
+          "familySplit": false
+        }
+      },
+      "acquisition": null,
+      "acquisitionClasses": [],
+      "priceStated": "100",
+      "purchasable": true,
+      "fields": {
+        "Price": "100",
+        "Size": "1",
+        "Update": "Update 2.9.1",
+        "AmmoType": "Medium",
+        "Loaded": "4",
+        "Extra": "12",
+        "Damage": "110",
+        "DropRange": "65",
+        "RateofFire": "24",
+        "CycleTime": "0.65",
+        "Spread": "35",
+        "Sway": "128",
+        "VerticalRecoil": "12",
+        "ReloadSpeed": "6.9",
+        "MuzzleVelocity": "250",
+        "MeleeDamage": "13",
+        "HeavyMeleeDamage": "31",
+        "StaminaConsumption": "20"
+      },
+      "sourceRevision": "17578",
+      "ingestedAt": "2026-12-14T02:20:44.408Z"
+    },
+    "lancaster-cleaver": {
+      "name": "Lancaster Cleaver",
+      "wikiUrl": "https://huntshowdown.wiki.gg/wiki/Weapons/Lancaster/Cleaver",
+      "infoboxTitle": "Lancaster Cleaver",
+      "selectedBy": "canonical-title",
+      "variantCount": 1,
+      "description": "Lancaster designed, break-action, multi-barreled pistol. A high powered, fast firing handgun with long reaload. The attached cleaver inflicts the same brutal effects as the Heavy Knife.",
+      "dualWield": true,
+      "ammo": {
+        "accepted": [
+          {
+            "name": "High Velocity Ammo",
+            "id": "ammo-medium-high-velocity",
+            "family": "medium",
+            "iconSlug": "Medium_High_Velocity",
+            "scarce": false,
+            "price": 60
+          },
+          {
+            "name": "Poison Ammo",
+            "id": "ammo-medium-poison",
+            "family": "medium",
+            "iconSlug": "Medium_Poison",
+            "scarce": false,
+            "price": 50
+          }
+        ],
+        "reserve": {
+          "loaded": "4",
+          "extra": "12",
+          "perSlotOf": null,
+          "familySplit": false
+        }
+      },
+      "acquisition": null,
+      "acquisitionClasses": [],
+      "priceStated": "110",
+      "purchasable": true,
+      "fields": {
+        "Price": "110",
+        "Size": "1",
+        "Update": "Update 2.9.1",
+        "AmmoType": "Medium",
+        "Loaded": "4",
+        "Extra": "12",
+        "Damage": "110",
+        "DropRange": "65",
+        "RateofFire": "24",
+        "CycleTime": "0.65",
+        "Spread": "35",
+        "Sway": "128",
+        "VerticalRecoil": "12",
+        "ReloadSpeed": "6.9",
+        "MuzzleVelocity": "250",
+        "MeleeDamage": "72",
+        "HeavyMeleeDamage": "120",
+        "StaminaConsumption": "20"
+      },
+      "sourceRevision": "17575",
+      "ingestedAt": "2026-12-14T02:20:45.880Z"
     },
     "lebel-1886": {
       "name": "Lebel 1886",
       "wikiUrl": "https://huntshowdown.wiki.gg/wiki/Weapons/Lebel_1886",
       "infoboxTitle": "Lebel 1886",
       "selectedBy": "canonical-title",
-      "variantCount": 6,
+      "variantCount": 7,
       "description": "French made, bolt-action rifle. High magazine capacity, damage, and velocity are offset with a slow and wasteful reload.",
       "dualWield": false,
       "ammo": {
@@ -5351,8 +5706,8 @@
         "HeavyMeleeDamage": "54",
         "StaminaConsumption": "25"
       },
-      "sourceRevision": "15570",
-      "ingestedAt": "2026-08-16T06:52:30.433Z"
+      "sourceRevision": "16610",
+      "ingestedAt": "2026-12-14T02:17:47.269Z"
     },
     "lebel-1886-aperture": {
       "name": "Lebel 1886 Aperture",
@@ -5412,15 +5767,15 @@
         "HeavyMeleeDamage": "54",
         "StaminaConsumption": "25"
       },
-      "sourceRevision": "15571",
-      "ingestedAt": "2026-08-16T06:53:49.984Z"
+      "sourceRevision": "16609",
+      "ingestedAt": "2026-12-14T02:19:06.920Z"
     },
     "lebel-1886-marksman": {
       "name": "Lebel 1886 Marksman",
       "wikiUrl": "https://huntshowdown.wiki.gg/wiki/Weapons/Lebel_1886/Marksman",
       "infoboxTitle": "Lebel 1886 Marksman",
       "selectedBy": "canonical-title",
-      "variantCount": 5,
+      "variantCount": 6,
       "description": "French made, bolt-action rifle. High magazine capacity, damage, and velocity are offset with a slow and wasteful reload. Modified with a mid-to-long-range scope.",
       "dualWield": false,
       "ammo": {
@@ -5473,15 +5828,15 @@
         "HeavyMeleeDamage": "54",
         "StaminaConsumption": "25"
       },
-      "sourceRevision": "15573",
-      "ingestedAt": "2026-08-16T06:53:51.491Z"
+      "sourceRevision": "16612",
+      "ingestedAt": "2026-12-14T02:19:08.406Z"
     },
     "lebel-1886-talon": {
       "name": "Lebel 1886 Talon",
       "wikiUrl": "https://huntshowdown.wiki.gg/wiki/Weapons/Lebel_1886/Talon",
       "infoboxTitle": "Lebel 1886 Talon",
       "selectedBy": "canonical-title",
-      "variantCount": 3,
+      "variantCount": 4,
       "description": "French made, bolt-action rifle. High magazine capacity, damage, and velocity are offset with a slow and wasteful reload. Modified with a stock-mounted blade.",
       "dualWield": false,
       "ammo": {
@@ -5534,15 +5889,15 @@
         "HeavyMeleeDamage": "54",
         "StaminaConsumption": "25"
       },
-      "sourceRevision": "15572",
-      "ingestedAt": "2026-08-16T06:53:52.985Z"
+      "sourceRevision": "16611",
+      "ingestedAt": "2026-12-14T02:19:09.807Z"
     },
     "lemat-carbine": {
       "name": "LeMat Carbine",
       "wikiUrl": "https://huntshowdown.wiki.gg/wiki/Weapons/LeMat/Carbine",
       "infoboxTitle": "LeMat Carbine",
       "selectedBy": "canonical-title",
-      "variantCount": 5,
+      "variantCount": 6,
       "description": "Re-envisioned, single-action combination revolver with an additional shotgun barrel. High capacity and strong at close range. Extended stock and barrel.",
       "dualWield": false,
       "ammo": {
@@ -5554,6 +5909,14 @@
             "iconSlug": "Compact_Full_Metal_Jacket",
             "scarce": false,
             "price": 50
+          },
+          {
+            "name": "High Velocity Ammo",
+            "id": "ammo-compact-high-velocity",
+            "family": "compact",
+            "iconSlug": "Compact_High_Velocity",
+            "scarce": false,
+            "price": 60
           },
           {
             "name": "Incendiary Ammo",
@@ -5577,7 +5940,7 @@
             "family": "shotgun",
             "iconSlug": "Shell_Slug",
             "scarce": false,
-            "price": 65
+            "price": 40
           },
           {
             "name": "Starshell",
@@ -5619,15 +5982,15 @@
         "HeavyMeleeDamage": "54",
         "StaminaConsumption": "25"
       },
-      "sourceRevision": "15077",
-      "ingestedAt": "2026-08-16T06:53:54.494Z"
+      "sourceRevision": "17649",
+      "ingestedAt": "2026-12-14T02:19:11.400Z"
     },
     "lemat-carbine-marksman": {
       "name": "LeMat Carbine Marksman",
       "wikiUrl": "https://huntshowdown.wiki.gg/wiki/Weapons/LeMat/Carbine_Marksman",
       "infoboxTitle": "LeMat Carbine Marksman",
       "selectedBy": "canonical-title",
-      "variantCount": 3,
+      "variantCount": 4,
       "description": "Re-envisioned, single-action combination revolver with an additional shotgun barrel. High capacity and strong at close range. Extended stock and barrel, modified with a Marksman scope.",
       "dualWield": false,
       "ammo": {
@@ -5639,6 +6002,14 @@
             "iconSlug": "Compact_Full_Metal_Jacket",
             "scarce": false,
             "price": 50
+          },
+          {
+            "name": "High Velocity Ammo",
+            "id": "ammo-compact-high-velocity",
+            "family": "compact",
+            "iconSlug": "Compact_High_Velocity",
+            "scarce": false,
+            "price": 60
           },
           {
             "name": "Incendiary Ammo",
@@ -5662,7 +6033,7 @@
             "family": "shotgun",
             "iconSlug": "Shell_Slug",
             "scarce": false,
-            "price": 65
+            "price": 40
           },
           {
             "name": "Starshell",
@@ -5704,15 +6075,15 @@
         "HeavyMeleeDamage": "54",
         "StaminaConsumption": "25"
       },
-      "sourceRevision": "15078",
-      "ingestedAt": "2026-08-16T06:53:55.982Z"
+      "sourceRevision": "17651",
+      "ingestedAt": "2026-12-14T02:19:12.924Z"
     },
     "lemat-mark-ii": {
       "name": "LeMat",
       "wikiUrl": "https://huntshowdown.wiki.gg/wiki/Weapons/LeMat",
       "infoboxTitle": "LeMat",
       "selectedBy": "canonical-title",
-      "variantCount": 9,
+      "variantCount": 11,
       "description": "Re-envisioned, single-action combination revolver with an additional shotgun barrel. High capacity and strong at close range. Can be dual wielded.",
       "dualWield": true,
       "ammo": {
@@ -5724,6 +6095,14 @@
             "iconSlug": "Compact_Full_Metal_Jacket",
             "scarce": false,
             "price": 50
+          },
+          {
+            "name": "High Velocity Ammo",
+            "id": "ammo-compact-high-velocity",
+            "family": "compact",
+            "iconSlug": "Compact_High_Velocity",
+            "scarce": false,
+            "price": 60
           },
           {
             "name": "Incendiary Ammo",
@@ -5747,7 +6126,7 @@
             "family": "shotgun",
             "iconSlug": "Shell_Slug",
             "scarce": false,
-            "price": 65
+            "price": 40
           },
           {
             "name": "Starshell",
@@ -5760,7 +6139,7 @@
         ],
         "reserve": {
           "loaded": "9 / 1",
-          "extra": "18 / 3",
+          "extra": "12 / 1",
           "perSlotOf": null,
           "familySplit": true
         }
@@ -5775,8 +6154,8 @@
         "Update": "Update Early Access 6.0",
         "AmmoType": "Compact",
         "Loaded": "9 / 1",
-        "Extra": "18 / 3",
-        "Damage": "97",
+        "Extra": "12 / 1",
+        "Damage": "87",
         "DropRange": "75 / 10",
         "RateofFire": "25 / 12",
         "CycleTime": "1.3 / 5.2",
@@ -5784,13 +6163,13 @@
         "Sway": "128",
         "VerticalRecoil": "6 / 35",
         "ReloadSpeed": "15.8 / 3.9",
-        "MuzzleVelocity": "375 / 350",
+        "MuzzleVelocity": "345 / 350",
         "MeleeDamage": "13",
         "HeavyMeleeDamage": "31",
         "StaminaConsumption": "20"
       },
-      "sourceRevision": "16190",
-      "ingestedAt": "2026-08-16T06:51:55.894Z"
+      "sourceRevision": "17551",
+      "ingestedAt": "2026-12-14T02:17:12.772Z"
     },
     "levering": {
       "name": "Levering",
@@ -5814,7 +6193,7 @@
         "Type": "Regular"
       },
       "sourceRevision": "15592",
-      "ingestedAt": "2026-08-16T06:55:57.565Z"
+      "ingestedAt": "2026-12-14T02:21:23.534Z"
     },
     "lightfoot": {
       "name": "Lightfoot",
@@ -5822,7 +6201,7 @@
       "infoboxTitle": "Lightfoot",
       "selectedBy": "canonical-title",
       "variantCount": 1,
-      "description": "Vault, fall and climb ladders silently. Also reduces the sound of walking through Noise Traps.",
+      "description": "Vault, fall and climb ladders silently. Also reduces the sound of walking through Noise Traps.\nCATALYST: Your Hunter won't break branches.",
       "dualWield": false,
       "ammo": null,
       "acquisition": "Regular",
@@ -5835,10 +6214,11 @@
         "Cost": "5",
         "Unlock": "Bloodline Rank 1",
         "Category": "Movement",
-        "Type": "Regular"
+        "Type": "Regular",
+        "ConditionalEffect": "Catalyst"
       },
-      "sourceRevision": "15622",
-      "ingestedAt": "2026-08-16T06:56:08.086Z"
+      "sourceRevision": "16598",
+      "ingestedAt": "2026-12-14T02:21:34.006Z"
     },
     "liquid-fire-bomb": {
       "name": "Liquid Fire Bomb",
@@ -5853,6 +6233,9 @@
       "acquisitionClasses": [],
       "priceStated": "35",
       "purchasable": true,
+      "capCategories": [
+        "Throwable"
+      ],
       "fields": {
         "Price": "35",
         "Update": "Update Early Access 2.3",
@@ -5864,18 +6247,50 @@
         "MeleeDamage": "13",
         "HeavyMeleeDamage": "27"
       },
-      "sourceRevision": "15396",
-      "ingestedAt": "2026-08-16T06:57:36.669Z",
-      "capCategories": [
-        "Throwable"
-      ]
+      "sourceRevision": "16909",
+      "ingestedAt": "2026-12-14T02:23:02.595Z"
+    },
+    "long-derringer": {
+      "name": "Long Derringer",
+      "wikiUrl": "https://huntshowdown.wiki.gg/wiki/Tools/Long_Derringer",
+      "infoboxTitle": "Long Derringer",
+      "selectedBy": "canonical-title",
+      "variantCount": 2,
+      "description": "A small, light pistol tool that holds a single Long Ammo shot. Perfect in a pinch.",
+      "dualWield": false,
+      "ammo": null,
+      "acquisition": null,
+      "acquisitionClasses": [],
+      "priceStated": "100",
+      "purchasable": true,
+      "fields": {
+        "Price": "100",
+        "Update": "Update 2.9.1",
+        "Unlock": "Bloodline Rank 17",
+        "AmmoType": "Long",
+        "Loaded": "1",
+        "Extra": "2",
+        "Damage": "116",
+        "DropRange": "40",
+        "RateofFire": "12",
+        "CycleTime": "0.6",
+        "Spread": "50",
+        "Sway": "113",
+        "VerticalRecoil": "45",
+        "ReloadSpeed": "4.9",
+        "MuzzleVelocity": "250",
+        "MeleeDamage": "13",
+        "HeavyMeleeDamage": "27"
+      },
+      "sourceRevision": "17577",
+      "ingestedAt": "2026-12-14T02:21:18.916Z"
     },
     "machete": {
       "name": "Machete",
       "wikiUrl": "https://huntshowdown.wiki.gg/wiki/Weapons/Machete",
       "infoboxTitle": "Machete",
       "selectedBy": "canonical-title",
-      "variantCount": 5,
+      "variantCount": 6,
       "description": "One-handed machete, reliable and convenient to carry.",
       "dualWield": false,
       "ammo": null,
@@ -5892,8 +6307,8 @@
         "StaminaConsumption": "15",
         "HeavyStaminaConsumption": "20"
       },
-      "sourceRevision": "15079",
-      "ingestedAt": "2026-08-16T06:52:48.426Z"
+      "sourceRevision": "17655",
+      "ingestedAt": "2026-12-14T02:18:05.276Z"
     },
     "magpie": {
       "name": "Magpie",
@@ -5918,7 +6333,7 @@
         "ConditionalEffect": "Solo"
       },
       "sourceRevision": "15708",
-      "ingestedAt": "2026-08-16T06:56:36.614Z"
+      "ingestedAt": "2026-12-14T02:22:02.519Z"
     },
     "mako-1895": {
       "name": "Mako 1895",
@@ -5979,7 +6394,7 @@
         "StaminaConsumption": "25"
       },
       "sourceRevision": "16297",
-      "ingestedAt": "2026-08-16T06:52:49.940Z"
+      "ingestedAt": "2026-12-14T02:18:06.800Z"
     },
     "mako-1895-aperture": {
       "name": "Mako 1895 Aperture",
@@ -6040,7 +6455,7 @@
         "StaminaConsumption": "25"
       },
       "sourceRevision": "16301",
-      "ingestedAt": "2026-08-16T06:53:57.492Z"
+      "ingestedAt": "2026-12-14T02:19:14.316Z"
     },
     "mako-1895-claw": {
       "name": "Mako 1895 Claw",
@@ -6101,14 +6516,14 @@
         "StaminaConsumption": "25"
       },
       "sourceRevision": "16299",
-      "ingestedAt": "2026-08-16T06:53:58.988Z"
+      "ingestedAt": "2026-12-14T02:19:15.817Z"
     },
     "marathon": {
       "name": "Marathon",
       "wikiUrl": "https://huntshowdown.wiki.gg/wiki/Weapons/Marathon",
       "infoboxTitle": "Marathon",
       "selectedBy": "canonical-title",
-      "variantCount": 6,
+      "variantCount": 7,
       "description": "Caldwell made, pump-action rifle. Good cycle rate and high capacity, but has a wasteful reload.",
       "dualWield": false,
       "ammo": {
@@ -6177,8 +6592,8 @@
         "HeavyMeleeDamage": "54",
         "StaminaConsumption": "25"
       },
-      "sourceRevision": "16405",
-      "ingestedAt": "2026-08-16T06:52:51.448Z"
+      "sourceRevision": "17657",
+      "ingestedAt": "2026-12-14T02:18:08.274Z"
     },
     "marathon-swift": {
       "name": "Marathon Swift",
@@ -6254,8 +6669,8 @@
         "HeavyMeleeDamage": "54",
         "StaminaConsumption": "25"
       },
-      "sourceRevision": "16407",
-      "ingestedAt": "2026-08-16T06:54:00.505Z"
+      "sourceRevision": "17083",
+      "ingestedAt": "2026-12-14T02:19:17.436Z"
     },
     "martialist": {
       "name": "Martialist",
@@ -6279,7 +6694,7 @@
         "Type": "Regular"
       },
       "sourceRevision": "15602",
-      "ingestedAt": "2026-08-16T06:56:57.619Z"
+      "ingestedAt": "2026-12-14T02:22:23.558Z"
     },
     "martini-henry-deadeye": {
       "name": "Martini-Henry Deadeye",
@@ -6356,7 +6771,7 @@
         "StaminaConsumption": "25"
       },
       "sourceRevision": "16159",
-      "ingestedAt": "2026-08-16T06:54:01.996Z"
+      "ingestedAt": "2026-12-14T02:19:18.910Z"
     },
     "martini-henry-ic1": {
       "name": "Martini-Henry",
@@ -6432,8 +6847,8 @@
         "HeavyMeleeDamage": "54",
         "StaminaConsumption": "25"
       },
-      "sourceRevision": "16388",
-      "ingestedAt": "2026-08-16T06:52:21.420Z"
+      "sourceRevision": "17424",
+      "ingestedAt": "2026-12-14T02:17:38.357Z"
     },
     "martini-henry-ironside": {
       "name": "Martini-Henry Ironside",
@@ -6510,7 +6925,7 @@
         "StaminaConsumption": "25"
       },
       "sourceRevision": "16162",
-      "ingestedAt": "2026-08-16T06:54:03.485Z"
+      "ingestedAt": "2026-12-14T02:19:20.407Z"
     },
     "martini-henry-marksman": {
       "name": "Martini-Henry Marksman",
@@ -6587,7 +7002,7 @@
         "StaminaConsumption": "25"
       },
       "sourceRevision": "16161",
-      "ingestedAt": "2026-08-16T06:54:04.995Z"
+      "ingestedAt": "2026-12-14T02:19:21.932Z"
     },
     "martini-henry-riposte": {
       "name": "Martini-Henry Riposte",
@@ -6660,18 +7075,18 @@
         "ReloadSpeed": "2.7",
         "MuzzleVelocity": "400",
         "MeleeDamage": "82",
-        "HeavyMeleeDamage": "168",
+        "HeavyMeleeDamage": "238",
         "StaminaConsumption": "25"
       },
-      "sourceRevision": "16257",
-      "ingestedAt": "2026-08-16T06:54:06.491Z"
+      "sourceRevision": "17552",
+      "ingestedAt": "2026-12-14T02:19:23.408Z"
     },
     "maynard-sniper": {
       "name": "Maynard Sniper",
       "wikiUrl": "https://huntshowdown.wiki.gg/wiki/Weapons/Maynard_Sniper",
       "infoboxTitle": "Maynard Sniper",
       "selectedBy": "canonical-title",
-      "variantCount": 3,
+      "variantCount": 4,
       "description": "A scoped rifle with high damage and medium ammo. Requires a two-stage reload with the placement of a percussion cap.",
       "dualWield": false,
       "ammo": {
@@ -6732,15 +7147,15 @@
         "HeavyMeleeDamage": "54",
         "StaminaConsumption": "25"
       },
-      "sourceRevision": "15090",
-      "ingestedAt": "2026-08-16T06:52:52.939Z"
+      "sourceRevision": "17395",
+      "ingestedAt": "2026-12-14T02:18:09.805Z"
     },
     "maynard-sniper-silencer": {
       "name": "Maynard Sniper Silencer",
       "wikiUrl": "https://huntshowdown.wiki.gg/wiki/Weapons/Maynard_Sniper/Silencer",
       "infoboxTitle": "Maynard Sniper Silencer",
       "selectedBy": "canonical-title",
-      "variantCount": 2,
+      "variantCount": 3,
       "description": "A scoped rifle with high damage and medium ammo. Requires a two-stage reload with the placement of a percussion cap. Modified with a silencer.",
       "dualWield": false,
       "ammo": {
@@ -6801,34 +7216,34 @@
         "HeavyMeleeDamage": "54",
         "StaminaConsumption": "25"
       },
-      "sourceRevision": "15091",
-      "ingestedAt": "2026-08-16T06:54:07.999Z"
+      "sourceRevision": "17394",
+      "ingestedAt": "2026-12-14T02:19:24.821Z"
     },
     "medical-pack": {
       "name": "Medical Pack",
       "wikiUrl": "https://huntshowdown.wiki.gg/wiki/Consumables/Medical_Pack",
       "infoboxTitle": "Medical Pack",
       "selectedBy": "canonical-title",
-      "variantCount": 2,
+      "variantCount": 3,
       "description": "A portable medical kit that heals 100 health. Deployable in active health emergencies.",
       "dualWield": false,
       "ammo": null,
       "acquisition": null,
       "acquisitionClasses": [],
-      "priceStated": "35",
+      "priceStated": "15",
       "purchasable": true,
+      "capCategories": [
+        "Placeable"
+      ],
       "fields": {
-        "Price": "35",
+        "Price": "15",
         "Update": "Update 1.13",
         "Unlock": "Bloodline Rank 1",
         "MeleeDamage": "13",
         "HeavyMeleeDamage": "31"
       },
-      "sourceRevision": "15196",
-      "ingestedAt": "2026-08-16T06:57:51.693Z",
-      "capCategories": [
-        "Placeable"
-      ]
+      "sourceRevision": "17594",
+      "ingestedAt": "2026-12-14T02:23:17.612Z"
     },
     "mithridatist": {
       "name": "Mithridatist",
@@ -6852,7 +7267,7 @@
         "Type": "Regular"
       },
       "sourceRevision": "16392",
-      "ingestedAt": "2026-08-16T06:56:59.134Z"
+      "ingestedAt": "2026-12-14T02:22:25.050Z"
     },
     "mosin-nagant-avtomat": {
       "name": "Mosin-Nagant Avtomat",
@@ -6890,10 +7305,10 @@
       },
       "acquisition": null,
       "acquisitionClasses": [],
-      "priceStated": "1250",
+      "priceStated": "850",
       "purchasable": true,
       "fields": {
-        "Price": "1250",
+        "Price": "850",
         "Size": "5",
         "Update": "Update Early Access 0.1",
         "AmmoType": "Special Long",
@@ -6912,8 +7327,8 @@
         "HeavyMeleeDamage": "54",
         "StaminaConsumption": "25"
       },
-      "sourceRevision": "15582",
-      "ingestedAt": "2026-08-16T06:52:33.439Z"
+      "sourceRevision": "17553",
+      "ingestedAt": "2026-12-14T02:17:50.266Z"
     },
     "mosin-nagant-bayonet": {
       "name": "Mosin-Nagant Bayonet",
@@ -6970,18 +7385,18 @@
         "ReloadSpeed": "3.7",
         "MuzzleVelocity": "615",
         "MeleeDamage": "27",
-        "HeavyMeleeDamage": "168",
+        "HeavyMeleeDamage": "238",
         "StaminaConsumption": "25"
       },
-      "sourceRevision": "15580",
-      "ingestedAt": "2026-08-16T06:54:15.512Z"
+      "sourceRevision": "17554",
+      "ingestedAt": "2026-12-14T02:19:32.347Z"
     },
     "mosin-nagant-m1891": {
       "name": "Mosin-Nagant",
       "wikiUrl": "https://huntshowdown.wiki.gg/wiki/Weapons/Mosin-Nagant",
       "infoboxTitle": "Mosin-Nagant",
       "selectedBy": "canonical-title",
-      "variantCount": 11,
+      "variantCount": 12,
       "description": "Russian made, bolt-action rifle. Powerful, fast, and can be reloaded with a stripper clip.",
       "dualWield": false,
       "ammo": {
@@ -7034,15 +7449,15 @@
         "HeavyMeleeDamage": "54",
         "StaminaConsumption": "25"
       },
-      "sourceRevision": "15579",
-      "ingestedAt": "2026-08-16T06:52:28.922Z"
+      "sourceRevision": "17421",
+      "ingestedAt": "2026-12-14T02:17:45.788Z"
     },
     "mosin-nagant-sniper": {
       "name": "Mosin-Nagant Sniper",
       "wikiUrl": "https://huntshowdown.wiki.gg/wiki/Weapons/Mosin-Nagant/Sniper",
       "infoboxTitle": "Mosin-Nagant Sniper",
       "selectedBy": "canonical-title",
-      "variantCount": 5,
+      "variantCount": 6,
       "description": "Russian made, bolt-action rifle. Powerful and fast, but incompatible with stripper clips. Modified with a long-range scope.",
       "dualWield": false,
       "ammo": {
@@ -7095,8 +7510,8 @@
         "HeavyMeleeDamage": "54",
         "StaminaConsumption": "25"
       },
-      "sourceRevision": "15581",
-      "ingestedAt": "2026-08-16T06:54:17.009Z"
+      "sourceRevision": "17306",
+      "ingestedAt": "2026-12-14T02:19:33.924Z"
     },
     "mosin-obrez": {
       "name": "Mosin Obrez",
@@ -7156,8 +7571,8 @@
         "HeavyMeleeDamage": "31",
         "StaminaConsumption": "25"
       },
-      "sourceRevision": "16164",
-      "ingestedAt": "2026-08-16T06:52:54.435Z"
+      "sourceRevision": "17430",
+      "ingestedAt": "2026-12-14T02:18:11.281Z"
     },
     "mosin-obrez-extended": {
       "name": "Mosin Obrez Extended",
@@ -7217,8 +7632,8 @@
         "HeavyMeleeDamage": "31",
         "StaminaConsumption": "25"
       },
-      "sourceRevision": "16166",
-      "ingestedAt": "2026-08-16T06:54:09.509Z"
+      "sourceRevision": "17432",
+      "ingestedAt": "2026-12-14T02:19:26.348Z"
     },
     "mosin-obrez-mace": {
       "name": "Mosin Obrez Mace",
@@ -7278,8 +7693,8 @@
         "HeavyMeleeDamage": "90",
         "StaminaConsumption": "10"
       },
-      "sourceRevision": "16165",
-      "ingestedAt": "2026-08-16T06:54:11.002Z"
+      "sourceRevision": "17431",
+      "ingestedAt": "2026-12-14T02:19:27.830Z"
     },
     "mosin-obrez-match": {
       "name": "Mosin Obrez Match",
@@ -7340,7 +7755,7 @@
         "StaminaConsumption": "25"
       },
       "sourceRevision": "16167",
-      "ingestedAt": "2026-08-16T06:54:12.497Z"
+      "ingestedAt": "2026-12-14T02:19:29.346Z"
     },
     "mosin-obrez-sharpeye": {
       "name": "Mosin Obrez Sharpeye",
@@ -7401,14 +7816,14 @@
         "StaminaConsumption": "25"
       },
       "sourceRevision": "16310",
-      "ingestedAt": "2026-08-16T06:54:14.005Z"
+      "ingestedAt": "2026-12-14T02:19:30.833Z"
     },
     "nagant-m1895": {
       "name": "Nagant M1895",
       "wikiUrl": "https://huntshowdown.wiki.gg/wiki/Weapons/Nagant_M1895",
       "infoboxTitle": "Nagant M1895",
       "selectedBy": "canonical-title",
-      "variantCount": 5,
+      "variantCount": 7,
       "description": "Nagant made, single-action revolver. Medium damage, with a decent muzzle velocity and capacity. Can be dual wielded.",
       "dualWield": true,
       "ammo": {
@@ -7477,15 +7892,15 @@
         "HeavyMeleeDamage": "31",
         "StaminaConsumption": "20"
       },
-      "sourceRevision": "16192",
-      "ingestedAt": "2026-08-16T06:51:42.394Z"
+      "sourceRevision": "17661",
+      "ingestedAt": "2026-12-14T02:16:59.229Z"
     },
     "nagant-m1895-deadeye": {
       "name": "Nagant M1895 Deadeye",
       "wikiUrl": "https://huntshowdown.wiki.gg/wiki/Weapons/Nagant_M1895/Deadeye",
       "infoboxTitle": "Nagant M1895 Deadeye",
       "selectedBy": "canonical-title",
-      "variantCount": 3,
+      "variantCount": 4,
       "description": "Nagant made, single-action revolver. Medium damage, with a decent muzzle velocity and capacity. Modified with a Deadeye scope and stock.",
       "dualWield": false,
       "ammo": {
@@ -7554,8 +7969,8 @@
         "HeavyMeleeDamage": "54",
         "StaminaConsumption": "25"
       },
-      "sourceRevision": "15227",
-      "ingestedAt": "2026-08-16T06:54:18.500Z"
+      "sourceRevision": "17659",
+      "ingestedAt": "2026-12-14T02:19:35.428Z"
     },
     "nagant-m1895-precision": {
       "name": "Nagant M1895 Precision",
@@ -7631,15 +8046,15 @@
         "HeavyMeleeDamage": "54",
         "StaminaConsumption": "25"
       },
-      "sourceRevision": "15228",
-      "ingestedAt": "2026-08-16T06:54:20.000Z"
+      "sourceRevision": "17664",
+      "ingestedAt": "2026-12-14T02:19:36.918Z"
     },
     "nagant-m1895-silencer": {
       "name": "Nagant M1895 Silencer",
       "wikiUrl": "https://huntshowdown.wiki.gg/wiki/Weapons/Nagant_M1895/Silencer",
       "infoboxTitle": "Nagant M1895 Silencer",
       "selectedBy": "canonical-title",
-      "variantCount": 8,
+      "variantCount": 10,
       "description": "Nagant made, single-action revolver. Medium damage, with a decent muzzle velocity and capacity. Modified with a silencer. Can be dual wielded.",
       "dualWield": true,
       "ammo": {
@@ -7708,15 +8123,15 @@
         "HeavyMeleeDamage": "31",
         "StaminaConsumption": "20"
       },
-      "sourceRevision": "15105",
-      "ingestedAt": "2026-08-16T06:54:21.512Z"
+      "sourceRevision": "17663",
+      "ingestedAt": "2026-12-14T02:19:38.422Z"
     },
     "nagant-officer-carbine": {
       "name": "Officer Carbine",
       "wikiUrl": "https://huntshowdown.wiki.gg/wiki/Weapons/Officer/Carbine",
       "infoboxTitle": "Officer Carbine",
       "selectedBy": "canonical-title",
-      "variantCount": 5,
+      "variantCount": 6,
       "description": "Nagant made, double-action revolver. High fire-rate, muzzle velocity, and capacity at the cost of damage and reload speed. Extended stock and barrel.",
       "dualWield": false,
       "ammo": {
@@ -7785,8 +8200,8 @@
         "HeavyMeleeDamage": "54",
         "StaminaConsumption": "25"
       },
-      "sourceRevision": "15385",
-      "ingestedAt": "2026-08-16T06:52:00.428Z"
+      "sourceRevision": "16530",
+      "ingestedAt": "2026-12-14T02:17:17.348Z"
     },
     "necromancer": {
       "name": "Necromancer",
@@ -7805,21 +8220,21 @@
       "purchasable": true,
       "fields": {
         "Cost": "4",
+        "SealedCost": "1",
         "Unlock": "Bloodline Rank 1",
-        "StackLimit": "1",
         "Category": "Supportive",
         "Type": "Burn",
         "ConditionalEffect": "Solo"
       },
-      "sourceRevision": "15709",
-      "ingestedAt": "2026-08-16T06:56:23.096Z"
+      "sourceRevision": "17506",
+      "ingestedAt": "2026-12-14T02:21:49.150Z"
     },
     "new-army": {
       "name": "New Army",
       "wikiUrl": "https://huntshowdown.wiki.gg/wiki/Weapons/New_Army",
       "infoboxTitle": "New Army",
       "selectedBy": "canonical-title",
-      "variantCount": 8,
+      "variantCount": 10,
       "description": "Caldwell made, double-action revolver. High cycle rate and good damage, but balanced by low muzzle velocity. Can be dual wielded.",
       "dualWield": true,
       "ammo": {
@@ -7872,15 +8287,15 @@
         "HeavyMeleeDamage": "31",
         "StaminaConsumption": "20"
       },
-      "sourceRevision": "15106",
-      "ingestedAt": "2026-08-16T06:52:55.945Z"
+      "sourceRevision": "17666",
+      "ingestedAt": "2026-12-14T02:18:12.810Z"
     },
     "new-army-swift": {
       "name": "New Army Swift",
       "wikiUrl": "https://huntshowdown.wiki.gg/wiki/Weapons/New_Army/Swift",
       "infoboxTitle": "New Army Swift",
       "selectedBy": "canonical-title",
-      "variantCount": 5,
+      "variantCount": 7,
       "description": "Caldwell made, double-action revolver. High cycle rate and good damage, but balanced by low muzzle velocity. Uses a speed-loader for faster reloading. Can be dual wielded.",
       "dualWield": true,
       "ammo": {
@@ -7933,8 +8348,8 @@
         "HeavyMeleeDamage": "31",
         "StaminaConsumption": "20"
       },
-      "sourceRevision": "16193",
-      "ingestedAt": "2026-08-16T06:54:22.998Z"
+      "sourceRevision": "17668",
+      "ingestedAt": "2026-12-14T02:19:39.937Z"
     },
     "nitro-express": {
       "name": "Nitro Express",
@@ -7972,10 +8387,10 @@
       },
       "acquisition": null,
       "acquisitionClasses": [],
-      "priceStated": "1015",
+      "priceStated": "715",
       "purchasable": true,
       "fields": {
-        "Price": "1015",
+        "Price": "715",
         "Size": "5",
         "Update": "Update Early Access 0.1",
         "AmmoType": "Special",
@@ -7994,15 +8409,15 @@
         "HeavyMeleeDamage": "54",
         "StaminaConsumption": "25"
       },
-      "sourceRevision": "15976",
-      "ingestedAt": "2026-08-16T06:52:34.921Z"
+      "sourceRevision": "17555",
+      "ingestedAt": "2026-12-14T02:17:51.795Z"
     },
     "officer": {
       "name": "Officer",
       "wikiUrl": "https://huntshowdown.wiki.gg/wiki/Weapons/Officer",
       "infoboxTitle": "Officer",
       "selectedBy": "canonical-title",
-      "variantCount": 8,
+      "variantCount": 9,
       "description": "Nagant made, double-action revolver. High fire-rate, muzzle velocity, and capacity at the cost of damage and reload speed. Can be dual wielded.",
       "dualWield": true,
       "ammo": {
@@ -8042,7 +8457,7 @@
         ],
         "reserve": {
           "loaded": "7",
-          "extra": "14",
+          "extra": "10",
           "perSlotOf": null,
           "familySplit": false
         }
@@ -8057,7 +8472,7 @@
         "Update": "Update Early Access 2.2",
         "AmmoType": "Compact",
         "Loaded": "7",
-        "Extra": "14",
+        "Extra": "10",
         "Damage": "91",
         "DropRange": "70",
         "RateofFire": "28",
@@ -8071,15 +8486,15 @@
         "HeavyMeleeDamage": "31",
         "StaminaConsumption": "20"
       },
-      "sourceRevision": "15383",
-      "ingestedAt": "2026-08-16T06:52:57.448Z"
+      "sourceRevision": "16695",
+      "ingestedAt": "2026-12-14T02:18:14.277Z"
     },
     "officer-brawler": {
       "name": "Officer Brawler",
       "wikiUrl": "https://huntshowdown.wiki.gg/wiki/Weapons/Officer/Brawler",
       "infoboxTitle": "Officer Brawler",
       "selectedBy": "canonical-title",
-      "variantCount": 9,
+      "variantCount": 10,
       "description": "Nagant made, double-action revolver. High fire-rate, muzzle velocity, and capacity at the cost of damage and reload speed. Modified with brass knuckles for melee. Can be dual wielded.",
       "dualWield": true,
       "ammo": {
@@ -8119,7 +8534,7 @@
         ],
         "reserve": {
           "loaded": "7",
-          "extra": "14",
+          "extra": "10",
           "perSlotOf": null,
           "familySplit": false
         }
@@ -8134,7 +8549,7 @@
         "Update": "Update Early Access 3.0",
         "AmmoType": "Compact",
         "Loaded": "7",
-        "Extra": "14",
+        "Extra": "10",
         "Damage": "91",
         "DropRange": "70",
         "RateofFire": "28",
@@ -8148,15 +8563,15 @@
         "HeavyMeleeDamage": "72",
         "StaminaConsumption": "10"
       },
-      "sourceRevision": "15384",
-      "ingestedAt": "2026-08-16T06:54:24.506Z"
+      "sourceRevision": "16696",
+      "ingestedAt": "2026-12-14T02:19:41.337Z"
     },
     "officer-carbine-deadeye": {
       "name": "Officer Carbine Deadeye",
       "wikiUrl": "https://huntshowdown.wiki.gg/wiki/Weapons/Officer/Carbine_Deadeye",
       "infoboxTitle": "Officer Carbine Deadeye",
       "selectedBy": "canonical-title",
-      "variantCount": 4,
+      "variantCount": 5,
       "description": "Nagant made, double-action revolver. High fire-rate, muzzle velocity, and capacity at the cost of damage and reload speed. Extended stock and barrel, modified with a Deadeye scope.",
       "dualWield": false,
       "ammo": {
@@ -8225,8 +8640,8 @@
         "HeavyMeleeDamage": "54",
         "StaminaConsumption": "25"
       },
-      "sourceRevision": "15386",
-      "ingestedAt": "2026-08-16T06:54:26.004Z"
+      "sourceRevision": "16531",
+      "ingestedAt": "2026-12-14T02:19:42.939Z"
     },
     "packmule": {
       "name": "Packmule",
@@ -8250,7 +8665,7 @@
         "Type": "Regular"
       },
       "sourceRevision": "15651",
-      "ingestedAt": "2026-08-16T06:56:02.084Z"
+      "ingestedAt": "2026-12-14T02:21:28.008Z"
     },
     "pain-sense": {
       "name": "Pain Sense",
@@ -8275,14 +8690,14 @@
         "ConditionalEffect": "Catalyst"
       },
       "sourceRevision": "15710",
-      "ingestedAt": "2026-08-16T06:56:33.595Z"
+      "ingestedAt": "2026-12-14T02:21:59.530Z"
     },
     "pax-claw": {
       "name": "Pax Claw",
       "wikiUrl": "https://huntshowdown.wiki.gg/wiki/Weapons/Pax/Claw",
       "infoboxTitle": "Pax Claw",
       "selectedBy": "canonical-title",
-      "variantCount": 8,
+      "variantCount": 10,
       "description": "Caldwell made, single-action revolver. Reliable, accurate, and sturdy. Once brought peace to the lawless west. Modified with a grip-mounted blade. Can be dual wielded.",
       "dualWield": true,
       "ammo": {
@@ -8355,19 +8770,19 @@
         "VerticalRecoil": "10",
         "ReloadSpeed": "11.2",
         "MuzzleVelocity": "330",
-        "MeleeDamage": "52",
+        "MeleeDamage": "59",
         "HeavyMeleeDamage": "105",
         "StaminaConsumption": "25"
       },
-      "sourceRevision": "16267",
-      "ingestedAt": "2026-08-16T06:54:27.525Z"
+      "sourceRevision": "17556",
+      "ingestedAt": "2026-12-14T02:19:44.424Z"
     },
     "pax-trueshot": {
       "name": "Pax Trueshot",
       "wikiUrl": "https://huntshowdown.wiki.gg/wiki/Weapons/Pax/Trueshot",
       "infoboxTitle": "Pax Trueshot",
       "selectedBy": "canonical-title",
-      "variantCount": 9,
+      "variantCount": 11,
       "description": "Caldwell made, single-action revolver. Reliable, accurate, and sturdy. Once brought peace to the lawless west. Modified with an extended barrel. Can be dual wielded.",
       "dualWield": true,
       "ammo": {
@@ -8444,8 +8859,8 @@
         "HeavyMeleeDamage": "31",
         "StaminaConsumption": "20"
       },
-      "sourceRevision": "16268",
-      "ingestedAt": "2026-08-16T06:54:29.004Z"
+      "sourceRevision": "17418",
+      "ingestedAt": "2026-12-14T02:19:45.844Z"
     },
     "physician": {
       "name": "Physician",
@@ -8469,7 +8884,7 @@
         "Type": "Regular"
       },
       "sourceRevision": "15613",
-      "ingestedAt": "2026-08-16T06:56:00.568Z"
+      "ingestedAt": "2026-12-14T02:21:26.521Z"
     },
     "pitcher": {
       "name": "Pitcher",
@@ -8493,7 +8908,7 @@
         "Type": "Regular"
       },
       "sourceRevision": "15603",
-      "ingestedAt": "2026-08-16T06:56:09.573Z"
+      "ingestedAt": "2026-12-14T02:21:35.527Z"
     },
     "poacher": {
       "name": "Poacher",
@@ -8517,14 +8932,14 @@
         "Type": "Regular"
       },
       "sourceRevision": "15653",
-      "ingestedAt": "2026-08-16T06:57:00.625Z"
+      "ingestedAt": "2026-12-14T02:22:26.562Z"
     },
     "poison-bomb": {
       "name": "Poison Bomb",
       "wikiUrl": "https://huntshowdown.wiki.gg/wiki/Consumables/Poison_Bomb",
       "infoboxTitle": "Poison Bomb",
       "selectedBy": "canonical-title",
-      "variantCount": 3,
+      "variantCount": 4,
       "description": "On detonation emits a persistent, deadly cloud. Anything that passes through or gets caught in the cloud will be poisoned.",
       "dualWield": false,
       "ammo": null,
@@ -8532,6 +8947,9 @@
       "acquisitionClasses": [],
       "priceStated": "25",
       "purchasable": true,
+      "capCategories": [
+        "Throwable"
+      ],
       "fields": {
         "Price": "25",
         "Update": "Update Early Access 1.0",
@@ -8543,11 +8961,8 @@
         "MeleeDamage": "13",
         "HeavyMeleeDamage": "27"
       },
-      "sourceRevision": "16236",
-      "ingestedAt": "2026-08-16T06:57:57.687Z",
-      "capCategories": [
-        "Throwable"
-      ]
+      "sourceRevision": "17596",
+      "ingestedAt": "2026-12-14T02:23:23.602Z"
     },
     "poison-trip-mine": {
       "name": "Poison Trip Mines",
@@ -8573,8 +8988,8 @@
         "MeleeDamage": "13",
         "HeavyMeleeDamage": "27"
       },
-      "sourceRevision": "16056",
-      "ingestedAt": "2026-08-16T06:55:44.062Z"
+      "sourceRevision": "16928",
+      "ingestedAt": "2026-12-14T02:21:08.517Z"
     },
     "poltergeist": {
       "name": "Poltergeist",
@@ -8598,14 +9013,14 @@
         "Type": "Regular"
       },
       "sourceRevision": "15654",
-      "ingestedAt": "2026-08-16T06:57:02.137Z"
+      "ingestedAt": "2026-12-14T02:22:28.043Z"
     },
     "quad-derringer": {
       "name": "Quad Derringer",
       "wikiUrl": "https://huntshowdown.wiki.gg/wiki/Tools/Quad_Derringer",
       "infoboxTitle": "Quad Derringer",
       "selectedBy": "canonical-title",
-      "variantCount": 5,
+      "variantCount": 6,
       "description": "A small, light pistol that is easy to carry and conceal. Holds four shots. Twelve additional rounds carried.",
       "dualWield": false,
       "ammo": null,
@@ -8632,8 +9047,8 @@
         "MeleeDamage": "13",
         "HeavyMeleeDamage": "27"
       },
-      "sourceRevision": "15187",
-      "ingestedAt": "2026-08-16T06:55:45.555Z"
+      "sourceRevision": "17448",
+      "ingestedAt": "2026-12-14T02:21:09.987Z"
     },
     "quartermaster": {
       "name": "Quartermaster",
@@ -8657,14 +9072,14 @@
         "Type": "Regular"
       },
       "sourceRevision": "15655",
-      "ingestedAt": "2026-08-16T06:55:54.568Z"
+      "ingestedAt": "2026-12-14T02:21:20.511Z"
     },
     "railroad-hammer": {
       "name": "Railroad Hammer",
       "wikiUrl": "https://huntshowdown.wiki.gg/wiki/Weapons/Railroad_Hammer",
       "infoboxTitle": "Railroad Hammer",
       "selectedBy": "canonical-title",
-      "variantCount": 6,
+      "variantCount": 7,
       "description": "Two-handed Hammer, swings with weight and power.",
       "dualWield": false,
       "ammo": null,
@@ -8681,8 +9096,8 @@
         "StaminaConsumption": "15",
         "HeavyStaminaConsumption": "25"
       },
-      "sourceRevision": "15119",
-      "ingestedAt": "2026-08-16T06:51:54.406Z"
+      "sourceRevision": "17094",
+      "ingestedAt": "2026-12-14T02:17:11.323Z"
     },
     "rampage": {
       "name": "Rampage",
@@ -8701,11 +9116,12 @@
       "priceStated": null,
       "purchasable": null,
       "fields": {
+        "SealedCost": "1",
         "Category": "Supportive",
         "Type": "Burn, Scarce"
       },
-      "sourceRevision": "15656",
-      "ingestedAt": "2026-08-16T06:57:14.158Z"
+      "sourceRevision": "17507",
+      "ingestedAt": "2026-12-14T02:22:40.063Z"
     },
     "ranger-73-aperture": {
       "name": "Ranger 73 Aperture",
@@ -8789,8 +9205,8 @@
         "HeavyMeleeDamage": "54",
         "StaminaConsumption": "25"
       },
-      "sourceRevision": "15380",
-      "ingestedAt": "2026-08-16T06:54:30.506Z"
+      "sourceRevision": "16421",
+      "ingestedAt": "2026-12-14T02:19:47.440Z"
     },
     "ranger-73-swift": {
       "name": "Ranger 73 Swift",
@@ -8874,8 +9290,8 @@
         "HeavyMeleeDamage": "54",
         "StaminaConsumption": "25"
       },
-      "sourceRevision": "15382",
-      "ingestedAt": "2026-08-16T06:54:32.028Z"
+      "sourceRevision": "16465",
+      "ingestedAt": "2026-12-14T02:19:48.842Z"
     },
     "ranger-73-talon": {
       "name": "Ranger 73 Talon",
@@ -8959,15 +9375,15 @@
         "HeavyMeleeDamage": "330",
         "StaminaConsumption": "33"
       },
-      "sourceRevision": "15381",
-      "ingestedAt": "2026-08-16T06:54:33.505Z"
+      "sourceRevision": "16422",
+      "ingestedAt": "2026-12-14T02:19:50.368Z"
     },
     "recovery-shot": {
       "name": "Recovery Shot",
       "wikiUrl": "https://huntshowdown.wiki.gg/wiki/Consumables/Recovery_Shot",
       "infoboxTitle": "Recovery Shot",
       "selectedBy": "canonical-title",
-      "variantCount": 5,
+      "variantCount": 6,
       "description": "A shot that restores a lost Health Chunk.",
       "dualWield": false,
       "ammo": null,
@@ -8975,6 +9391,7 @@
       "acquisitionClasses": [],
       "priceStated": "140",
       "purchasable": true,
+      "capCategories": [],
       "fields": {
         "Price": "140",
         "Update": "Update 2.2",
@@ -8982,9 +9399,8 @@
         "MeleeDamage": "13",
         "HeavyMeleeDamage": "27"
       },
-      "sourceRevision": "16075",
-      "ingestedAt": "2026-08-16T06:57:50.183Z",
-      "capCategories": []
+      "sourceRevision": "17598",
+      "ingestedAt": "2026-12-14T02:23:16.082Z"
     },
     "regeneration-shot": {
       "name": "Regeneration Shot",
@@ -8999,6 +9415,7 @@
       "acquisitionClasses": [],
       "priceStated": "105",
       "purchasable": true,
+      "capCategories": [],
       "fields": {
         "Price": "105",
         "Update": "Update 1.6.2",
@@ -9007,16 +9424,15 @@
         "MeleeDamage": "13",
         "HeavyMeleeDamage": "27"
       },
-      "sourceRevision": "15288",
-      "ingestedAt": "2026-08-16T06:57:23.169Z",
-      "capCategories": []
+      "sourceRevision": "17567",
+      "ingestedAt": "2026-12-14T02:22:49.065Z"
     },
     "regeneration-shot-weak": {
       "name": "Regeneration Shot (Weak)",
       "wikiUrl": "https://huntshowdown.wiki.gg/wiki/Consumables/Regeneration_Shot_(Weak)",
       "infoboxTitle": "Regeneration Shot (Weak)",
       "selectedBy": "canonical-title",
-      "variantCount": 5,
+      "variantCount": 6,
       "description": "A shot that continually restores health over a short duration.",
       "dualWield": false,
       "ammo": null,
@@ -9024,6 +9440,7 @@
       "acquisitionClasses": [],
       "priceStated": "40",
       "purchasable": true,
+      "capCategories": [],
       "fields": {
         "Price": "40",
         "Update": "Update 1.6.2",
@@ -9032,9 +9449,8 @@
         "MeleeDamage": "13",
         "HeavyMeleeDamage": "27"
       },
-      "sourceRevision": "15286",
-      "ingestedAt": "2026-08-16T06:57:45.671Z",
-      "capCategories": []
+      "sourceRevision": "17600",
+      "ingestedAt": "2026-12-14T02:23:11.589Z"
     },
     "relentless": {
       "name": "Relentless",
@@ -9053,11 +9469,12 @@
       "priceStated": null,
       "purchasable": null,
       "fields": {
+        "SealedCost": "2",
         "Category": "Supportive",
         "Type": "Burn, Scarce"
       },
-      "sourceRevision": "15658",
-      "ingestedAt": "2026-08-16T06:57:15.645Z"
+      "sourceRevision": "17508",
+      "ingestedAt": "2026-12-14T02:22:41.557Z"
     },
     "remedy": {
       "name": "Remedy",
@@ -9076,11 +9493,12 @@
       "priceStated": null,
       "purchasable": null,
       "fields": {
+        "SealedCost": "2",
         "Category": "Supportive",
         "Type": "Burn, Scarce"
       },
-      "sourceRevision": "15659",
-      "ingestedAt": "2026-08-16T06:57:17.154Z"
+      "sourceRevision": "17509",
+      "ingestedAt": "2026-12-14T02:22:43.062Z"
     },
     "resilience": {
       "name": "Resilience",
@@ -9104,14 +9522,14 @@
         "Type": "Regular"
       },
       "sourceRevision": "15660",
-      "ingestedAt": "2026-08-16T06:56:20.095Z"
+      "ingestedAt": "2026-12-14T02:21:46.007Z"
     },
     "rival-78-mace": {
       "name": "Rival 78 Mace",
       "wikiUrl": "https://huntshowdown.wiki.gg/wiki/Weapons/Rival_78/Mace",
       "infoboxTitle": "Rival 78 Mace",
       "selectedBy": "canonical-title",
-      "variantCount": 4,
+      "variantCount": 5,
       "description": "Caldwell made, break-action shotgun with two barrels. High damage but high pellet spread, two-tapping gives it an edge. Shortened and modified with a rear bludgeon.",
       "dualWield": false,
       "ammo": {
@@ -9180,15 +9598,15 @@
         "HeavyMeleeDamage": "90",
         "StaminaConsumption": "10"
       },
-      "sourceRevision": "15754",
-      "ingestedAt": "2026-08-16T06:54:35.028Z"
+      "sourceRevision": "17456",
+      "ingestedAt": "2026-12-14T02:19:51.924Z"
     },
     "rival-78-shorty": {
       "name": "Rival 78 Shorty",
       "wikiUrl": "https://huntshowdown.wiki.gg/wiki/Weapons/Rival_78/Shorty",
       "infoboxTitle": "Rival 78 Shorty",
       "selectedBy": "canonical-title",
-      "variantCount": 5,
+      "variantCount": 6,
       "description": "Caldwell made, break-action shotgun with two barrels. High damage but high pellet spread, two-tapping gives it an edge. Shortened stock and barrel.",
       "dualWield": false,
       "ammo": {
@@ -9257,15 +9675,15 @@
         "HeavyMeleeDamage": "31",
         "StaminaConsumption": "20"
       },
-      "sourceRevision": "16199",
-      "ingestedAt": "2026-08-16T06:54:36.505Z"
+      "sourceRevision": "17457",
+      "ingestedAt": "2026-12-14T02:19:53.590Z"
     },
     "rival-78-trauma": {
       "name": "Rival 78 Trauma",
       "wikiUrl": "https://huntshowdown.wiki.gg/wiki/Weapons/Rival_78/Trauma",
       "infoboxTitle": "Rival 78 Trauma",
       "selectedBy": "canonical-title",
-      "variantCount": 3,
+      "variantCount": 4,
       "description": "Caldwell made, break-action shotgun with two barrels. High damage but high pellet spread, two-tapping gives it an edge. Modified with a stock-mounted bludgeon.",
       "dualWield": false,
       "ammo": {
@@ -9334,8 +9752,8 @@
         "HeavyMeleeDamage": "216",
         "StaminaConsumption": "40"
       },
-      "sourceRevision": "15752",
-      "ingestedAt": "2026-08-16T06:54:38.038Z"
+      "sourceRevision": "17455",
+      "ingestedAt": "2026-12-14T02:19:54.843Z"
     },
     "romero-77": {
       "name": "Romero 77",
@@ -9369,7 +9787,7 @@
             "family": "shotgun",
             "iconSlug": "Shell_Slug",
             "scarce": false,
-            "price": 65
+            "price": 40
           },
           {
             "name": "Starshell",
@@ -9411,8 +9829,8 @@
         "HeavyMeleeDamage": "54",
         "StaminaConsumption": "25"
       },
-      "sourceRevision": "16173",
-      "ingestedAt": "2026-08-16T06:52:07.910Z"
+      "sourceRevision": "16572",
+      "ingestedAt": "2026-12-14T02:17:24.768Z"
     },
     "romero-77-alamo": {
       "name": "Romero 77 Alamo",
@@ -9489,7 +9907,7 @@
         "StaminaConsumption": "25"
       },
       "sourceRevision": "16191",
-      "ingestedAt": "2026-08-16T06:54:39.509Z"
+      "ingestedAt": "2026-12-14T02:19:56.365Z"
     },
     "romero-77-hatchet": {
       "name": "Romero 77 Hatchet",
@@ -9523,7 +9941,7 @@
             "family": "shotgun",
             "iconSlug": "Shell_Slug",
             "scarce": false,
-            "price": 65
+            "price": 40
           },
           {
             "name": "Starshell",
@@ -9565,8 +9983,8 @@
         "HeavyMeleeDamage": "150",
         "StaminaConsumption": "25"
       },
-      "sourceRevision": "16170",
-      "ingestedAt": "2026-08-16T06:54:41.029Z"
+      "sourceRevision": "16575",
+      "ingestedAt": "2026-12-14T02:19:57.928Z"
     },
     "romero-77-shorty": {
       "name": "Romero 77 Shorty",
@@ -9600,7 +10018,7 @@
             "family": "shotgun",
             "iconSlug": "Shell_Slug",
             "scarce": false,
-            "price": 65
+            "price": 40
           },
           {
             "name": "Starshell",
@@ -9642,8 +10060,8 @@
         "HeavyMeleeDamage": "31",
         "StaminaConsumption": "20"
       },
-      "sourceRevision": "16172",
-      "ingestedAt": "2026-08-16T06:54:42.516Z"
+      "sourceRevision": "16573",
+      "ingestedAt": "2026-12-14T02:19:59.455Z"
     },
     "romero-77-talon": {
       "name": "Romero 77 Talon",
@@ -9677,7 +10095,7 @@
             "family": "shotgun",
             "iconSlug": "Shell_Slug",
             "scarce": false,
-            "price": 65
+            "price": 40
           },
           {
             "name": "Starshell",
@@ -9719,8 +10137,8 @@
         "HeavyMeleeDamage": "330",
         "StaminaConsumption": "33"
       },
-      "sourceRevision": "16171",
-      "ingestedAt": "2026-08-16T06:54:44.045Z"
+      "sourceRevision": "16574",
+      "ingestedAt": "2026-12-14T02:20:00.860Z"
     },
     "salveskin": {
       "name": "Salveskin",
@@ -9744,7 +10162,7 @@
         "Type": "Regular"
       },
       "sourceRevision": "15614",
-      "ingestedAt": "2026-08-16T06:56:21.584Z"
+      "ingestedAt": "2026-12-14T02:21:47.563Z"
     },
     "scopesmith": {
       "name": "Scopesmith",
@@ -9768,14 +10186,14 @@
         "Type": "Regular"
       },
       "sourceRevision": "15604",
-      "ingestedAt": "2026-08-16T06:57:03.630Z"
+      "ingestedAt": "2026-12-14T02:22:29.711Z"
     },
     "scottfield-brawler": {
       "name": "Scottfield Brawler",
       "wikiUrl": "https://huntshowdown.wiki.gg/wiki/Weapons/Scottfield/Brawler",
       "infoboxTitle": "Scottfield Brawler",
       "selectedBy": "canonical-title",
-      "variantCount": 6,
+      "variantCount": 7,
       "description": "Scottfield made, single-action top-break revolver. Performs well at medium range and can be reloaded quickly when empty. Modified with brass knuckles for melee. Can be dual wielded.",
       "dualWield": true,
       "ammo": {
@@ -9844,15 +10262,15 @@
         "HeavyMeleeDamage": "72",
         "StaminaConsumption": "10"
       },
-      "sourceRevision": "16262",
-      "ingestedAt": "2026-08-16T06:54:45.526Z"
+      "sourceRevision": "17412",
+      "ingestedAt": "2026-12-14T02:20:02.457Z"
     },
     "scottfield-model-3": {
       "name": "Scottfield",
       "wikiUrl": "https://huntshowdown.wiki.gg/wiki/Weapons/Scottfield",
       "infoboxTitle": "Scottfield",
       "selectedBy": "canonical-title",
-      "variantCount": 9,
+      "variantCount": 11,
       "description": "Scottfield made, single-action top-break revolver. Performs well at medium range and can be reloaded quickly when empty. Can be dual wielded.",
       "dualWield": true,
       "ammo": {
@@ -9921,8 +10339,8 @@
         "HeavyMeleeDamage": "31",
         "StaminaConsumption": "20"
       },
-      "sourceRevision": "16261",
-      "ingestedAt": "2026-08-16T06:51:45.416Z"
+      "sourceRevision": "17411",
+      "ingestedAt": "2026-12-14T02:17:02.222Z"
     },
     "scottfield-precision": {
       "name": "Scottfield Precision",
@@ -9998,15 +10416,15 @@
         "HeavyMeleeDamage": "54",
         "StaminaConsumption": "25"
       },
-      "sourceRevision": "16264",
-      "ingestedAt": "2026-08-16T06:54:47.040Z"
+      "sourceRevision": "17414",
+      "ingestedAt": "2026-12-14T02:20:03.848Z"
     },
     "scottfield-spitfire": {
       "name": "Scottfield Spitfire",
       "wikiUrl": "https://huntshowdown.wiki.gg/wiki/Weapons/Scottfield/Spitfire",
       "infoboxTitle": "Scottfield Spitfire",
       "selectedBy": "canonical-title",
-      "variantCount": 7,
+      "variantCount": 8,
       "description": "Scottfield made, single-action top-break revolver. Performs well at medium range and can be reloaded quickly when empty. Shortened barrel and modified trigger for higher rate of fire. Can be dual wielded.",
       "dualWield": true,
       "ammo": {
@@ -10075,15 +10493,15 @@
         "HeavyMeleeDamage": "31",
         "StaminaConsumption": "20"
       },
-      "sourceRevision": "16263",
-      "ingestedAt": "2026-08-16T06:54:48.518Z"
+      "sourceRevision": "17413",
+      "ingestedAt": "2026-12-14T02:20:05.399Z"
     },
     "scottfield-swift": {
       "name": "Scottfield Swift",
       "wikiUrl": "https://huntshowdown.wiki.gg/wiki/Weapons/Scottfield/Swift",
       "infoboxTitle": "Scottfield Swift",
       "selectedBy": "canonical-title",
-      "variantCount": 7,
+      "variantCount": 8,
       "description": "Scottfield made, single-action top-break revolver. Performs well at medium range and can be reloaded quickly when empty. Uses a speed-loader for faster reloading. Can be dual wielded.",
       "dualWield": true,
       "ammo": {
@@ -10152,8 +10570,8 @@
         "HeavyMeleeDamage": "31",
         "StaminaConsumption": "20"
       },
-      "sourceRevision": "16265",
-      "ingestedAt": "2026-08-16T06:54:50.043Z"
+      "sourceRevision": "17415",
+      "ingestedAt": "2026-12-14T02:20:06.854Z"
     },
     "serpent": {
       "name": "Serpent",
@@ -10178,7 +10596,7 @@
         "ConditionalEffect": "Solo"
       },
       "sourceRevision": "15711",
-      "ingestedAt": "2026-08-16T06:56:15.586Z"
+      "ingestedAt": "2026-12-14T02:21:41.515Z"
     },
     "shadow": {
       "name": "Shadow",
@@ -10196,11 +10614,12 @@
       "priceStated": null,
       "purchasable": null,
       "fields": {
+        "SealedCost": "2",
         "Category": "Supportive",
         "Type": "Scarce"
       },
-      "sourceRevision": "15663",
-      "ingestedAt": "2026-08-16T06:57:18.653Z"
+      "sourceRevision": "17510",
+      "ingestedAt": "2026-12-14T02:22:44.555Z"
     },
     "shadow-leap": {
       "name": "Shadow Leap",
@@ -10208,7 +10627,7 @@
       "infoboxTitle": "Shadow Leap",
       "selectedBy": "canonical-title",
       "variantCount": 1,
-      "description": "Using Dark Sight, channel a Monster within range to jump to its location and kill it instantly. Excludes Targets. (50m)",
+      "description": "Using Dark Sight, channel a Monster within range to jump to its location and kill it instantly. Excludes Targets, Water Devils, Bileweavers, Meatheads, Brutes and Ursa Mortis. (50m)\nCATALYST: Also affects Meatheads, Brutes and Ursa Mortis.",
       "dualWield": false,
       "ammo": null,
       "acquisition": "Scarce",
@@ -10218,11 +10637,13 @@
       "priceStated": null,
       "purchasable": null,
       "fields": {
+        "SealedCost": "1",
         "Category": "Movement",
-        "Type": "Scarce"
+        "Type": "Scarce",
+        "ConditionalEffect": "Catalyst"
       },
-      "sourceRevision": "15772",
-      "ingestedAt": "2026-08-16T06:57:20.153Z"
+      "sourceRevision": "17503",
+      "ingestedAt": "2026-12-14T02:22:46.058Z"
     },
     "shredder": {
       "name": "Shredder",
@@ -10258,7 +10679,7 @@
         "StaminaConsumption": "25"
       },
       "sourceRevision": "15144",
-      "ingestedAt": "2026-08-16T06:53:04.953Z"
+      "ingestedAt": "2026-12-14T02:18:21.876Z"
     },
     "silent-killer": {
       "name": "Silent Killer",
@@ -10282,14 +10703,14 @@
         "Type": "Regular"
       },
       "sourceRevision": "15664",
-      "ingestedAt": "2026-08-16T06:56:29.101Z"
+      "ingestedAt": "2026-12-14T02:21:55.034Z"
     },
     "slate": {
       "name": "Slate",
       "wikiUrl": "https://huntshowdown.wiki.gg/wiki/Weapons/Slate",
       "infoboxTitle": "Slate",
       "selectedBy": "canonical-title",
-      "variantCount": 6,
+      "variantCount": 8,
       "description": "Winfield made, pump-action shotgun. High damage and fast cycle rate, with high pellet spread.",
       "dualWield": false,
       "ammo": {
@@ -10342,15 +10763,15 @@
         "HeavyMeleeDamage": "54",
         "StaminaConsumption": "25"
       },
-      "sourceRevision": "15749",
-      "ingestedAt": "2026-08-16T06:52:18.428Z"
+      "sourceRevision": "17670",
+      "ingestedAt": "2026-12-14T02:17:35.361Z"
     },
     "slate-riposte": {
       "name": "Slate Riposte",
       "wikiUrl": "https://huntshowdown.wiki.gg/wiki/Weapons/Slate/Riposte",
       "infoboxTitle": "Slate Riposte",
       "selectedBy": "canonical-title",
-      "variantCount": 3,
+      "variantCount": 5,
       "description": "Winfield made, pump-action shotgun. High damage and fast cycle rate, with high pellet spread. Modified with a long bladed saber.",
       "dualWield": false,
       "ammo": {
@@ -10400,11 +10821,11 @@
         "ReloadSpeed": "9.6",
         "MuzzleVelocity": "425",
         "MeleeDamage": "82",
-        "HeavyMeleeDamage": "168",
+        "HeavyMeleeDamage": "238",
         "StaminaConsumption": "25"
       },
-      "sourceRevision": "15750",
-      "ingestedAt": "2026-08-16T06:54:51.525Z"
+      "sourceRevision": "17672",
+      "ingestedAt": "2026-12-14T02:20:08.452Z"
     },
     "sparks-lrr": {
       "name": "Sparks",
@@ -10480,15 +10901,15 @@
         "HeavyMeleeDamage": "54",
         "StaminaConsumption": "25"
       },
-      "sourceRevision": "16389",
-      "ingestedAt": "2026-08-16T06:52:19.909Z"
+      "sourceRevision": "16417",
+      "ingestedAt": "2026-12-14T02:17:36.883Z"
     },
     "sparks-pistol": {
       "name": "Sparks Pistol",
       "wikiUrl": "https://huntshowdown.wiki.gg/wiki/Weapons/Sparks/Pistol",
       "infoboxTitle": "Sparks Pistol",
       "selectedBy": "canonical-title",
-      "variantCount": 8,
+      "variantCount": 10,
       "description": "Single-shot rifle, cut down into a small handgun. Equally powerful up to mid-range, and convenient to handle. Increased recoil. Can be dual wielded.",
       "dualWield": true,
       "ammo": {
@@ -10557,15 +10978,15 @@
         "HeavyMeleeDamage": "31",
         "StaminaConsumption": "20"
       },
-      "sourceRevision": "15448",
-      "ingestedAt": "2026-08-16T06:51:57.408Z"
+      "sourceRevision": "17091",
+      "ingestedAt": "2026-12-14T02:17:14.320Z"
     },
     "sparks-pistol-silencer": {
       "name": "Sparks Pistol Silencer",
       "wikiUrl": "https://huntshowdown.wiki.gg/wiki/Weapons/Sparks/Pistol_Silencer",
       "infoboxTitle": "Sparks Pistol Silencer",
       "selectedBy": "canonical-title",
-      "variantCount": 5,
+      "variantCount": 7,
       "description": "Single-shot rifle, cut down into a small handgun. Equally powerful up to mid-range, and convenient to handle. Increased recoil. Modified with a silencer. Can be dual wielded.",
       "dualWield": true,
       "ammo": {
@@ -10634,8 +11055,8 @@
         "HeavyMeleeDamage": "31",
         "StaminaConsumption": "20"
       },
-      "sourceRevision": "16177",
-      "ingestedAt": "2026-08-16T06:54:53.049Z"
+      "sourceRevision": "17092",
+      "ingestedAt": "2026-12-14T02:20:09.947Z"
     },
     "sparks-silencer": {
       "name": "Sparks Silencer",
@@ -10711,15 +11132,15 @@
         "HeavyMeleeDamage": "54",
         "StaminaConsumption": "25"
       },
-      "sourceRevision": "16175",
-      "ingestedAt": "2026-08-16T06:54:54.520Z"
+      "sourceRevision": "16418",
+      "ingestedAt": "2026-12-14T02:20:11.497Z"
     },
     "sparks-sniper": {
       "name": "Sparks Sniper",
       "wikiUrl": "https://huntshowdown.wiki.gg/wiki/Weapons/Sparks/Sniper",
       "infoboxTitle": "Sparks Sniper",
       "selectedBy": "canonical-title",
-      "variantCount": 8,
+      "variantCount": 9,
       "description": "Big-game, single-shot rifle. High power and very effective at range, but cumbersome. Can put down a bison across a prairie. Modified with a long-range scope.",
       "dualWield": false,
       "ammo": {
@@ -10788,8 +11209,8 @@
         "HeavyMeleeDamage": "54",
         "StaminaConsumption": "25"
       },
-      "sourceRevision": "16219",
-      "ingestedAt": "2026-08-16T06:54:56.050Z"
+      "sourceRevision": "17674",
+      "ingestedAt": "2026-12-14T02:20:12.959Z"
     },
     "specter-1882": {
       "name": "Specter 1882",
@@ -10866,7 +11287,7 @@
         "StaminaConsumption": "25"
       },
       "sourceRevision": "16208",
-      "ingestedAt": "2026-08-16T06:52:16.910Z"
+      "ingestedAt": "2026-12-14T02:17:33.859Z"
     },
     "specter-1882-bayonet": {
       "name": "Specter 1882 Bayonet",
@@ -10939,11 +11360,11 @@
         "ReloadSpeed": "14.8",
         "MuzzleVelocity": "400",
         "MeleeDamage": "27",
-        "HeavyMeleeDamage": "168",
+        "HeavyMeleeDamage": "238",
         "StaminaConsumption": "25"
       },
-      "sourceRevision": "15743",
-      "ingestedAt": "2026-08-16T06:54:57.524Z"
+      "sourceRevision": "17558",
+      "ingestedAt": "2026-12-14T02:20:14.501Z"
     },
     "specter-1882-shorty": {
       "name": "Specter 1882 Shorty",
@@ -11020,7 +11441,7 @@
         "StaminaConsumption": "20"
       },
       "sourceRevision": "15744",
-      "ingestedAt": "2026-08-16T06:54:59.064Z"
+      "ingestedAt": "2026-12-14T02:20:15.972Z"
     },
     "springfield-1866": {
       "name": "Springfield 1866",
@@ -11096,8 +11517,8 @@
         "HeavyMeleeDamage": "54",
         "StaminaConsumption": "25"
       },
-      "sourceRevision": "16390",
-      "ingestedAt": "2026-08-16T06:52:04.897Z"
+      "sourceRevision": "17481",
+      "ingestedAt": "2026-12-14T02:17:21.751Z"
     },
     "springfield-1866-bayonet": {
       "name": "Springfield 1866 Bayonet",
@@ -11170,11 +11591,11 @@
         "ReloadSpeed": "3",
         "MuzzleVelocity": "490",
         "MeleeDamage": "27",
-        "HeavyMeleeDamage": "168",
+        "HeavyMeleeDamage": "238",
         "StaminaConsumption": "25"
       },
-      "sourceRevision": "15757",
-      "ingestedAt": "2026-08-16T06:55:00.538Z"
+      "sourceRevision": "17559",
+      "ingestedAt": "2026-12-14T02:20:17.468Z"
     },
     "springfield-1866-bullseye": {
       "name": "Springfield 1866 Bullseye",
@@ -11251,7 +11672,7 @@
         "StaminaConsumption": "25"
       },
       "sourceRevision": "15760",
-      "ingestedAt": "2026-08-16T06:55:02.053Z"
+      "ingestedAt": "2026-12-14T02:20:18.976Z"
     },
     "springfield-1866-marksman": {
       "name": "Springfield 1866 Marksman",
@@ -11328,7 +11749,7 @@
         "StaminaConsumption": "25"
       },
       "sourceRevision": "15756",
-      "ingestedAt": "2026-08-16T06:55:03.523Z"
+      "ingestedAt": "2026-12-14T02:20:20.494Z"
     },
     "springfield-1866-shorty": {
       "name": "Springfield 1866 Shorty",
@@ -11405,7 +11826,7 @@
         "StaminaConsumption": "25"
       },
       "sourceRevision": "15758",
-      "ingestedAt": "2026-08-16T06:55:05.043Z"
+      "ingestedAt": "2026-12-14T02:20:21.948Z"
     },
     "springfield-1866-striker": {
       "name": "Springfield 1866 Striker",
@@ -11477,12 +11898,12 @@
         "VerticalRecoil": "12",
         "ReloadSpeed": "3",
         "MuzzleVelocity": "440",
-        "MeleeDamage": "52",
+        "MeleeDamage": "59",
         "HeavyMeleeDamage": "105",
         "StaminaConsumption": "21"
       },
-      "sourceRevision": "15759",
-      "ingestedAt": "2026-08-16T06:55:06.529Z"
+      "sourceRevision": "17560",
+      "ingestedAt": "2026-12-14T02:20:23.474Z"
     },
     "spyglass": {
       "name": "Spyglass",
@@ -11505,15 +11926,15 @@
         "MeleeDamage": "13",
         "HeavyMeleeDamage": "27"
       },
-      "sourceRevision": "14704",
-      "ingestedAt": "2026-08-16T06:55:35.077Z"
+      "sourceRevision": "16996",
+      "ingestedAt": "2026-12-14T02:20:59.513Z"
     },
     "stalker-beetle": {
       "name": "Stalker Beetle",
       "wikiUrl": "https://huntshowdown.wiki.gg/wiki/Consumables/Stalker_Beetle",
       "infoboxTitle": "Stalker Beetle",
       "selectedBy": "canonical-title",
-      "variantCount": 1,
+      "variantCount": 3,
       "description": "Stalker Beetles are bred to find and track prey, giving Hunters a view from above. As a last resort, they can sacrifice themselves to cause a small explosion, hampering anything caught in the radius.",
       "dualWield": false,
       "ammo": null,
@@ -11521,29 +11942,29 @@
       "acquisitionClasses": [],
       "priceStated": "45",
       "purchasable": true,
+      "capCategories": [
+        "Throwable"
+      ],
       "fields": {
         "Price": "45",
         "Update": "Update 1.10",
         "Unlock": "Bloodline Rank 27",
-        "Damage": "50",
+        "Damage": "35",
         "EffectRadius": "5",
         "ThrowRange": "15",
         "ControlRange": "150",
         "MeleeDamage": "13",
         "HeavyMeleeDamage": "27"
       },
-      "sourceRevision": "15340",
-      "ingestedAt": "2026-08-16T06:58:03.695Z",
-      "capCategories": [
-        "Throwable"
-      ]
+      "sourceRevision": "17604",
+      "ingestedAt": "2026-12-14T02:23:29.615Z"
     },
     "stamina-shot": {
       "name": "Stamina Shot",
       "wikiUrl": "https://huntshowdown.wiki.gg/wiki/Consumables/Stamina_Shot",
       "infoboxTitle": "Stamina Shot",
       "selectedBy": "canonical-title",
-      "variantCount": 7,
+      "variantCount": 8,
       "description": "A shot which immediately restores all stamina and stops further depletion for a long duration.",
       "dualWield": false,
       "ammo": null,
@@ -11551,6 +11972,7 @@
       "acquisitionClasses": [],
       "priceStated": "100",
       "purchasable": true,
+      "capCategories": [],
       "fields": {
         "Price": "100",
         "Update": "Update Early Access 0.1",
@@ -11559,9 +11981,8 @@
         "MeleeDamage": "13",
         "HeavyMeleeDamage": "27"
       },
-      "sourceRevision": "15201",
-      "ingestedAt": "2026-08-16T06:57:24.658Z",
-      "capCategories": []
+      "sourceRevision": "17347",
+      "ingestedAt": "2026-12-14T02:22:50.577Z"
     },
     "stamina-shot-weak": {
       "name": "Stamina Shot (Weak)",
@@ -11576,6 +11997,7 @@
       "acquisitionClasses": [],
       "priceStated": "60",
       "purchasable": true,
+      "capCategories": [],
       "fields": {
         "Price": "60",
         "Update": "Update 1.0",
@@ -11584,9 +12006,8 @@
         "MeleeDamage": "13",
         "HeavyMeleeDamage": "27"
       },
-      "sourceRevision": "15202",
-      "ingestedAt": "2026-08-16T06:57:47.185Z",
-      "capCategories": []
+      "sourceRevision": "16942",
+      "ingestedAt": "2026-12-14T02:23:13.088Z"
     },
     "steady-aim": {
       "name": "Steady Aim",
@@ -11610,14 +12031,14 @@
         "Type": "Regular"
       },
       "sourceRevision": "15697",
-      "ingestedAt": "2026-08-16T06:56:27.594Z"
+      "ingestedAt": "2026-12-14T02:21:53.530Z"
     },
     "sticky-bomb": {
       "name": "Sticky Bomb",
       "wikiUrl": "https://huntshowdown.wiki.gg/wiki/Consumables/Sticky_Bomb",
       "infoboxTitle": "Sticky Bomb",
       "selectedBy": "canonical-title",
-      "variantCount": 6,
+      "variantCount": 8,
       "description": "Dynamite charge in a sticky frame that can be attached to objects and enemies. Its eight-second fuse doubles the detonation time of a dynamite stick.",
       "dualWield": false,
       "ammo": null,
@@ -11625,6 +12046,9 @@
       "acquisitionClasses": [],
       "priceStated": "64",
       "purchasable": true,
+      "capCategories": [
+        "Throwable"
+      ],
       "fields": {
         "Price": "64",
         "Update": "Update Early Access 2.2",
@@ -11636,11 +12060,8 @@
         "MeleeDamage": "13",
         "HeavyMeleeDamage": "27"
       },
-      "sourceRevision": "15432",
-      "ingestedAt": "2026-08-16T06:57:33.668Z",
-      "capCategories": [
-        "Throwable"
-      ]
+      "sourceRevision": "17380",
+      "ingestedAt": "2026-12-14T02:22:59.601Z"
     },
     "surefoot": {
       "name": "Surefoot",
@@ -11664,14 +12085,14 @@
         "Type": "Regular"
       },
       "sourceRevision": "15624",
-      "ingestedAt": "2026-08-16T06:57:05.126Z"
+      "ingestedAt": "2026-12-14T02:22:31.045Z"
     },
     "terminus": {
       "name": "Terminus",
       "wikiUrl": "https://huntshowdown.wiki.gg/wiki/Weapons/Terminus",
       "infoboxTitle": "Terminus",
       "selectedBy": "canonical-title",
-      "variantCount": 9,
+      "variantCount": 10,
       "description": "Winfield made, lever-action repeating shotgun. High capacity and damage, but wasteful reloads.",
       "dualWield": false,
       "ammo": {
@@ -11727,11 +12148,11 @@
         "AmmoType": "Shells",
         "Loaded": "6+1",
         "Extra": "12",
-        "Damage": "186",
+        "Damage": "207",
         "DropRange": "25",
         "RateofFire": "21",
         "CycleTime": "1.6",
-        "Spread": "40",
+        "Spread": "30",
         "Sway": "77",
         "VerticalRecoil": "22",
         "ReloadSpeed": "12.2",
@@ -11740,15 +12161,15 @@
         "HeavyMeleeDamage": "54",
         "StaminaConsumption": "25"
       },
-      "sourceRevision": "16232",
-      "ingestedAt": "2026-08-16T06:52:58.933Z"
+      "sourceRevision": "17676",
+      "ingestedAt": "2026-12-14T02:18:15.882Z"
     },
     "terminus-shorty": {
       "name": "Terminus Shorty",
       "wikiUrl": "https://huntshowdown.wiki.gg/wiki/Weapons/Terminus/Shorty",
       "infoboxTitle": "Terminus Shorty",
       "selectedBy": "canonical-title",
-      "variantCount": 6,
+      "variantCount": 7,
       "description": "Winfield made, lever-action repeating shotgun. High capacity and damage, but wasteful reloads. Shortened stock and barrel.",
       "dualWield": false,
       "ammo": {
@@ -11804,11 +12225,11 @@
         "AmmoType": "Shells",
         "Loaded": "5+1",
         "Extra": "4",
-        "Damage": "168",
+        "Damage": "188",
         "DropRange": "20",
         "RateofFire": "19",
         "CycleTime": "1.6",
-        "Spread": "50",
+        "Spread": "40",
         "Sway": "133",
         "VerticalRecoil": "27",
         "ReloadSpeed": "10.6",
@@ -11817,8 +12238,8 @@
         "HeavyMeleeDamage": "31",
         "StaminaConsumption": "25"
       },
-      "sourceRevision": "15748",
-      "ingestedAt": "2026-08-16T06:55:08.052Z"
+      "sourceRevision": "17678",
+      "ingestedAt": "2026-12-14T02:20:24.972Z"
     },
     "the-chariot": {
       "name": "The Chariot",
@@ -11833,17 +12254,17 @@
       "acquisitionClasses": [],
       "priceStated": "Scarce",
       "purchasable": false,
+      "capCategories": [
+        "Tarot Cards"
+      ],
       "fields": {
         "Price": "Scarce",
         "Update": "Update 2.5",
         "MeleeDamage": "13",
         "HeavyMeleeDamage": "27"
       },
-      "sourceRevision": "13655",
-      "ingestedAt": "2026-08-16T06:58:06.689Z",
-      "capCategories": [
-        "Tarot Cards"
-      ]
+      "sourceRevision": "16994",
+      "ingestedAt": "2026-12-14T02:23:32.606Z"
     },
     "the-devil": {
       "name": "The Devil",
@@ -11858,17 +12279,17 @@
       "acquisitionClasses": [],
       "priceStated": "Scarce",
       "purchasable": false,
+      "capCategories": [
+        "Tarot Cards"
+      ],
       "fields": {
         "Price": "Scarce",
         "Update": "Update 2.5",
         "MeleeDamage": "13",
         "HeavyMeleeDamage": "27"
       },
-      "sourceRevision": "14797",
-      "ingestedAt": "2026-08-16T06:58:08.203Z",
-      "capCategories": [
-        "Tarot Cards"
-      ]
+      "sourceRevision": "16997",
+      "ingestedAt": "2026-12-14T02:23:34.101Z"
     },
     "the-empress": {
       "name": "The Empress",
@@ -11883,17 +12304,17 @@
       "acquisitionClasses": [],
       "priceStated": "Scarce",
       "purchasable": false,
+      "capCategories": [
+        "Tarot Cards"
+      ],
       "fields": {
         "Price": "Scarce",
         "Update": "Update 2.5",
         "MeleeDamage": "13",
         "HeavyMeleeDamage": "27"
       },
-      "sourceRevision": "13654",
-      "ingestedAt": "2026-08-16T06:58:09.696Z",
-      "capCategories": [
-        "Tarot Cards"
-      ]
+      "sourceRevision": "16998",
+      "ingestedAt": "2026-12-14T02:23:35.600Z"
     },
     "the-fool": {
       "name": "The Fool",
@@ -11908,17 +12329,17 @@
       "acquisitionClasses": [],
       "priceStated": "Scarce",
       "purchasable": false,
+      "capCategories": [
+        "Tarot Cards"
+      ],
       "fields": {
         "Price": "Scarce",
         "Update": "Update 2.5",
         "MeleeDamage": "13",
         "HeavyMeleeDamage": "27"
       },
-      "sourceRevision": "13657",
-      "ingestedAt": "2026-08-16T06:58:11.195Z",
-      "capCategories": [
-        "Tarot Cards"
-      ]
+      "sourceRevision": "17000",
+      "ingestedAt": "2026-12-14T02:23:37.101Z"
     },
     "the-garden": {
       "name": "The Garden",
@@ -11933,17 +12354,17 @@
       "acquisitionClasses": [],
       "priceStated": "Scarce",
       "purchasable": false,
+      "capCategories": [
+        "Tarot Cards"
+      ],
       "fields": {
         "Price": "Scarce",
         "Update": "Update 2.5",
         "MeleeDamage": "13",
         "HeavyMeleeDamage": "27"
       },
-      "sourceRevision": "13658",
-      "ingestedAt": "2026-08-16T06:58:12.701Z",
-      "capCategories": [
-        "Tarot Cards"
-      ]
+      "sourceRevision": "17002",
+      "ingestedAt": "2026-12-14T02:23:38.591Z"
     },
     "the-hanged-man": {
       "name": "The Hanged Man",
@@ -11958,6 +12379,9 @@
       "acquisitionClasses": [],
       "priceStated": "Scarce",
       "purchasable": false,
+      "capCategories": [
+        "Tarot Cards"
+      ],
       "fields": {
         "Price": "Scarce",
         "Update": "Update 2.5",
@@ -11965,11 +12389,8 @@
         "MeleeDamage": "13",
         "HeavyMeleeDamage": "27"
       },
-      "sourceRevision": "13659",
-      "ingestedAt": "2026-08-16T06:58:14.199Z",
-      "capCategories": [
-        "Tarot Cards"
-      ]
+      "sourceRevision": "17004",
+      "ingestedAt": "2026-12-14T02:23:40.111Z"
     },
     "the-high-priestess": {
       "name": "The High Priestess",
@@ -11984,6 +12405,9 @@
       "acquisitionClasses": [],
       "priceStated": "Scarce",
       "purchasable": false,
+      "capCategories": [
+        "Tarot Cards"
+      ],
       "fields": {
         "Price": "Scarce",
         "Update": "Update 2.7",
@@ -11991,11 +12415,8 @@
         "MeleeDamage": "13",
         "HeavyMeleeDamage": "27"
       },
-      "sourceRevision": "13798",
-      "ingestedAt": "2026-08-16T06:58:15.711Z",
-      "capCategories": [
-        "Tarot Cards"
-      ]
+      "sourceRevision": "17006",
+      "ingestedAt": "2026-12-14T02:23:41.625Z"
     },
     "the-judgement": {
       "name": "The Judgement",
@@ -12010,17 +12431,17 @@
       "acquisitionClasses": [],
       "priceStated": "Scarce",
       "purchasable": false,
+      "capCategories": [
+        "Tarot Cards"
+      ],
       "fields": {
         "Price": "Scarce",
         "Update": "Update 2.5",
         "MeleeDamage": "13",
         "HeavyMeleeDamage": "27"
       },
-      "sourceRevision": "13661",
-      "ingestedAt": "2026-08-16T06:58:17.207Z",
-      "capCategories": [
-        "Tarot Cards"
-      ]
+      "sourceRevision": "17007",
+      "ingestedAt": "2026-12-14T02:23:43.102Z"
     },
     "the-magician": {
       "name": "The Magician",
@@ -12035,17 +12456,17 @@
       "acquisitionClasses": [],
       "priceStated": "Scarce",
       "purchasable": false,
+      "capCategories": [
+        "Tarot Cards"
+      ],
       "fields": {
         "Price": "Scarce",
         "Update": "Update 2.5",
         "MeleeDamage": "13",
         "HeavyMeleeDamage": "27"
       },
-      "sourceRevision": "13662",
-      "ingestedAt": "2026-08-16T06:58:18.715Z",
-      "capCategories": [
-        "Tarot Cards"
-      ]
+      "sourceRevision": "17008",
+      "ingestedAt": "2026-12-14T02:23:44.616Z"
     },
     "the-moon": {
       "name": "The Moon",
@@ -12060,15 +12481,15 @@
       "acquisitionClasses": [],
       "priceStated": "Scarce",
       "purchasable": false,
+      "capCategories": [],
       "fields": {
         "Price": "Scarce",
         "Update": "Update 2.5",
         "MeleeDamage": "13",
         "HeavyMeleeDamage": "27"
       },
-      "sourceRevision": "13663",
-      "ingestedAt": "2026-08-16T06:58:20.210Z",
-      "capCategories": []
+      "sourceRevision": "17463",
+      "ingestedAt": "2026-12-14T02:23:46.109Z"
     },
     "the-pathfinder": {
       "name": "The Pathfinder",
@@ -12083,6 +12504,9 @@
       "acquisitionClasses": [],
       "priceStated": "Scarce",
       "purchasable": false,
+      "capCategories": [
+        "Tarot Cards"
+      ],
       "fields": {
         "Price": "Scarce",
         "Update": "Update 2.7",
@@ -12090,11 +12514,8 @@
         "MeleeDamage": "13",
         "HeavyMeleeDamage": "27"
       },
-      "sourceRevision": "13664",
-      "ingestedAt": "2026-08-16T06:58:21.717Z",
-      "capCategories": [
-        "Tarot Cards"
-      ]
+      "sourceRevision": "17012",
+      "ingestedAt": "2026-12-14T02:23:47.630Z"
     },
     "the-sun": {
       "name": "The Sun",
@@ -12109,6 +12530,9 @@
       "acquisitionClasses": [],
       "priceStated": "Scarce",
       "purchasable": false,
+      "capCategories": [
+        "Tarot Cards"
+      ],
       "fields": {
         "Price": "Scarce",
         "Update": "Update 2.5",
@@ -12116,11 +12540,8 @@
         "MeleeDamage": "13",
         "HeavyMeleeDamage": "27"
       },
-      "sourceRevision": "14796",
-      "ingestedAt": "2026-08-16T06:58:23.223Z",
-      "capCategories": [
-        "Tarot Cards"
-      ]
+      "sourceRevision": "17428",
+      "ingestedAt": "2026-12-14T02:23:49.102Z"
     },
     "the-tower": {
       "name": "The Tower",
@@ -12135,17 +12556,17 @@
       "acquisitionClasses": [],
       "priceStated": "Scarce",
       "purchasable": false,
+      "capCategories": [
+        "Tarot Cards"
+      ],
       "fields": {
         "Price": "Scarce",
         "Update": "Update 2.5",
         "MeleeDamage": "13",
         "HeavyMeleeDamage": "27"
       },
-      "sourceRevision": "13667",
-      "ingestedAt": "2026-08-16T06:58:24.728Z",
-      "capCategories": [
-        "Tarot Cards"
-      ]
+      "sourceRevision": "17014",
+      "ingestedAt": "2026-12-14T02:23:50.625Z"
     },
     "the-world": {
       "name": "The World",
@@ -12160,33 +12581,33 @@
       "acquisitionClasses": [],
       "priceStated": "Scarce",
       "purchasable": false,
+      "capCategories": [
+        "Tarot Cards"
+      ],
       "fields": {
         "Price": "Scarce",
         "Update": "Update 2.5",
         "MeleeDamage": "13",
         "HeavyMeleeDamage": "27"
       },
-      "sourceRevision": "13668",
-      "ingestedAt": "2026-08-16T06:58:26.218Z",
-      "capCategories": [
-        "Tarot Cards"
-      ]
+      "sourceRevision": "17017",
+      "ingestedAt": "2026-12-14T02:23:52.105Z"
     },
     "throwing-axes": {
       "name": "Throwing Axes",
       "wikiUrl": "https://huntshowdown.wiki.gg/wiki/Tools/Throwing_Axes",
       "infoboxTitle": "Throwing Axes",
       "selectedBy": "canonical-title",
-      "variantCount": 9,
+      "variantCount": 10,
       "description": "Silent and deadly short-ranged projectile weapon. Can be retrieved and reused. Comes in a pack of two.",
       "dualWield": false,
       "ammo": null,
       "acquisition": null,
       "acquisitionClasses": [],
-      "priceStated": "50",
+      "priceStated": "80",
       "purchasable": true,
       "fields": {
-        "Price": "50",
+        "Price": "80",
         "Quantity": "3",
         "Update": "Update 1.6.1",
         "Unlock": "Bloodline Rank 8",
@@ -12201,15 +12622,15 @@
         "HeavyStaminaConsumption": "55",
         "ThrowStaminaConsumption": "20"
       },
-      "sourceRevision": "16051",
-      "ingestedAt": "2026-08-16T06:55:30.550Z"
+      "sourceRevision": "17617",
+      "ingestedAt": "2026-12-14T02:20:55.002Z"
     },
     "throwing-knives": {
       "name": "Throwing Knives",
       "wikiUrl": "https://huntshowdown.wiki.gg/wiki/Tools/Throwing_Knives",
       "infoboxTitle": "Throwing Knives",
       "selectedBy": "canonical-title",
-      "variantCount": 9,
+      "variantCount": 11,
       "description": "Silent, but short-ranged projectile weapon. Thrown knives can be retrieved and reused. Comes in a pack of eight.",
       "dualWield": false,
       "ammo": null,
@@ -12233,8 +12654,8 @@
         "HeavyStaminaConsumption": "25",
         "ThrowStaminaConsumption": "15"
       },
-      "sourceRevision": "14706",
-      "ingestedAt": "2026-08-16T06:55:29.078Z"
+      "sourceRevision": "17332",
+      "ingestedAt": "2026-12-14T02:20:53.484Z"
     },
     "throwing-spear": {
       "name": "Throwing Spear",
@@ -12247,10 +12668,10 @@
       "ammo": null,
       "acquisition": null,
       "acquisitionClasses": [],
-      "priceStated": "80",
+      "priceStated": "145",
       "purchasable": true,
       "fields": {
-        "Price": "80",
+        "Price": "145",
         "Quantity": "1",
         "Update": "Update 1.16.2",
         "Unlock": "Bloodline Rank 33",
@@ -12265,8 +12686,8 @@
         "HeavyStaminaConsumption": "55",
         "ThrowStaminaConsumption": "34"
       },
-      "sourceRevision": "15986",
-      "ingestedAt": "2026-08-16T06:55:47.063Z"
+      "sourceRevision": "17057",
+      "ingestedAt": "2026-12-14T02:21:11.509Z"
     },
     "tool-box": {
       "name": "Tool Box",
@@ -12279,20 +12700,20 @@
       "ammo": null,
       "acquisition": null,
       "acquisitionClasses": [],
-      "priceStated": "70",
+      "priceStated": "25",
       "purchasable": true,
+      "capCategories": [
+        "Placeable"
+      ],
       "fields": {
-        "Price": "70",
+        "Price": "25",
         "Update": "Update 1.13",
         "Unlock": "Bloodline Rank 55",
         "MeleeDamage": "31",
         "HeavyMeleeDamage": "90"
       },
-      "sourceRevision": "15116",
-      "ingestedAt": "2026-08-16T06:58:00.691Z",
-      "capCategories": [
-        "Placeable"
-      ]
+      "sourceRevision": "16929",
+      "ingestedAt": "2026-12-14T02:23:26.500Z"
     },
     "uppercut-deadeye": {
       "name": "Uppercut Deadeye",
@@ -12360,8 +12781,8 @@
         "HeavyMeleeDamage": "54",
         "StaminaConsumption": "25"
       },
-      "sourceRevision": "16180",
-      "ingestedAt": "2026-08-16T06:55:09.543Z"
+      "sourceRevision": "17086",
+      "ingestedAt": "2026-12-14T02:20:26.467Z"
     },
     "uppercut-precision": {
       "name": "Uppercut Precision",
@@ -12429,8 +12850,8 @@
         "HeavyMeleeDamage": "54",
         "StaminaConsumption": "25"
       },
-      "sourceRevision": "16178",
-      "ingestedAt": "2026-08-16T06:55:11.065Z"
+      "sourceRevision": "17085",
+      "ingestedAt": "2026-12-14T02:20:27.962Z"
     },
     "vandal-73c": {
       "name": "Vandal 73C",
@@ -12515,7 +12936,7 @@
         "StaminaConsumption": "25"
       },
       "sourceRevision": "16185",
-      "ingestedAt": "2026-08-16T06:53:00.454Z"
+      "ingestedAt": "2026-12-14T02:18:17.374Z"
     },
     "vandal-73c-bullseye": {
       "name": "Vandal 73C Bullseye",
@@ -12600,7 +13021,7 @@
         "StaminaConsumption": "25"
       },
       "sourceRevision": "16183",
-      "ingestedAt": "2026-08-16T06:55:12.531Z"
+      "ingestedAt": "2026-12-14T02:20:29.486Z"
     },
     "vandal-73c-striker": {
       "name": "Vandal 73C Striker",
@@ -12680,12 +13101,12 @@
         "VerticalRecoil": "8",
         "ReloadSpeed": "9.4",
         "MuzzleVelocity": "370",
-        "MeleeDamage": "52",
+        "MeleeDamage": "59",
         "HeavyMeleeDamage": "105",
         "StaminaConsumption": "21"
       },
-      "sourceRevision": "16184",
-      "ingestedAt": "2026-08-16T06:55:14.059Z"
+      "sourceRevision": "17561",
+      "ingestedAt": "2026-12-14T02:20:30.962Z"
     },
     "vetterli-71-bayonet": {
       "name": "Vetterli 71 Bayonet",
@@ -12758,11 +13179,11 @@
         "ReloadSpeed": "12.1",
         "MuzzleVelocity": "410",
         "MeleeDamage": "27",
-        "HeavyMeleeDamage": "168",
+        "HeavyMeleeDamage": "238",
         "StaminaConsumption": "25"
       },
-      "sourceRevision": "15171",
-      "ingestedAt": "2026-08-16T06:55:15.540Z"
+      "sourceRevision": "17562",
+      "ingestedAt": "2026-12-14T02:20:32.463Z"
     },
     "vetterli-71-cyclone": {
       "name": "Vetterli 71 Cyclone",
@@ -12838,8 +13259,8 @@
         "HeavyMeleeDamage": "54",
         "HeavyStaminaConsumption": "25"
       },
-      "sourceRevision": "15172",
-      "ingestedAt": "2026-08-16T06:55:17.064Z"
+      "sourceRevision": "17443",
+      "ingestedAt": "2026-12-14T02:20:33.877Z"
     },
     "vetterli-71-deadeye": {
       "name": "Vetterli 71 Deadeye",
@@ -12915,8 +13336,8 @@
         "HeavyMeleeDamage": "54",
         "HeavyStaminaConsumption": "25"
       },
-      "sourceRevision": "15173",
-      "ingestedAt": "2026-08-16T06:55:18.538Z"
+      "sourceRevision": "17268",
+      "ingestedAt": "2026-12-14T02:20:35.473Z"
     },
     "vetterli-71-karabiner": {
       "name": "Vetterli 71",
@@ -12992,8 +13413,8 @@
         "HeavyMeleeDamage": "54",
         "HeavyStaminaConsumption": "25"
       },
-      "sourceRevision": "15170",
-      "ingestedAt": "2026-08-16T06:52:15.428Z"
+      "sourceRevision": "17267",
+      "ingestedAt": "2026-12-14T02:17:32.258Z"
     },
     "vetterli-71-marksman": {
       "name": "Vetterli 71 Marksman",
@@ -13069,8 +13490,8 @@
         "HeavyMeleeDamage": "54",
         "HeavyStaminaConsumption": "25"
       },
-      "sourceRevision": "15174",
-      "ingestedAt": "2026-08-16T06:55:20.063Z"
+      "sourceRevision": "17269",
+      "ingestedAt": "2026-12-14T02:20:36.972Z"
     },
     "vetterli-71-silencer": {
       "name": "Vetterli 71 Silencer",
@@ -13146,8 +13567,8 @@
         "HeavyMeleeDamage": "54",
         "HeavyStaminaConsumption": "25"
       },
-      "sourceRevision": "15175",
-      "ingestedAt": "2026-08-16T06:55:21.536Z"
+      "sourceRevision": "17271",
+      "ingestedAt": "2026-12-14T02:20:38.493Z"
     },
     "vigilant": {
       "name": "Vigilant",
@@ -13172,7 +13593,7 @@
         "ConditionalEffect": "Catalyst"
       },
       "sourceRevision": "15712",
-      "ingestedAt": "2026-08-16T06:56:41.135Z"
+      "ingestedAt": "2026-12-14T02:22:07.028Z"
     },
     "vigor": {
       "name": "Vigor",
@@ -13196,14 +13617,14 @@
         "Type": "Regular"
       },
       "sourceRevision": "15615",
-      "ingestedAt": "2026-08-16T06:57:06.631Z"
+      "ingestedAt": "2026-12-14T02:22:32.556Z"
     },
     "vitality-shot": {
       "name": "Vitality Shot",
       "wikiUrl": "https://huntshowdown.wiki.gg/wiki/Consumables/Vitality_Shot",
       "infoboxTitle": "Vitality Shot",
       "selectedBy": "canonical-title",
-      "variantCount": 8,
+      "variantCount": 9,
       "description": "A shot which immediately restores all health.",
       "dualWield": false,
       "ammo": null,
@@ -13211,6 +13632,7 @@
       "acquisitionClasses": [],
       "priceStated": "85",
       "purchasable": true,
+      "capCategories": [],
       "fields": {
         "Price": "85",
         "Update": "Update Early Access 0.1",
@@ -13218,16 +13640,15 @@
         "MeleeDamage": "13",
         "HeavyMeleeDamage": "27"
       },
-      "sourceRevision": "15290",
-      "ingestedAt": "2026-08-16T06:57:21.660Z",
-      "capCategories": []
+      "sourceRevision": "17566",
+      "ingestedAt": "2026-12-14T02:22:47.579Z"
     },
     "vitality-shot-weak": {
       "name": "Vitality Shot (Weak)",
       "wikiUrl": "https://huntshowdown.wiki.gg/wiki/Consumables/Vitality_Shot_(Weak)",
       "infoboxTitle": "Vitality Shot (Weak)",
       "selectedBy": "canonical-title",
-      "variantCount": 5,
+      "variantCount": 7,
       "description": "A shot which immediately restores 75 health.",
       "dualWield": false,
       "ammo": null,
@@ -13235,6 +13656,7 @@
       "acquisitionClasses": [],
       "priceStated": "20",
       "purchasable": true,
+      "capCategories": [],
       "fields": {
         "Price": "20",
         "Update": "Update Early Access 2.1",
@@ -13242,9 +13664,8 @@
         "MeleeDamage": "13",
         "HeavyMeleeDamage": "27"
       },
-      "sourceRevision": "15418",
-      "ingestedAt": "2026-08-16T06:57:44.170Z",
-      "capCategories": []
+      "sourceRevision": "17608",
+      "ingestedAt": "2026-12-14T02:23:10.075Z"
     },
     "vulture": {
       "name": "Vulture",
@@ -13252,7 +13673,7 @@
       "infoboxTitle": "Vulture",
       "selectedBy": "canonical-title",
       "variantCount": 1,
-      "description": "Looting a Hunter will always reward you money.",
+      "description": "Looting a Hunter will always reward you money.\nCATALYST: Gain some ammo from looting downed Hunters.",
       "dualWield": false,
       "ammo": null,
       "acquisition": "Regular",
@@ -13265,17 +13686,18 @@
         "Cost": "2",
         "Unlock": "Bloodline Rank 24",
         "Category": "Supportive",
-        "Type": "Regular"
+        "Type": "Regular",
+        "ConditionalEffect": "Catalyst"
       },
-      "sourceRevision": "15666",
-      "ingestedAt": "2026-08-16T06:56:30.593Z"
+      "sourceRevision": "16578",
+      "ingestedAt": "2026-12-14T02:21:56.530Z"
     },
     "waxed-dynamite-stick": {
       "name": "Waxed Dynamite Stick",
       "wikiUrl": "https://huntshowdown.wiki.gg/wiki/Consumables/Waxed_Dynamite_Stick",
       "infoboxTitle": "Waxed Dynamite Stick",
       "selectedBy": "canonical-title",
-      "variantCount": 6,
+      "variantCount": 7,
       "description": "A dynamite stick with a modified powder fuse that enables detonation under water and in choke bomb clouds.",
       "dualWield": false,
       "ammo": null,
@@ -13283,6 +13705,9 @@
       "acquisitionClasses": [],
       "priceStated": "24",
       "purchasable": true,
+      "capCategories": [
+        "Throwable"
+      ],
       "fields": {
         "Price": "24",
         "Update": "Update Early Access 2.3",
@@ -13294,11 +13719,8 @@
         "MeleeDamage": "13",
         "HeavyMeleeDamage": "27"
       },
-      "sourceRevision": "14732",
-      "ingestedAt": "2026-08-16T06:57:53.201Z",
-      "capCategories": [
-        "Throwable"
-      ]
+      "sourceRevision": "17274",
+      "ingestedAt": "2026-12-14T02:23:19.165Z"
     },
     "whispersmith": {
       "name": "Whispersmith",
@@ -13322,7 +13744,7 @@
         "Type": "Regular"
       },
       "sourceRevision": "15667",
-      "ingestedAt": "2026-08-16T06:56:32.098Z"
+      "ingestedAt": "2026-12-14T02:21:58.012Z"
     },
     "wildland": {
       "name": "Wildland",
@@ -13407,14 +13829,14 @@
         "StaminaConsumption": "25"
       },
       "sourceRevision": "15176",
-      "ingestedAt": "2026-08-16T06:53:06.441Z"
+      "ingestedAt": "2026-12-14T02:18:23.368Z"
     },
     "winfield-1876-centennial": {
       "name": "Centennial",
       "wikiUrl": "https://huntshowdown.wiki.gg/wiki/Weapons/Centennial",
       "infoboxTitle": "Centennial",
       "selectedBy": "canonical-title",
-      "variantCount": 8,
+      "variantCount": 9,
       "description": "Winfield made, lever-action repeating rifle. High muzzle velocity and good damage at range.",
       "dualWield": false,
       "ammo": {
@@ -13491,8 +13913,8 @@
         "HeavyMeleeDamage": "54",
         "StaminaConsumption": "25"
       },
-      "sourceRevision": "16150",
-      "ingestedAt": "2026-08-16T06:52:22.925Z"
+      "sourceRevision": "16510",
+      "ingestedAt": "2026-12-14T02:17:39.863Z"
     },
     "winfield-m1873": {
       "name": "Ranger 73",
@@ -13576,8 +13998,8 @@
         "HeavyMeleeDamage": "54",
         "StaminaConsumption": "25"
       },
-      "sourceRevision": "15379",
-      "ingestedAt": "2026-08-16T06:52:06.649Z"
+      "sourceRevision": "17034",
+      "ingestedAt": "2026-12-14T02:17:23.246Z"
     },
     "witness": {
       "name": "Witness",
@@ -13601,7 +14023,7 @@
         "Type": "Regular"
       },
       "sourceRevision": "15668",
-      "ingestedAt": "2026-08-16T06:57:08.135Z"
+      "ingestedAt": "2026-12-14T02:22:34.053Z"
     }
   }
 }
