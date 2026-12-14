@@ -266,6 +266,12 @@ test("extractImageUrl: skips a leading UI glyph to reach the item's own art", ()
   assert.equal(extractImageUrl(html), "/images/Weapon_Burgess.png?b5cd92");
 });
 
+test("extractImageUrl: an item whose own art is named like a glyph prefix is not rejected", () => {
+  // The Ammo Box consumable: a one-part `Ammo_Box` name is item art, not a two-part ammo glyph.
+  const html = `<div class="pi-image"><img src="/images/thumb/Ammo_Box.png/256px-Ammo_Box.png"></div>`;
+  assert.equal(extractImageUrl(html), "/images/thumb/Ammo_Box.png/256px-Ammo_Box.png");
+});
+
 test("extractImageUrl: returns null when nothing matches", () => {
   const html = `<html><body><p>No images here.</p></body></html>`;
   assert.equal(extractImageUrl(html), null);

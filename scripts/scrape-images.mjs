@@ -139,8 +139,10 @@ export function extractImageUrl(html) {
 }
 
 // File-name prefixes of the wiki's interface glyphs (price, slot-size filter, ammo type), which sit inside
-// image containers on every item page but are never the item's own art.
-const WIKI_UI_GLYPH = /\/(?:Currency_|Icon_Filter_|Ammo_)[^/?]*/i;
+// image containers on every item page but are never the item's own art. Ammo glyphs are always
+// two-part (`Ammo_{Family}_{Round}`), so a one-part name like an `Ammo_Box.png` item image is not
+// mistaken for one; case-sensitive, since the wiki's glyph files are consistently capitalised.
+const WIKI_UI_GLYPH = /\/(?:Currency_|Icon_Filter_|Ammo_[A-Za-z]+_)[^/?]*/;
 
 const CONTENT_TYPE_EXT = {
   "image/jpeg": "jpg",

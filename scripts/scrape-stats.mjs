@@ -952,8 +952,9 @@ export function dualWieldFrom(description) {
 /**
  * Pairability the wiki does not state but the owner has confirmed in-game, keyed by catalog id.
  *
- * Governing: SPEC-0007 REQ "Budget-Affecting Attributes Are Stored, Never Inferred". An entry here is
- * a STORED value with a recorded ground — the opposite of inference — and it exists because a silent
+ * Governing: SPEC-0007 REQ "Budget-Affecting Attributes Are Stored, Never Inferred"; ADR-0005
+ * (itemStats.json is generated, never hand-edited — which is why this lives in the generator). An
+ * entry here is a STORED value with a recorded ground — the opposite of inference — and it exists because a silent
  * page is "read, and not stated", not "denied" (see dualWieldFrom). It is the same shape as
  * KNOWN_LIVE: a human-attested fact the scrape cannot read, kept in one auditable table rather than
  * hand-edited into the generated dataset.
@@ -970,12 +971,18 @@ export const DUAL_WIELD_ATTESTED = {
   "lancaster-cleaver": { value: true, ground: "owner-confirmed in-game, 2026-12-14; wiki silent at rev 17575" },
 };
 
-/** The stored dualWield for one item: an attested value when there is one, else the page's own. */
+/**
+ * The stored dualWield for one item: the page's own reading, with an attested value applied only
+ * over a read-and-silent `false`. Never over `null` — a page whose description was not read stays
+ * unresolved and reported, exactly as SPEC-0007 requires, because an attestation is about what a
+ * silent page leaves out, not a licence to skip reading the page. And never over a page-stated `true`.
+ */
 export function resolveDualWield(id, description) {
-  if (id !== undefined && Object.prototype.hasOwnProperty.call(DUAL_WIELD_ATTESTED, id)) {
+  const read = dualWieldFrom(description);
+  if (read === false && id !== undefined && Object.prototype.hasOwnProperty.call(DUAL_WIELD_ATTESTED, id)) {
     return DUAL_WIELD_ATTESTED[id].value;
   }
-  return dualWieldFrom(description);
+  return read;
 }
 
 // ---------------------------------------------------------------------------

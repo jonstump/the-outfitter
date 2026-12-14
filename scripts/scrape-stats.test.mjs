@@ -2393,6 +2393,9 @@ test("buildStatsRecord: an owner-attested dualWield wins over a silent page, and
   assert.equal(buildStatsRecord({ ...base, id: "lancaster-cleaver" }, { now: () => "t" }).dualWield, true);
   assert.equal(buildStatsRecord({ ...base, id: "some-other-pistol" }, { now: () => "t" }).dualWield, false);
   assert.equal(resolveDualWield(undefined, "Can be dual wielded."), true, "no id still reads the page");
+  // An attestation fills a read-and-silent page, never an unread one: no description stays null.
+  assert.equal(resolveDualWield("lancaster", null), null, "nothing read stays unresolved, attested or not");
+  assert.equal(resolveDualWield("lancaster", ""), null);
 });
 
 test("DUAL_WIELD_ATTESTED: every entry is a catalog pistol the wiki still does not state", async () => {
@@ -2407,6 +2410,9 @@ test("DUAL_WIELD_ATTESTED: every entry is a catalog pistol the wiki still does n
     assert.equal(typeof entry.value, "boolean", `${id} needs a boolean value`);
     assert.ok(entry.ground && entry.ground.length > 10, `${id} needs a recorded ground`);
     // The retirement check: once the page says it, the attestation is redundant — delete the entry.
+    // Guarded first: a missing record or description would make dualWieldFrom return null and pass
+    // the check vacuously.
+    assert.ok(records[id]?.description, `${id} has no stored description to check retirement against`);
     assert.notEqual(
       dualWieldFrom(records[id]?.description),
       true,
