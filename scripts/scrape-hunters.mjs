@@ -99,6 +99,7 @@ import {
   ImageAssetNotFoundError,
   ItemPageNotFoundError,
   NetworkFailureError,
+  RateLimitedError,
   RateLimiter,
   RobotsDisallowedError,
   ScrapeError,
@@ -1347,6 +1348,13 @@ export async function runScrape(options = {}, deps = {}) {
       // write more of exactly the thing the budget forbids.
       if (err instanceof BudgetExceededError && /total ceiling/.test(err.message)) {
         log({ level: "error", event: "total-budget-exceeded", reason: err.message });
+        throw err;
+      }
+      // Likewise a throttle. Governing: SPEC-0007 REQ "Throttling Is Detected on Content, Not
+      // Status", ADR-0016 Confirmation 2 — every later page would be refused too, so continuing
+      // only adds traffic the wiki has already asked us to stop sending.
+      if (err instanceof RateLimitedError) {
+        log({ level: "error", event: "rate-limited", hunter: wikiPath, url: err.url, reason: err.message });
         throw err;
       }
       recordResult(summary, {

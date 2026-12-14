@@ -19,6 +19,7 @@ import { readFile, readdir } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 
+import { RateLimitedError } from "./lib/wiki.mjs";
 import {
   CATEGORIES,
   InfoboxFieldNotFoundError,
@@ -367,6 +368,27 @@ test("scrapeItemStats: a body-read failure is a NetworkFailureError carrying the
   assert.match(err.url, /Weapons\/Ranger_73$/);
   assert.match(err.message, /terminated/);
   assert.equal(err.cause.name, "TypeError");
+});
+
+test("runStatsScrape: a throttled page ends the run rather than failing one item and continuing (ADR-0016 C2)", async () => {
+  const pageCalls = [];
+  await assert.rejects(
+    () =>
+      runStatsScrape(
+        { categories: ["traits"], delayMs: 0 },
+        {
+          fetchFn: fakeFetch(null, {
+            onPage: (url) => {
+              pageCalls.push(url);
+              return okResponse(JSON.stringify({ error: { code: "ratelimited" } }));
+            },
+          }),
+          log: () => {},
+        }
+      ),
+    RateLimitedError
+  );
+  assert.equal(pageCalls.length, 1, "no further page was requested after the throttle");
 });
 
 test("runStatsScrape: a body-read failure records the url, not an unclassified error", async () => {
@@ -1889,6 +1911,24 @@ test("runDiscovery: classifies unmatched members and never proposes a tombstone 
     ["Tools/Multitool", "never-shipped"],
   ]);
   assert.deepEqual(tools.missing.map((m) => m.page), ["Tools/Brand New Thing"]);
+});
+
+test("runDiscovery: a throttled classification page ends the run, not recorded as unreadable (ADR-0016 C2)", async () => {
+  // SPEC-0007 REQ "Throttling Is Detected on Content, Not Status": an error envelope SHALL fail the
+  // run loudly. The per-page catch used to turn the RateLimitedError into `state: "unreadable"` and
+  // keep crawling every remaining unmatched page against a wiki that was already refusing us.
+  const members = ["Tools/First New Thing", "Tools/Second New Thing", "Tools/Third New Thing"];
+  const pageCalls = [];
+  const fetchFn = async (url) => {
+    if (decodeURIComponent(url).includes("Category:Tools")) return okResponse(categoryPage(members));
+    pageCalls.push(url);
+    return okResponse(JSON.stringify({ error: { code: "ratelimited" } }));
+  };
+  await assert.rejects(
+    () => runDiscovery({ categories: ["tools"], delayMs: 0 }, { fetchFn, robotsGroups: allowAll, rateLimiter: noWait, log: () => {} }),
+    RateLimitedError
+  );
+  assert.equal(pageCalls.length, 1, "the crawl stopped at the first throttled page");
 });
 
 test("runDiscovery: a page with no price field is unresolved, not proposed as missing", async () => {

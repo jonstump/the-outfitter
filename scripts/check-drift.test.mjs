@@ -284,6 +284,28 @@ describe("ADR-0016 Confirmation 4: tier 1 is tier 1", () => {
     );
   });
 
+  it("checks every URL before fetching any: a disallowed LAST page means zero page fetches", async () => {
+    // SPEC-0007: "Every URL SHALL be checked against robots.txt before any of them is fetched." The
+    // gallery is the last target, so a check moved inside the fetch loop would have spent seven
+    // requests before refusing — and the dry-run test above cannot catch that, because a dry run
+    // returns before fetching regardless.
+    const { fetchFn, calls } = fixtureWiki();
+    await assert.rejects(
+      () =>
+        runRosterCheck(
+          {},
+          {
+            fetchFn,
+            robotsGroups: parseRobotsTxt("User-agent: *\nDisallow: /wiki/Hunters\n"),
+            rateLimiter: noWait,
+            log: () => {},
+          }
+        ),
+      (err) => err instanceof RobotsDisallowedError
+    );
+    assert.equal(calls.length, 0);
+  });
+
   it("fails a dry run closed when robots.txt is throttled", async () => {
     await assert.rejects(
       () => runRosterCheck({ dryRun: true }, { fetchFn: async () => ok(RATE_LIMITED_BODY), log: () => {} }),

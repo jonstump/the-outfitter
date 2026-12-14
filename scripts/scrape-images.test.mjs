@@ -36,6 +36,7 @@ import {
   NetworkFailureError,
   RobotsDisallowedError,
 } from "./scrape-images.mjs";
+import { RateLimitedError } from "./lib/wiki.mjs";
 
 // ---------------------------------------------------------------------------
 // slugify
@@ -689,6 +690,26 @@ test("runScrape: one item's failure does not abort the run; summary captures bot
   assert.ok(failureLog);
   assert.equal(failureLog.item, "Quartermaster");
   assert.ok(failureLog.reason.length > 0);
+});
+
+test("runScrape: a throttled item page ends the run rather than failing one item and continuing (ADR-0016 C2)", async () => {
+  // Covers the guard at scrapeItem's page read AND the run loop's rethrow: SPEC-0007 REQ
+  // "Throttling Is Detected on Content, Not Status" — an error envelope SHALL fail the run loudly.
+  const pageCalls = [];
+  const fetchFn = async (url) => {
+    if (url.endsWith("/robots.txt")) return { ok: false, status: 404, text: async () => "" };
+    if (url.includes("/wiki/")) {
+      pageCalls.push(url);
+      return { ok: true, status: 200, text: async () => JSON.stringify({ error: { code: "ratelimited" } }) };
+    }
+    throw new Error("no image should be fetched for a throttled page");
+  };
+  const fs = makeFsStub();
+  await assert.rejects(
+    () => runScrape({ categories: ["traits"], delayMs: 0 }, { fetchFn, log: () => {}, ...fs }),
+    RateLimitedError
+  );
+  assert.equal(pageCalls.length, 1, "no further page was requested after the throttle");
 });
 
 test("runScrape: aborts the whole run (fails closed) if robots.txt itself cannot be fetched", async () => {

@@ -1222,6 +1222,13 @@ describe("runScrape", () => {
     assert.deepEqual(calls.filter((u) => /\/wiki\/Hunters\//.test(u)), [], "no hunter page was fetched");
   });
 
+  it("ends the run at the first throttled hunter page rather than failing it and continuing (ADR-0016 C2)", async () => {
+    const calls = [];
+    const fetchFn = makeFetch([[/\/wiki\/Hunters\/[^/]+$/, () => response(RATE_LIMITED_BODY)], ...DEFAULT_ROUTES], { calls });
+    await assert.rejects(() => runScrape({ ...RUN_OPTS, namesOnly: true }, baseDeps({ fetchFn })), RateLimitedError);
+    assert.equal(calls.filter((u) => /\/wiki\/Hunters\//.test(u)).length, 1, "no further hunter page was requested");
+  });
+
   it("fetches the roster once and each hunter page once", async () => {
     const calls = [];
     await runScrape({ ...RUN_OPTS, namesOnly: true }, baseDeps({ fetchFn: makeFetch(DEFAULT_ROUTES, { calls }) }));

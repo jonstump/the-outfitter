@@ -104,6 +104,7 @@ import {
   KNOWN_CATALOG_DUPLICATES,
   NetworkFailureError,
   RateLimiter,
+  RateLimitedError,
   assertNotRateLimited,
   RobotsDisallowedError,
   ScrapeError,
@@ -1686,6 +1687,15 @@ export async function runDiscovery(options, deps) {
               classification = { state: "unreadable", reason: `HTTP ${pageRes.status}`, evidence: null };
             }
           } catch (err) {
+            // A throttle is the exception to the per-page posture below. Governing: SPEC-0007 REQ
+            // "Throttling Is Detected on Content, Not Status" (an error envelope SHALL fail the run
+            // loudly) and ADR-0016 Confirmation 2. Recording it as "unreadable" and moving on would
+            // keep requesting ~160 pages from a wiki that is already refusing us — the 136-of-147
+            // run ADR-0016 records — and the report would still read as a finished crawl.
+            if (err instanceof RateLimitedError) {
+              log({ level: "error", event: "rate-limited", page, url, reason: err.message });
+              throw err;
+            }
             // Per-page, matching runStatsScrape's own posture: one page's transport failure must not
             // end a ~160-page crawl the way an uncaught throw here did.
             classification = { state: "unreadable", reason: err.message, evidence: null };
@@ -2274,6 +2284,13 @@ export async function runStatsScrape(options, deps) {
       });
       if (result.renamed) renames.push({ id: target.id, ...result.renamed, url: result.url });
     } catch (err) {
+      // Governing: SPEC-0007 REQ "Throttling Is Detected on Content, Not Status", ADR-0016
+      // Confirmation 2. A throttle is run-level, not per-item: every later request would be refused
+      // too, so continuing only adds traffic the wiki has already asked us to stop sending.
+      if (err instanceof RateLimitedError) {
+        log({ level: "error", event: "rate-limited", item: target.name, url: err.url, reason: err.message });
+        throw err;
+      }
       recordResult(summary, {
         status: "failed",
         category: target.category,
