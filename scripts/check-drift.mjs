@@ -256,7 +256,11 @@ export async function runRosterCheck(options = {}, deps = {}) {
   // correctness choice rather than a convenience. Roster links are redirect titles
   // (/wiki/Hunters/Bad_Hand serves Hunters/The_Revenant), so page paths are not stable identities;
   // and one page yields several hunters, because variants share it. The portrait file is per-variant
-  // and `portrait` is committed on every row — 242 of 242, each distinct — so this joins exactly.
+  // and `portrait` is committed on nearly every row, each distinct, so this joins exactly. It was 242
+  // of 242 when written; since 2026-12-15 it is 253 of 254, because `plague-doctor-plague-surgeon`'s
+  // wiki tab has no art yet. A null-portrait row has nothing to join on, so when that art appears
+  // this check will report the variant as ADDED although its row is already committed. That is a
+  // correct "re-scrape needed" signal (the row's portrait is about to change), not a phantom hunter.
   const listedPortraits = parseRoster(rosterHtml)
     .map((entry) => portraitSlugFromFile(entry.file))
     .filter(Boolean);

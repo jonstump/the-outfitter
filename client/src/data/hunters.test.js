@@ -30,26 +30,21 @@ describe("the generated hunter dataset", () => {
 // would break stored `hunterId` references and contradicts the id/name divergence
 // SPEC-0004 sanctions (docs/openspec/specs/hunter-roster-dataset/spec.md, "A renamed
 // hunter keeps its id") — so this pins `HUNTERS_BY_NAME`, the consumption-seam fix, instead.
+//
+// UPDATED 2026-12-15: the wiki relabelled the variant to plain "Desolation's Delegate" (page revision
+// unchanged at 16275; the gallery label is the scrape's authoritative display name), and with that
+// id order now equals name order for EVERY live entry. So the live-data tests below can no longer
+// catch a regression of #387 — `HUNTERS_BY_NAME = [...HUNTERS]` would pass them all (#539 review).
+// What still guards #387 is HunterPicker.test.jsx, whose fixture roster lists its entries out of
+// alphabetical order on purpose. The adjacency test that lived here was retired with the rename:
+// adjacency was only ever a consequence of the shared name prefix, and the picker now files the
+// variant under D, exactly as the wiki does.
 describe("HUNTERS_BY_NAME", () => {
   it("orders every one of the 254 entries alphabetically by name", () => {
     expect(HUNTERS_BY_NAME).toHaveLength(HUNTERS.length);
     const names = HUNTERS_BY_NAME.map((h) => h.name);
     const expected = [...names].sort((a, b) => a.localeCompare(b));
     expect(names).toEqual(expected);
-  });
-
-  // This pinned the two ADJACENT until 2026-12-15, when the wiki's roster gallery relabelled the
-  // variant from "The Statesman: Desolation's Delegate" to plain "Desolation's Delegate" (page
-  // revision unchanged at 16275; the gallery label is the scrape's authoritative display name).
-  // Adjacency was only ever a consequence of the shared name prefix, so it no longer holds and is
-  // not wanted: the picker now files the variant under D, exactly as the wiki does. What #387 fixed
-  // — the picker ordering by NAME rather than by id — is still pinned by the test above; what is
-  // pinned here is that each sits at its own name's position.
-  it("files the-statesman and desolations-delegate by their own names", () => {
-    const names = HUNTERS_BY_NAME.map((h) => h.name);
-    const ids = HUNTERS_BY_NAME.map((h) => h.id);
-    expect(ids.indexOf("the-statesman")).toBe(names.indexOf("The Statesman"));
-    expect(ids.indexOf("desolations-delegate")).toBe(names.indexOf("Desolation's Delegate"));
   });
 
   it("carries the same set of entries as HUNTERS — reordered, not filtered or re-keyed", () => {

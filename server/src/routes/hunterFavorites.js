@@ -122,7 +122,7 @@ function respondToUnknownHunter(res, err, op) {
  * and self-cleaning ids it was never shown.
  *
  * This does not make the endpoint a gate on the roster: it still returns only what the
- * caller has favorited, never anything about which hunters exist. The picker shows all 242
+ * caller has favorited, never anything about which hunters exist. The picker shows all 254
  * regardless of what this returns — SPEC-0003 REQ "Favorite Hunters" makes favorites their
  * own section plus an optional client-side toggle — so an empty array here is an ordinary,
  * expected answer and not an empty picker.

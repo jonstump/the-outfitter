@@ -872,8 +872,8 @@ test("image coverage: every catalog row has art, and no file is orphaned", async
 
 // Governing: SPEC-0004, SPEC-0001, issue #389. Related: #147.
 //
-// The fifth on-disk coverage tree — hunter portraits, 242 of the 498 committed image files
-// (2.49 MB), the largest single tree and previously the only one with NO on-disk test. Every
+// The fifth on-disk coverage tree — hunter portraits, 253 of the 532 committed image files
+// (2.72 MB, 2026-12-15; 242 of 498 and 2.49 MB when written), the largest single tree and previously the only one with NO on-disk test. Every
 // hunter-scraper filesystem test up to this point uses an in-memory fake; this is the one place
 // that reads the real directory, same as the four-tree test above and for the same reason: the
 // failure mode is a missing or misnamed FILE, so a fixture would test the wrong thing.
