@@ -17,7 +17,7 @@ import HunterPicker, {
 //
 // The specifier must resolve to the SAME file `client/src/data/hunters.js` imports — the
 // repo-root `data/hunters.json`. If the two ever disagree the mock silently stops applying
-// and this suite quietly runs against the real 242-hunter roster instead.
+// and this suite quietly runs against the real 254-hunter roster instead.
 const ROSTER = Array.from({ length: 12 }, (_, i) => {
   const n = String(i + 1).padStart(2, "0");
   return { id: `h${n}`, name: `Hunter ${n}`, portrait: `h${n}`, acquisition: "dlc", obtainable: true };

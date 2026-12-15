@@ -336,7 +336,7 @@ describe("LoadoutListsPanel", () => {
 const REAL_HUNTER = HUNTERS[0];
 
 describe("a list whose hunter is not in the dataset", () => {
-  // No live entry can produce this — all 242 resolve. It arises over TIME: the dataset and
+  // No live entry can produce this — all 254 resolve. It arises over TIME: the dataset and
   // a user's stored lists refresh independently, so a list outlives the hunter it names.
   const orphan = () => list("a", "Rat builds", { hunterId: "retired-last-season" });
 

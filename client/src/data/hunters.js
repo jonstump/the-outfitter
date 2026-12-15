@@ -164,8 +164,8 @@ function sectionsOf(favoriteMatches, otherMatches) {
  * lists to consult, and cannot consult them.
  *
  * `obtainable` accepts "yes" / "no" / UNKNOWN_ACQUISITION, since the field is nullable for
- * the same two entries. It is 240/242 true and is near-useless alone; the free-text name
- * filter is what actually makes 242 tractable.
+ * the same three entries. It is 251/254 true and is near-useless alone; the free-text name
+ * filter is what actually makes 254 tractable.
  *
  * ---------------------------------------------------------------------------------------
  * Governing: SPEC-0003 REQ "Favorite Hunters" — favorites SECTION AND FILTER, never gate.

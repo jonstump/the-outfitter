@@ -2415,7 +2415,7 @@ button {
 /* ---------------------------------------------------------------------------
    Hunter picker (SPEC-0003 REQ "The Hunter Picker Is Filterable and Bounded").
    Wider and taller than the retire confirmation because it holds a scrolling
-   roster of 242; the grid is the only thing that scrolls, so the filters stay
+   roster of 254; the grid is the only thing that scrolls, so the filters stay
    reachable without scrolling back up.
 
    Nothing below styles a hunter differently for being used by another list —

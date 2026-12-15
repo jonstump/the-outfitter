@@ -22,7 +22,7 @@ const FOCUSABLE =
  * The selector alone is not enough, and the gap is load-bearing here rather than
  * theoretical: `button` matches on the tag, so a `<button tabindex="-1">` satisfies the
  * first alternative and slips past the `:not([tabindex='-1'])` guard entirely. Roving-
- * tabindex composites — the picker's 242-option grid — park -1 on every item but the
+ * tabindex composites — the picker's 254-option grid — park -1 on every item but the
  * active one, and Tab must reach that ONE item, not all of them. Filtering on the resolved
  * `tabIndex` catches every element the selector's tag alternatives wave through.
  *

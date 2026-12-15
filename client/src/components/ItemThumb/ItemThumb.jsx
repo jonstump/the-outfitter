@@ -70,7 +70,7 @@ function candidateSources({ sources, category, name }) {
  * the image, so assistive tech does not announce it twice. An empty alt makes the SVG
  * fallback decorative too, rather than leaving it labelled with a raw internal id.
  *
- * `loading="lazy"` is opt-in via `loading`. The picker renders 242 tiles, and SPEC-0003
+ * `loading="lazy"` is opt-in via `loading`. The picker renders 254 tiles, and SPEC-0003
  * requires bytes fetched to be proportional to what was scrolled to; item rows are few
  * enough that eager loading is still the better default there.
  */
