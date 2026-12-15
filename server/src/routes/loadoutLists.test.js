@@ -1,6 +1,6 @@
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
 import express from "express";
-import request from "supertest";
+import request from "../testSupport/request.js";
 import { loadoutListsRouter, ACCENT_PALETTE, nextAccent, resolveOwnedList } from "./loadoutLists.js";
 import { RecordNotFoundError, RecordNotOwnedError } from "../lib/ownership.js";
 import { db } from "../db.js";
