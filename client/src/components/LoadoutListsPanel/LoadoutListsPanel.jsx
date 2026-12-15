@@ -116,12 +116,12 @@ function hunterLine(hunterId) {
  * when a setting changed, which is exactly what fixing the shape is meant to prevent. It is
  * a fact about the game, and — as of ADR-0012 (SPEC-0003 "A Loadout Holds At Most Fifteen
  * Traits") — an invariant this application enforces too: `addTrait` refuses a sixteenth
- * unconditionally regardless of `upBudgetOn`, every decoder in `loadoutCodec.js` bounds a
- * decoded trait list to fifteen, `randomize` never draws past the cap, and the server rejects
- * a write over `MAX_TRAITS = 15` (server/src/routes/loadouts.js, `MAX_TRAITS`). None of that is a
- * function of the trait catalog's size, which holds 58 traits today. See `traitOverflow`
- * below for why the grid still defends against an over-cap loadout despite the cap being
- * enforced everywhere it is written.
+ * unconditionally regardless of `upBudgetOn`, `randomize` never draws past the cap, and the
+ * server rejects a write over `MAX_TRAITS = 15` (server/src/routes/loadouts.js, `MAX_TRAITS`).
+ * The decoders deliberately do NOT clamp: per ADR-0024 ("loadable, not legal", #472/#499) a
+ * decoded sixteen-trait loadout is kept intact and shown over capacity, which is the case
+ * `traitOverflow` below exists for. None of that is a function of the trait catalog's size,
+ * which holds 61 traits today.
  */
 export const WEAPON_CELLS = 2;
 export const EQUIP_CELLS = 8;

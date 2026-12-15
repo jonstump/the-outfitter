@@ -70,7 +70,7 @@ describe("addEquip", () => {
     // to calc.js or the reducer.
     const store = makeStore();
     const cards = CONS.map((c, i) => [c, i]).filter(([c]) => c[3] === "Tarot Cards");
-    expect(cards.length, "the fourteen were admitted by #37").toBe(14);
+    expect(cards.length, "fourteen admitted by #37, two more on 2026-12-14").toBe(16);
     const [a, b, c, d, e] = cards.map(([, i]) => i);
     [a, b, c, d].forEach((i) => store.dispatch(loadoutActions.addEquip({ t: "C", i })));
     expect(held(store.getState())).toHaveLength(4);

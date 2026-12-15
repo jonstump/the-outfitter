@@ -1613,7 +1613,7 @@ test("parseDescription: the table of contents is not a section boundary", () => 
 });
 
 test("parseDescription: several lead paragraphs are kept, newline-joined", () => {
-  // Necromancer's shape, and not only Necromancer's: 12 of the 58 traits carry a second paragraph,
+  // Necromancer's shape, and not only Necromancer's: 12 of the 61 traits carry a second paragraph,
   // each a conditional rule (`SOLO:`, `CATALYST:`, `SOLO CATALYST:`) that replaces the base effect
   // rather than restating it. Collapsing to the first paragraph would drop a mechanic from twelve
   // of them.

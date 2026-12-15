@@ -633,7 +633,8 @@ export const TOOL_GROUPS = ["Decoys", "Medical", "Melee", "Sidearms", "Throwing"
 //                           items do not.
 //    0  actually missing  — the consumable roster is COMPLETE. (#163)
 //
-// TAROT CARDS ARE IN, as of #37. The fourteen are live pages each stating a price of the literal word
+// TAROT CARDS ARE IN, as of #37 (fourteen; The Atlas and The Temperance made sixteen on 2026-12-14,
+// both read live by classifyPage). All are live pages each stating a price of the literal word
 // "Scarce", found in-world at Bileweaver compounds, Postal Supply, Clockmaker's Supply and Sealed
 // Hoards. They are ordinary rows costing 0 under ADR-0013, exactly like the twelve Scarce rows that
 // preceded them — four weapons (Flame Rifle, Homestead 78, Shredder, Wildland) and eight traits
@@ -729,6 +730,10 @@ export const CONS = [
   ["the-sun", "The Sun", 0, "Tarot Cards", "Tarot Cards"],
   ["the-tower", "The Tower", 0, "Tarot Cards", "Tarot Cards"],
   ["the-world", "The World", 0, "Tarot Cards", "Tarot Cards"],
+  // Two more Tarot Cards, appended 2026-12-14 after ADR-0016 tier 1 listed them and classifyPage read
+  // both pages as live. Same terms as the fourteen above: each page states its price as "Scarce".
+  ["the-atlas", "The Atlas", 0, "Tarot Cards", "Tarot Cards"],
+  ["the-temperance", "The Temperance", 0, "Tarot Cards", "Tarot Cards"],
 ];
 
 export const CONS_GROUPS = ["Shots", "Explosives", "Fire", "Gas", "Utility", "Tarot Cards"];
@@ -828,6 +833,14 @@ export const CONS_TYPE_COLOR = {
 export const TOOL_COLOR = "#8a6f42";
 
 // ROSTER BOUNDARY — why this table is 58 rows against the 75 live traits we can evidence.
+//
+// UPDATED 2026-12-14: 61 rows. ADR-0016 tier 1 listed 29 trait pages the table lacks; classifyPage
+// read 10 as tombstones (nine Update 1.15 merges plus All Ears) and 19 as live. 16 of those 19 are the
+// held-back Event set below, still held on the same ground. The other three — Crack Shot (Scarce),
+// Siphon (Burn + Scarce) and Chupacabra (Burn) — appear on no Event index, so the data-confidence
+// ground never reached them; they are appended at the end of the table. The figures that follow are
+// the 2026-08-12 analysis and are left as recorded. One discrepancy to resolve when this is next
+// rewritten: that analysis counted 11 Event-only traits, and tier 1 now lists 10.
 //
 // Read the 58 carefully: it is NOT the wiki's `Category:Traits/Regular`, which also reports 58.
 // Those are two different 58s and the coincidence is a trap. This table is 49 Regular + 8 Scarce
@@ -998,6 +1011,16 @@ export const TRAITS = [
   ["remedy", "Remedy", 0, "Medical"],
   ["shadow", "Shadow", 0, "Stealth"],
   ["shadow-leap", "Shadow Leap", 0, "Mobility"],
+
+  // ---------------------------------------------------------------------------
+  // Appended 2026-12-14. Found by ADR-0016 tier 1 and read live by classifyPage. None is listed by
+  // the Event index, so the data-confidence ground that holds the Event traits back (ROSTER
+  // BOUNDARY, above) does not reach them; they enter on the same terms as the rows already here.
+  // Crack Shot and Siphon are Scarce, so cost 0 per ADR-0013 (Siphon is also Burn, like Death Cheat).
+  // Chupacabra is Burn-only and states its own cost, like Necromancer.
+  ["crack-shot", "Crack Shot", 0, "Combat"],
+  ["siphon", "Siphon", 0, "Utility"],
+  ["chupacabra", "Chupacabra", 2, "Medical"],
 ];
 
 // WHY NOT THE WIKI'S OWN SCHEME (#162, closing #42; audit §D.2).
@@ -1010,10 +1033,10 @@ export const TRAITS = [
 //      Offensive / Defensive / Movement / Supportive. There is no Stealth bucket and no Medical
 //      bucket, which are two of the five distinctions this UI is built on. Adopting the scheme does
 //      not re-sort the roster; it deletes two sections and leaves their contents homeless.
-//   2. ADOPTING IT WOULD BE FAR MORE LOPSIDED, NOT LESS. Measured across all 58 rows:
-//         Supportive 30 (52%) · Offensive 12 (21%) · Defensive 10 (17%) · Movement 6 (10%)
+//   2. ADOPTING IT WOULD BE FAR MORE LOPSIDED, NOT LESS. Measured across all 61 rows (2026-12-14):
+//         Supportive 32 (52%) · Offensive 13 (21%) · Defensive 10 (16%) · Movement 6 (10%)
 //      A bucket holding over half the roster is a worse affordance than anything below — the app's
-//      largest is Medical at 16 (28%). `Supportive` is the wiki's catch-all, and it absorbs traits as
+//      largest is Medical at 17 (28%). `Supportive` is the wiki's catch-all, and it absorbs traits as
 //      unrelated as Relentless, Decoy Supply, Poltergeist, Witness and Necromancer.
 //   3. IT IS MULTI-VALUED, THOUGH NOT IN THE WAY #162 ASSUMED. Across the 43 of 58 traits (74%)
 //      whose page categories were probed while writing this, none was both Offensive and Defensive
@@ -1046,7 +1069,9 @@ export const TRAITS = [
 // "Fields the Scraper Must Not Derive" already concludes: "None is a single-valued UI category. A new
 // row's `group` SHALL be hand-assigned."
 //
-// Five buckets, RECONSIDERED AND KEPT at 58 rows (#157, closing the carve-out #42 left here).
+// Five buckets, RECONSIDERED AND KEPT at 58 rows (#157, closing the carve-out #42 left here). At 61
+// rows (2026-12-14) the distribution is Combat 16, Medical 17, Mobility 5, Stealth 8, Utility 15 —
+// still under the ~20-row REVISIT threshold below. The 58-row figures that follow are as recorded.
 // The question was whether ~12-per-bucket wants splitting once the roster nearly doubled. It does
 // not: the distribution is Combat 15, Medical 16, Mobility 5, Stealth 8, Utility 14 — a 3.2x spread
 // that is uneven but not unusable, and the two crowded buckets are crowded because the game really
@@ -1178,8 +1203,8 @@ const CONS_THUMBS = {
   Fire: "M46 4l8 12-6 4 10 6-14 14-14-10 8-4-8-10 10-2z",
   Gas: "M20 24l10-8 10 8-10 8zM40 20l10-8 10 8-10 8zM60 24l10-8 10 8-10 8z",
   Utility: "M30 4h4v32h-4zM34 6h26l-8 7 8 7H34z",
-  // A card standing on its short edge with a star at centre — the group is the fourteen Tarot
-  // Cards (#37), and the silhouette has to read as a CARD rather than a bomb or a bottle at the
+  // A card standing on its short edge with a star at centre — the group is the sixteen Tarot
+  // Cards (#37, plus two on 2026-12-14), and the silhouette has to read as a CARD rather than a bomb or a bottle at the
   // picker's tile size. `consThumb` falls back to Utility for an unrecognised group, so a group
   // without an entry here renders as a wrench and is indistinguishable from Utility (#37 review).
   "Tarot Cards": "M32 4h24v40H32zM44 14l3 7 7 1-5 5 1 7-6-4-6 4 1-7-5-5 7-1z",

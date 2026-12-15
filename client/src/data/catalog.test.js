@@ -802,10 +802,12 @@ describe("the TRAIT_GROUPS taxonomy rationale", () => {
     // table is what has to fail — a share threshold alone lets every number in it drift while both
     // assertions stay green, which is how a printed distribution ages quietly into being wrong.
     expect(tally(wikiCategories)).toEqual({
-      Supportive: 30, Offensive: 12, Defensive: 10, Movement: 6,
+      // 30/12 -> 32/13 on 2026-12-14: Crack Shot (Offensive), Siphon and Chupacabra (Supportive).
+      Supportive: 32, Offensive: 13, Defensive: 10, Movement: 6,
     });
     expect(tally(TRAITS.map((t) => t[3]))).toEqual({
-      Combat: 15, Medical: 16, Mobility: 5, Stealth: 8, Utility: 14,
+      // Combat 15 -> 16 (Crack Shot), Medical 16 -> 17 (Chupacabra), Utility 14 -> 15 (Siphon), 2026-12-14.
+      Combat: 16, Medical: 17, Mobility: 5, Stealth: 8, Utility: 15,
     });
     const wikiShare = share(tally(wikiCategories));
     const appShare = share(tally(TRAITS.map((t) => t[3])));
@@ -856,26 +858,30 @@ describe("the Tarot Card roster boundary", () => {
     "The Chariot", "The Devil", "The Empress", "The Fool", "The Garden", "The Hanged Man",
     "The High Priestess", "The Judgement", "The Magician", "The Moon", "The Pathfinder",
     "The Sun", "The Tower", "The World",
+    // Appended 2026-12-14 (ADR-0016 tier 1; both pages read live).
+    "The Atlas", "The Temperance",
   ];
 
-  it("carries all fourteen in CONS, under their own cap category and group", () => {
+  it("carries all sixteen in CONS, under their own cap category and group", () => {
     const missing = TAROT_CARDS.filter((name) => !CONS.some((c) => c[1] === name));
-    expect(missing, "the fourteen were admitted by #37 — a missing one is a regression").toEqual([]);
+    expect(missing, "fourteen admitted by #37, two more 2026-12-14 — a missing one is a regression").toEqual([]);
     // Type is the cap key and group is the picker heading; both must be the Tarot Cards value, or
     // the cards fall back into another category's budget or another group's list.
     const rows = CONS.filter((c) => TAROT_CARDS.includes(c[1]));
-    expect(rows.map((c) => c[3])).toEqual(Array(14).fill("Tarot Cards"));
-    expect(rows.map((c) => c[4])).toEqual(Array(14).fill("Tarot Cards"));
+    expect(rows.map((c) => c[3])).toEqual(Array(16).fill("Tarot Cards"));
+    expect(rows.map((c) => c[4])).toEqual(Array(16).fill("Tarot Cards"));
     expect(CONS_CAP_CATEGORIES).toContain("Tarot Cards");
     expect(CONS_GROUPS).toContain("Tarot Cards");
   });
 
-  it("accounts for the full gap against the wiki's 54 consumable pages", () => {
+  it("accounts for the full gap against the wiki's 56 consumable pages", () => {
+    // 2026-12-14: 46 rows + 10 tombstones = 56. The Atlas and The Temperance joined both the wiki
+    // index and this table, so the gap is still 0 actually missing.
     // 44 rows + 10 tombstones = 54, and 0 actually missing. The fourteen moved from the gap into the
     // table (#37), so the arithmetic that used to read 30 + 14 + 10 now reads 44 + 10. Pinning the
     // row count means a future addition has to restate the arithmetic rather than quietly breaking it.
-    expect(CONS).toHaveLength(44);
-    expect(CONS.length + 10).toBe(54);
+    expect(CONS).toHaveLength(46);
+    expect(CONS.length + 10).toBe(56);
   });
 
   it("pairs every card's cost of 0 with the scrape's own Scarce evidence, in both directions", () => {
@@ -887,7 +893,7 @@ describe("the Tarot Card roster boundary", () => {
       Boolean(record) &&
       ((record.acquisitionClasses ?? []).includes("Scarce") || record.purchasable === false);
     const rows = CONS.filter((c) => TAROT_CARDS.includes(c[1]));
-    expect(rows, "neither direction can pass vacuously").toHaveLength(14);
+    expect(rows, "neither direction can pass vacuously").toHaveLength(16);
     // Forward: a card costs 0, so it must be evidenced. Catches a price that quietly appears.
     expect(rows.filter((c) => c[2] === 0).map((c) => c[0]).filter((id) => !evidencedUnpurchasable(statsFor(id)))).toEqual([]);
     // Reverse: a card is evidenced unpurchasable, so it must cost 0. Catches a re-scrape that leaves
@@ -906,8 +912,9 @@ describe("the Tarot Card roster boundary", () => {
     // shrinking count is the shape of the retired rationale returning one row at a time. The split is
     // pinned too, because the twelve arrived on two different axes (#233 for weapons, #157 for
     // traits) and either could be undone alone.
+    // Traits 8 -> 10 on 2026-12-14 (Crack Shot, Siphon — both Scarce, cost 0 under ADR-0013).
     expect(weaponsAtZero).toHaveLength(4);
-    expect(traitsAtZero).toHaveLength(8);
-    expect(weaponsAtZero.length + traitsAtZero.length).toBe(12);
+    expect(traitsAtZero).toHaveLength(10);
+    expect(weaponsAtZero.length + traitsAtZero.length).toBe(14);
   });
 });
