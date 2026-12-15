@@ -183,6 +183,12 @@ behavior, update the comment that governed it.
 - **Server must not run parallel** — `server/vitest.config.js` sets `fileParallelism: false`
   on purpose. Every suite shares ONE lowdb data file, and lowdb's read-modify-write cycle
   corrupts under concurrency. Do not "help" by removing it.
+- **Server suites import `request` from `server/src/testSupport/request.js`, not from
+  `supertest`.** Plain supertest binds the wildcard address but sends to 127.0.0.1. On
+  macOS that occasionally lands the request on another local program that listens on
+  127.0.0.1 with the same port, which shows up as an intermittent 404, `Parse Error:
+  Expected HTTP/`, or a body of the wrong shape. The helper binds 127.0.0.1 and is
+  otherwise a drop-in replacement.
 - **Never import the real app store in tests.** The real `client/src/store/index.js` has a
   module-scope `store.subscribe` that persists to localStorage. Use
   `createTestStore()` from `client/src/test/testStore.js`, which builds a fresh store from the

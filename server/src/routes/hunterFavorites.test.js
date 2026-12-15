@@ -1,6 +1,6 @@
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
 import express from "express";
-import request from "supertest";
+import request from "../testSupport/request.js";
 import { randomUUID } from "node:crypto";
 import { hunterFavoritesRouter } from "./hunterFavorites.js";
 import { isKnownHunterId, rosterSize } from "../lib/hunterRoster.js";

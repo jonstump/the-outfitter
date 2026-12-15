@@ -1,6 +1,6 @@
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
 import express from "express";
-import request from "supertest";
+import request from "../testSupport/request.js";
 import { loadoutsRouter } from "./loadouts.js";
 import { loadoutListsRouter } from "./loadoutLists.js";
 import { db } from "../db.js";

@@ -1,7 +1,7 @@
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
 import { randomUUID } from "node:crypto";
 import express from "express";
-import request from "supertest";
+import request from "../testSupport/request.js";
 import { loadoutsRouter } from "./loadouts.js";
 import { ipLimiter, readLimiter, tokenLimiter } from "../lib/ownership.js";
 import { db } from "../db.js";

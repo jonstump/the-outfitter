@@ -1,5 +1,5 @@
 import { describe, it, expect } from "vitest";
-import request from "supertest";
+import request from "./testSupport/request.js";
 import express from "express";
 import { app } from "./index.js";
 import { createSecretCheck, generateLaunchSecret } from "../../desktop/lib/secretCheck.js";

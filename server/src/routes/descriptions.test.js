@@ -1,6 +1,6 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import express from "express";
-import request from "supertest";
+import request from "../testSupport/request.js";
 import { DESCRIPTION_MAX_CHARS, loadoutsRouter } from "./loadouts.js";
 import { ACCENT_PALETTE, loadoutListsRouter } from "./loadoutLists.js";
 import { db } from "../db.js";
