@@ -64,7 +64,7 @@
         "HeavyStaminaConsumption": "25"
       },
       "sourceRevision": "17619",
-      "ingestedAt": "2026-12-14T02:17:56.268Z"
+      "ingestedAt": "2026-12-15T04:37:36.756Z"
     },
     "1865-carbine-aperture": {
       "name": "1865 Carbine Aperture",
@@ -125,7 +125,7 @@
         "HeavyStaminaConsumption": "25"
       },
       "sourceRevision": "17621",
-      "ingestedAt": "2026-12-14T02:18:26.386Z"
+      "ingestedAt": "2026-12-15T04:38:06.785Z"
     },
     "1865-carbine-silencer": {
       "name": "1865 Carbine Silencer",
@@ -186,7 +186,7 @@
         "HeavyStaminaConsumption": "25"
       },
       "sourceRevision": "17626",
-      "ingestedAt": "2026-12-14T02:18:27.816Z"
+      "ingestedAt": "2026-12-15T04:38:08.267Z"
     },
     "1890-cavalry": {
       "name": "1890 Cavalry",
@@ -247,7 +247,7 @@
         "StaminaConsumption": "25"
       },
       "sourceRevision": "16658",
-      "ingestedAt": "2026-12-14T02:17:54.880Z"
+      "ingestedAt": "2026-12-15T04:37:35.249Z"
     },
     "adrenaline": {
       "name": "Adrenaline",
@@ -271,7 +271,7 @@
         "Type": "Regular"
       },
       "sourceRevision": "15618",
-      "ingestedAt": "2026-12-14T02:22:08.541Z"
+      "ingestedAt": "2026-12-15T04:41:48.940Z"
     },
     "alert-trip-mine": {
       "name": "Alert Trip Mines",
@@ -296,7 +296,7 @@
         "HeavyMeleeDamage": "27"
       },
       "sourceRevision": "16891",
-      "ingestedAt": "2026-12-14T02:21:05.514Z"
+      "ingestedAt": "2026-12-15T04:40:45.897Z"
     },
     "ambidextrous": {
       "name": "Ambidextrous",
@@ -320,7 +320,7 @@
         "Type": "Regular"
       },
       "sourceRevision": "15632",
-      "ingestedAt": "2026-12-14T02:22:04.023Z"
+      "ingestedAt": "2026-12-15T04:41:44.428Z"
     },
     "ammo-box": {
       "name": "Ammo Box",
@@ -346,7 +346,7 @@
         "HeavyMeleeDamage": "90"
       },
       "sourceRevision": "17093",
-      "ingestedAt": "2026-12-14T02:23:25.107Z"
+      "ingestedAt": "2026-12-15T04:43:10.000Z"
     },
     "antidote-shot": {
       "name": "Antidote Shot",
@@ -371,7 +371,7 @@
         "HeavyMeleeDamage": "27"
       },
       "sourceRevision": "16957",
-      "ingestedAt": "2026-12-14T02:22:52.065Z"
+      "ingestedAt": "2026-12-15T04:42:36.962Z"
     },
     "antidote-shot-weak": {
       "name": "Antidote Shot (Weak)",
@@ -396,7 +396,7 @@
         "HeavyMeleeDamage": "27"
       },
       "sourceRevision": "16958",
-      "ingestedAt": "2026-12-14T02:23:14.591Z"
+      "ingestedAt": "2026-12-15T04:42:59.495Z"
     },
     "assailant": {
       "name": "Assailant",
@@ -420,7 +420,7 @@
         "Type": "Regular"
       },
       "sourceRevision": "15464",
-      "ingestedAt": "2026-12-14T02:22:10.015Z"
+      "ingestedAt": "2026-12-15T04:41:50.431Z"
     },
     "auto-4-shorty": {
       "name": "Auto-4 Shorty",
@@ -489,7 +489,7 @@
         "StaminaConsumption": "20"
       },
       "sourceRevision": "16619",
-      "ingestedAt": "2026-12-14T02:17:57.884Z"
+      "ingestedAt": "2026-12-15T04:37:38.251Z"
     },
     "baseball-bat": {
       "name": "Baseball Bat",
@@ -514,7 +514,7 @@
         "HeavyStaminaConsumption": "10"
       },
       "sourceRevision": "15021",
-      "ingestedAt": "2026-12-14T02:17:59.366Z"
+      "ingestedAt": "2026-12-15T04:37:39.772Z"
     },
     "bear-traps": {
       "name": "Bear Traps",
@@ -540,7 +540,7 @@
         "HeavyMeleeDamage": "67"
       },
       "sourceRevision": "17610",
-      "ingestedAt": "2026-12-14T02:21:17.501Z"
+      "ingestedAt": "2026-12-15T04:40:57.904Z"
     },
     "beastface": {
       "name": "Beastface",
@@ -565,7 +565,7 @@
         "ConditionalEffect": "Catalyst"
       },
       "sourceRevision": "16577",
-      "ingestedAt": "2026-12-14T02:21:50.543Z"
+      "ingestedAt": "2026-12-15T04:41:30.923Z"
     },
     "berserker": {
       "name": "Berserker",
@@ -588,7 +588,7 @@
         "Type": "Scarce"
       },
       "sourceRevision": "17501",
-      "ingestedAt": "2026-12-14T02:22:35.556Z"
+      "ingestedAt": "2026-12-15T04:42:15.942Z"
     },
     "berthier-1892": {
       "name": "Berthier 1892",
@@ -649,7 +649,7 @@
         "StaminaConsumption": "25"
       },
       "sourceRevision": "16450",
-      "ingestedAt": "2026-12-14T02:17:41.260Z"
+      "ingestedAt": "2026-12-15T04:37:21.736Z"
     },
     "berthier-1892-deadeye": {
       "name": "Berthier 1892 Deadeye",
@@ -710,7 +710,7 @@
         "StaminaConsumption": "25"
       },
       "sourceRevision": "16454",
-      "ingestedAt": "2026-12-14T02:18:29.383Z"
+      "ingestedAt": "2026-12-15T04:38:09.787Z"
     },
     "berthier-1892-marksman": {
       "name": "Berthier 1892 Marksman",
@@ -771,7 +771,7 @@
         "StaminaConsumption": "25"
       },
       "sourceRevision": "16452",
-      "ingestedAt": "2026-12-14T02:18:30.897Z"
+      "ingestedAt": "2026-12-15T04:38:11.269Z"
     },
     "berthier-1892-riposte": {
       "name": "Berthier 1892 Riposte",
@@ -832,7 +832,7 @@
         "StaminaConsumption": "25"
       },
       "sourceRevision": "17684",
-      "ingestedAt": "2026-12-14T02:18:32.401Z"
+      "ingestedAt": "2026-12-15T04:38:12.776Z"
     },
     "big-dynamite-bundle": {
       "name": "Big Dynamite Bundle",
@@ -862,7 +862,7 @@
         "HeavyMeleeDamage": "27"
       },
       "sourceRevision": "17580",
-      "ingestedAt": "2026-12-14T02:22:56.586Z"
+      "ingestedAt": "2026-12-15T04:42:41.476Z"
     },
     "blade-seer": {
       "name": "Blade Seer",
@@ -886,7 +886,7 @@
         "Type": "Regular"
       },
       "sourceRevision": "15634",
-      "ingestedAt": "2026-12-14T02:22:11.527Z"
+      "ingestedAt": "2026-12-15T04:41:52.251Z"
     },
     "blank-fire-decoys": {
       "name": "Blank Fire Decoys",
@@ -912,7 +912,7 @@
         "HeavyMeleeDamage": "27"
       },
       "sourceRevision": "16863",
-      "ingestedAt": "2026-12-14T02:21:02.521Z"
+      "ingestedAt": "2026-12-15T04:40:42.891Z"
     },
     "blast-sense": {
       "name": "Blast Sense",
@@ -936,7 +936,7 @@
         "Type": "Regular"
       },
       "sourceRevision": "15635",
-      "ingestedAt": "2026-12-14T02:22:13.019Z"
+      "ingestedAt": "2026-12-15T04:41:53.431Z"
     },
     "bloodless": {
       "name": "Bloodless",
@@ -960,7 +960,7 @@
         "Type": "Regular"
       },
       "sourceRevision": "15607",
-      "ingestedAt": "2026-12-14T02:22:14.765Z"
+      "ingestedAt": "2026-12-15T04:41:54.932Z"
     },
     "bolt-thrower": {
       "name": "Bolt Thrower",
@@ -984,7 +984,7 @@
         "Type": "Regular"
       },
       "sourceRevision": "15465",
-      "ingestedAt": "2026-12-14T02:21:40.187Z"
+      "ingestedAt": "2026-12-15T04:41:20.411Z"
     },
     "bomb-lance": {
       "name": "Bomb Lance",
@@ -1059,8 +1059,8 @@
         "StaminaConsumption": "11",
         "HeavyStaminaConsumption": "25"
       },
-      "sourceRevision": "17688",
-      "ingestedAt": "2026-12-14T02:17:29.349Z"
+      "sourceRevision": "17691",
+      "ingestedAt": "2026-12-15T04:37:09.738Z"
     },
     "bomb-launcher": {
       "name": "Bomb Launcher",
@@ -1135,7 +1135,7 @@
         "StaminaConsumption": "25"
       },
       "sourceRevision": "16194",
-      "ingestedAt": "2026-12-14T02:18:00.893Z"
+      "ingestedAt": "2026-12-15T04:37:41.257Z"
     },
     "bornheim-no-3": {
       "name": "Bornheim No. 3",
@@ -1204,7 +1204,7 @@
         "StaminaConsumption": "20"
       },
       "sourceRevision": "16685",
-      "ingestedAt": "2026-12-14T02:17:03.745Z"
+      "ingestedAt": "2026-12-15T04:36:44.195Z"
     },
     "bornheim-no-3-extended": {
       "name": "Bornheim No. 3 Extended",
@@ -1273,7 +1273,7 @@
         "StaminaConsumption": "20"
       },
       "sourceRevision": "16687",
-      "ingestedAt": "2026-12-14T02:18:33.812Z"
+      "ingestedAt": "2026-12-15T04:38:14.279Z"
     },
     "bornheim-no-3-match": {
       "name": "Bornheim No. 3 Match",
@@ -1342,7 +1342,7 @@
         "StaminaConsumption": "25"
       },
       "sourceRevision": "16287",
-      "ingestedAt": "2026-12-14T02:18:35.298Z"
+      "ingestedAt": "2026-12-15T04:38:15.799Z"
     },
     "bornheim-no-3-silencer": {
       "name": "Bornheim No. 3 Silencer",
@@ -1411,7 +1411,7 @@
         "StaminaConsumption": "20"
       },
       "sourceRevision": "16686",
-      "ingestedAt": "2026-12-14T02:18:36.812Z"
+      "ingestedAt": "2026-12-15T04:38:17.273Z"
     },
     "bulletgrubber": {
       "name": "Bulletgrubber",
@@ -1435,7 +1435,7 @@
         "Type": "Regular"
       },
       "sourceRevision": "17020",
-      "ingestedAt": "2026-12-14T02:21:37.002Z"
+      "ingestedAt": "2026-12-15T04:41:17.402Z"
     },
     "bulwark": {
       "name": "Bulwark",
@@ -1459,7 +1459,7 @@
         "Type": "Regular"
       },
       "sourceRevision": "15608",
-      "ingestedAt": "2026-12-14T02:22:16.033Z"
+      "ingestedAt": "2026-12-15T04:41:56.440Z"
     },
     "burgess": {
       "name": "Burgess",
@@ -1536,7 +1536,7 @@
         "StaminaConsumption": "25"
       },
       "sourceRevision": "17342",
-      "ingestedAt": "2026-12-14T02:20:39.878Z"
+      "ingestedAt": "2026-12-15T04:40:20.362Z"
     },
     "burgess-bayonet": {
       "name": "Burgess Bayonet",
@@ -1613,7 +1613,7 @@
         "StaminaConsumption": "25"
       },
       "sourceRevision": "17546",
-      "ingestedAt": "2026-12-14T02:20:41.399Z"
+      "ingestedAt": "2026-12-15T04:40:21.859Z"
     },
     "burgess-trauma": {
       "name": "Burgess Trauma",
@@ -1690,7 +1690,7 @@
         "StaminaConsumption": "25"
       },
       "sourceRevision": "17346",
-      "ingestedAt": "2026-12-14T02:20:42.878Z"
+      "ingestedAt": "2026-12-15T04:40:23.384Z"
     },
     "caldwell-conversion-pistol": {
       "name": "Conversion",
@@ -1751,7 +1751,7 @@
         "StaminaConsumption": "20"
       },
       "sourceRevision": "17639",
-      "ingestedAt": "2026-12-14T02:17:00.838Z"
+      "ingestedAt": "2026-12-15T04:36:41.204Z"
     },
     "caldwell-conversion-uppercut": {
       "name": "Uppercut",
@@ -1820,7 +1820,7 @@
         "StaminaConsumption": "20"
       },
       "sourceRevision": "17680",
-      "ingestedAt": "2026-12-14T02:17:15.843Z"
+      "ingestedAt": "2026-12-15T04:36:56.207Z"
     },
     "caldwell-pax": {
       "name": "Pax",
@@ -1905,7 +1905,7 @@
         "StaminaConsumption": "20"
       },
       "sourceRevision": "17434",
-      "ingestedAt": "2026-12-14T02:17:05.233Z"
+      "ingestedAt": "2026-12-15T04:36:45.717Z"
     },
     "caldwell-rival-78": {
       "name": "Rival 78",
@@ -1982,7 +1982,7 @@
         "StaminaConsumption": "25"
       },
       "sourceRevision": "17458",
-      "ingestedAt": "2026-12-14T02:17:30.763Z"
+      "ingestedAt": "2026-12-15T04:37:11.224Z"
     },
     "catalyst": {
       "name": "Catalyst",
@@ -2005,7 +2005,7 @@
         "Type": "Scarce"
       },
       "sourceRevision": "17505",
-      "ingestedAt": "2026-12-14T02:22:37.049Z"
+      "ingestedAt": "2026-12-15T04:42:17.444Z"
     },
     "cavalry-saber": {
       "name": "Cavalry Saber",
@@ -2030,7 +2030,7 @@
         "HeavyStaminaConsumption": "25"
       },
       "sourceRevision": "16534",
-      "ingestedAt": "2026-12-14T02:17:08.327Z"
+      "ingestedAt": "2026-12-15T04:36:48.721Z"
     },
     "centennial-pointman": {
       "name": "Centennial Pointman",
@@ -2115,7 +2115,7 @@
         "StaminaConsumption": "25"
       },
       "sourceRevision": "17634",
-      "ingestedAt": "2026-12-14T02:18:38.395Z"
+      "ingestedAt": "2026-12-15T04:38:18.784Z"
     },
     "centennial-shorty": {
       "name": "Centennial Shorty",
@@ -2200,7 +2200,7 @@
         "StaminaConsumption": "25"
       },
       "sourceRevision": "17630",
-      "ingestedAt": "2026-12-14T02:18:39.916Z"
+      "ingestedAt": "2026-12-15T04:38:20.277Z"
     },
     "centennial-shorty-silencer": {
       "name": "Centennial Shorty Silencer",
@@ -2285,7 +2285,7 @@
         "StaminaConsumption": "25"
       },
       "sourceRevision": "17632",
-      "ingestedAt": "2026-12-14T02:18:41.398Z"
+      "ingestedAt": "2026-12-15T04:38:21.781Z"
     },
     "centennial-sniper": {
       "name": "Centennial Sniper",
@@ -2370,7 +2370,7 @@
         "StaminaConsumption": "25"
       },
       "sourceRevision": "16509",
-      "ingestedAt": "2026-12-14T02:18:42.891Z"
+      "ingestedAt": "2026-12-15T04:38:23.283Z"
     },
     "centennial-trauma": {
       "name": "Centennial Trauma",
@@ -2455,7 +2455,7 @@
         "StaminaConsumption": "40"
       },
       "sourceRevision": "16511",
-      "ingestedAt": "2026-12-14T02:18:44.403Z"
+      "ingestedAt": "2026-12-15T04:38:24.787Z"
     },
     "chaos-bomb": {
       "name": "Chaos Bomb",
@@ -2484,7 +2484,7 @@
         "HeavyMeleeDamage": "27"
       },
       "sourceRevision": "17372",
-      "ingestedAt": "2026-12-14T02:23:05.575Z"
+      "ingestedAt": "2026-12-15T04:42:50.486Z"
     },
     "choke-beetle": {
       "name": "Choke Beetle",
@@ -2515,7 +2515,7 @@
         "HeavyMeleeDamage": "27"
       },
       "sourceRevision": "17605",
-      "ingestedAt": "2026-12-14T02:23:28.032Z"
+      "ingestedAt": "2026-12-15T04:43:12.999Z"
     },
     "choke-bombs": {
       "name": "Choke Bombs",
@@ -2543,7 +2543,7 @@
         "HeavyMeleeDamage": "27"
       },
       "sourceRevision": "17404",
-      "ingestedAt": "2026-12-14T02:21:14.518Z"
+      "ingestedAt": "2026-12-15T04:40:54.908Z"
     },
     "chu-ko-nu": {
       "name": "Chu Ko Nu",
@@ -2604,7 +2604,30 @@
         "StaminaConsumption": "25"
       },
       "sourceRevision": "15216",
-      "ingestedAt": "2026-12-14T02:18:02.274Z"
+      "ingestedAt": "2026-12-15T04:37:42.777Z"
+    },
+    "chupacabra": {
+      "name": "Chupacabra",
+      "wikiUrl": "https://huntshowdown.wiki.gg/wiki/Traits/Chupacabra",
+      "infoboxTitle": "Chupacabra",
+      "selectedBy": "canonical-title",
+      "variantCount": 1,
+      "description": "Interact with a live horse, cow, or animal cage to restore 1 Health Chunk.",
+      "dualWield": false,
+      "ammo": null,
+      "acquisition": "Burn",
+      "acquisitionClasses": [
+        "Burn"
+      ],
+      "priceStated": "2",
+      "purchasable": true,
+      "fields": {
+        "Cost": "2",
+        "Category": "Supportive",
+        "Type": "Burn"
+      },
+      "sourceRevision": "17498",
+      "ingestedAt": "2026-12-15T04:42:30.962Z"
     },
     "combat-axe": {
       "name": "Combat Axe",
@@ -2629,7 +2652,7 @@
         "HeavyStaminaConsumption": "25"
       },
       "sourceRevision": "17409",
-      "ingestedAt": "2026-12-14T02:17:09.833Z"
+      "ingestedAt": "2026-12-15T04:36:50.201Z"
     },
     "concertina-bomb": {
       "name": "Concertina Bomb",
@@ -2658,7 +2681,7 @@
         "HeavyMeleeDamage": "112"
       },
       "sourceRevision": "17425",
-      "ingestedAt": "2026-12-14T02:23:08.574Z"
+      "ingestedAt": "2026-12-15T04:42:53.491Z"
     },
     "concertina-trip-mine": {
       "name": "Concertina Trip Mines",
@@ -2684,7 +2707,7 @@
         "HeavyMeleeDamage": "27"
       },
       "sourceRevision": "16927",
-      "ingestedAt": "2026-12-14T02:21:06.986Z"
+      "ingestedAt": "2026-12-15T04:40:47.400Z"
     },
     "conduit": {
       "name": "Conduit",
@@ -2709,7 +2732,7 @@
         "ConditionalEffect": "Solo"
       },
       "sourceRevision": "15706",
-      "ingestedAt": "2026-12-14T02:22:01.022Z"
+      "ingestedAt": "2026-12-15T04:41:41.431Z"
     },
     "conversion-chain-pistol": {
       "name": "Conversion Chain Pistol",
@@ -2770,7 +2793,30 @@
         "StaminaConsumption": "20"
       },
       "sourceRevision": "17637",
-      "ingestedAt": "2026-12-14T02:18:45.902Z"
+      "ingestedAt": "2026-12-15T04:38:26.284Z"
+    },
+    "crack-shot": {
+      "name": "Crack Shot",
+      "wikiUrl": "https://huntshowdown.wiki.gg/wiki/Traits/Crack_Shot",
+      "infoboxTitle": "Crack Shot",
+      "selectedBy": "canonical-title",
+      "variantCount": 1,
+      "description": "Reduce sway for weapons and increase zoom level in iron sights for rifles and pistols with stocks. Excludes shotguns and sawed-off variants.",
+      "dualWield": false,
+      "ammo": null,
+      "acquisition": "Scarce",
+      "acquisitionClasses": [
+        "Scarce"
+      ],
+      "priceStated": null,
+      "purchasable": null,
+      "fields": {
+        "SealedCost": "2",
+        "Category": "Offensive",
+        "Type": "Scarce"
+      },
+      "sourceRevision": "17502",
+      "ingestedAt": "2026-12-15T04:42:27.952Z"
     },
     "crossbow": {
       "name": "Crossbow",
@@ -2839,7 +2885,7 @@
         "StaminaConsumption": "25"
       },
       "sourceRevision": "16521",
-      "ingestedAt": "2026-12-14T02:17:26.330Z"
+      "ingestedAt": "2026-12-15T04:37:06.749Z"
     },
     "crossbow-deadeye": {
       "name": "Crossbow Deadeye",
@@ -2908,7 +2954,7 @@
         "StaminaConsumption": "25"
       },
       "sourceRevision": "16522",
-      "ingestedAt": "2026-12-14T02:18:47.392Z"
+      "ingestedAt": "2026-12-15T04:38:27.801Z"
     },
     "crown-king-auto-5": {
       "name": "Auto-5",
@@ -2977,7 +3023,7 @@
         "StaminaConsumption": "25"
       },
       "sourceRevision": "16618",
-      "ingestedAt": "2026-12-14T02:17:48.787Z"
+      "ingestedAt": "2026-12-15T04:37:29.252Z"
     },
     "dark-dynamite-satchel": {
       "name": "Dark Dynamite Satchel",
@@ -3006,7 +3052,7 @@
         "HeavyMeleeDamage": "27"
       },
       "sourceRevision": "16921",
-      "ingestedAt": "2026-12-14T02:23:20.593Z"
+      "ingestedAt": "2026-12-15T04:43:05.497Z"
     },
     "dauntless": {
       "name": "Dauntless",
@@ -3030,7 +3076,7 @@
         "Type": "Regular"
       },
       "sourceRevision": "15609",
-      "ingestedAt": "2026-12-14T02:22:05.534Z"
+      "ingestedAt": "2026-12-15T04:41:45.926Z"
     },
     "death-cheat": {
       "name": "Death Cheat",
@@ -3054,7 +3100,7 @@
         "Type": "Burn, Scarce"
       },
       "sourceRevision": "16845",
-      "ingestedAt": "2026-12-14T02:22:38.551Z"
+      "ingestedAt": "2026-12-15T04:42:18.950Z"
     },
     "decoy-fuses": {
       "name": "Decoy Fuses",
@@ -3081,7 +3127,7 @@
         "HeavyMeleeDamage": "27"
       },
       "sourceRevision": "17250",
-      "ingestedAt": "2026-12-14T02:21:03.998Z"
+      "ingestedAt": "2026-12-15T04:40:44.393Z"
     },
     "decoy-supply": {
       "name": "Decoy Supply",
@@ -3105,7 +3151,7 @@
         "Type": "Regular"
       },
       "sourceRevision": "15642",
-      "ingestedAt": "2026-12-14T02:22:17.547Z"
+      "ingestedAt": "2026-12-15T04:41:57.945Z"
     },
     "decoys": {
       "name": "Decoys",
@@ -3131,7 +3177,7 @@
         "HeavyMeleeDamage": "27"
       },
       "sourceRevision": "16865",
-      "ingestedAt": "2026-12-14T02:21:00.983Z"
+      "ingestedAt": "2026-12-15T04:40:41.496Z"
     },
     "derringer-pennyshot": {
       "name": "Derringer Pennyshot",
@@ -3166,7 +3212,7 @@
         "HeavyMeleeDamage": "27"
       },
       "sourceRevision": "17338",
-      "ingestedAt": "2026-12-14T02:21:15.993Z"
+      "ingestedAt": "2026-12-15T04:40:56.402Z"
     },
     "determination": {
       "name": "Determination",
@@ -3190,7 +3236,7 @@
         "Type": "Regular"
       },
       "sourceRevision": "15643",
-      "ingestedAt": "2026-12-14T02:21:44.550Z"
+      "ingestedAt": "2026-12-15T04:41:24.920Z"
     },
     "doctor": {
       "name": "Doctor",
@@ -3214,7 +3260,7 @@
         "Type": "Regular"
       },
       "sourceRevision": "15610",
-      "ingestedAt": "2026-12-14T02:21:24.997Z"
+      "ingestedAt": "2026-12-15T04:41:05.401Z"
     },
     "dolch-96": {
       "name": "Dolch 96",
@@ -3267,7 +3313,7 @@
         "StaminaConsumption": "20"
       },
       "sourceRevision": "16439",
-      "ingestedAt": "2026-12-14T02:17:20.334Z"
+      "ingestedAt": "2026-12-15T04:37:00.732Z"
     },
     "dolch-96-bullseye": {
       "name": "Dolch 96 Bullseye",
@@ -3320,7 +3366,7 @@
         "StaminaConsumption": "20"
       },
       "sourceRevision": "16441",
-      "ingestedAt": "2026-12-14T02:18:48.818Z"
+      "ingestedAt": "2026-12-15T04:38:29.285Z"
     },
     "dolch-96-claw": {
       "name": "Dolch 96 Claw",
@@ -3373,7 +3419,7 @@
         "StaminaConsumption": "25"
       },
       "sourceRevision": "17547",
-      "ingestedAt": "2026-12-14T02:18:50.306Z"
+      "ingestedAt": "2026-12-15T04:38:30.807Z"
     },
     "dolch-96-precision": {
       "name": "Dolch 96 Precision",
@@ -3426,7 +3472,7 @@
         "StaminaConsumption": "25"
       },
       "sourceRevision": "16442",
-      "ingestedAt": "2026-12-14T02:18:51.811Z"
+      "ingestedAt": "2026-12-15T04:38:32.285Z"
     },
     "drilling": {
       "name": "Drilling",
@@ -3519,7 +3565,7 @@
         "StaminaConsumption": "25"
       },
       "sourceRevision": "17641",
-      "ingestedAt": "2026-12-14T02:17:42.783Z"
+      "ingestedAt": "2026-12-15T04:37:23.237Z"
     },
     "drilling-hatchet": {
       "name": "Drilling Hatchet",
@@ -3612,7 +3658,7 @@
         "StaminaConsumption": "25"
       },
       "sourceRevision": "17645",
-      "ingestedAt": "2026-12-14T02:18:53.310Z"
+      "ingestedAt": "2026-12-15T04:38:33.787Z"
     },
     "drilling-shorty": {
       "name": "Drilling Shorty",
@@ -3705,7 +3751,7 @@
         "StaminaConsumption": "20"
       },
       "sourceRevision": "17643",
-      "ingestedAt": "2026-12-14T02:18:54.807Z"
+      "ingestedAt": "2026-12-15T04:38:35.291Z"
     },
     "dusters": {
       "name": "Dusters",
@@ -3730,7 +3776,7 @@
         "HeavyStaminaConsumption": "10"
       },
       "sourceRevision": "17612",
-      "ingestedAt": "2026-12-14T02:20:51.976Z"
+      "ingestedAt": "2026-12-15T04:40:32.372Z"
     },
     "dynamite-bundle": {
       "name": "Dynamite Bundle",
@@ -3760,7 +3806,7 @@
         "HeavyMeleeDamage": "27"
       },
       "sourceRevision": "17586",
-      "ingestedAt": "2026-12-14T02:22:55.065Z"
+      "ingestedAt": "2026-12-15T04:42:39.977Z"
     },
     "dynamite-stick": {
       "name": "Dynamite Stick",
@@ -3790,7 +3836,7 @@
         "HeavyMeleeDamage": "27"
       },
       "sourceRevision": "17273",
-      "ingestedAt": "2026-12-14T02:22:53.591Z"
+      "ingestedAt": "2026-12-15T04:42:38.490Z"
     },
     "fanning": {
       "name": "Fanning",
@@ -3814,7 +3860,7 @@
         "Type": "Regular"
       },
       "sourceRevision": "15466",
-      "ingestedAt": "2026-12-14T02:21:22.000Z"
+      "ingestedAt": "2026-12-15T04:41:02.406Z"
     },
     "fast-fingers": {
       "name": "Fast Fingers",
@@ -3838,7 +3884,7 @@
         "Type": "Regular"
       },
       "sourceRevision": "15644",
-      "ingestedAt": "2026-12-14T02:22:19.038Z"
+      "ingestedAt": "2026-12-15T04:41:59.458Z"
     },
     "fire-beetle": {
       "name": "Fire Beetle",
@@ -3868,7 +3914,7 @@
         "HeavyMeleeDamage": "27"
       },
       "sourceRevision": "17606",
-      "ingestedAt": "2026-12-14T02:23:31.095Z"
+      "ingestedAt": "2026-12-15T04:43:16.000Z"
     },
     "fire-bomb": {
       "name": "Fire Bomb",
@@ -3898,7 +3944,7 @@
         "HeavyMeleeDamage": "27"
       },
       "sourceRevision": "16905",
-      "ingestedAt": "2026-12-14T02:23:01.091Z"
+      "ingestedAt": "2026-12-15T04:42:46.058Z"
     },
     "first-aid-kit": {
       "name": "First Aid Kit",
@@ -3922,7 +3968,7 @@
         "HeavyMeleeDamage": "27"
       },
       "sourceRevision": "17378",
-      "ingestedAt": "2026-12-14T02:20:47.422Z"
+      "ingestedAt": "2026-12-15T04:40:27.872Z"
     },
     "flame-rifle": {
       "name": "Flame Rifle",
@@ -3957,7 +4003,7 @@
         "StaminaConsumption": "25"
       },
       "sourceRevision": "15222",
-      "ingestedAt": "2026-12-14T02:18:18.875Z"
+      "ingestedAt": "2026-12-15T04:37:59.263Z"
     },
     "flare-pistol": {
       "name": "Flare Pistol",
@@ -3992,7 +4038,7 @@
         "HeavyMeleeDamage": "27"
       },
       "sourceRevision": "16869",
-      "ingestedAt": "2026-12-14T02:20:56.495Z"
+      "ingestedAt": "2026-12-15T04:40:36.875Z"
     },
     "flash-bomb": {
       "name": "Flash Bomb",
@@ -4021,7 +4067,7 @@
         "HeavyMeleeDamage": "27"
       },
       "sourceRevision": "16967",
-      "ingestedAt": "2026-12-14T02:23:07.076Z"
+      "ingestedAt": "2026-12-15T04:42:51.981Z"
     },
     "frag-bomb": {
       "name": "Frag Bomb",
@@ -4051,7 +4097,7 @@
         "HeavyMeleeDamage": "27"
       },
       "sourceRevision": "17592",
-      "ingestedAt": "2026-12-14T02:22:58.086Z"
+      "ingestedAt": "2026-12-15T04:42:42.978Z"
     },
     "frontier-73c": {
       "name": "Frontier 73C",
@@ -4136,7 +4182,7 @@
         "StaminaConsumption": "25"
       },
       "sourceRevision": "16291",
-      "ingestedAt": "2026-12-14T02:17:27.884Z"
+      "ingestedAt": "2026-12-15T04:37:08.223Z"
     },
     "frontier-73c-marksman": {
       "name": "Frontier 73C Marksman",
@@ -4221,7 +4267,7 @@
         "StaminaConsumption": "25"
       },
       "sourceRevision": "16293",
-      "ingestedAt": "2026-12-14T02:18:56.404Z"
+      "ingestedAt": "2026-12-15T04:38:36.790Z"
     },
     "frontier-73c-silencer": {
       "name": "Frontier 73C Silencer",
@@ -4306,7 +4352,7 @@
         "StaminaConsumption": "25"
       },
       "sourceRevision": "16295",
-      "ingestedAt": "2026-12-14T02:18:57.903Z"
+      "ingestedAt": "2026-12-15T04:38:38.317Z"
     },
     "frontiersman": {
       "name": "Frontiersman",
@@ -4331,7 +4377,7 @@
         "ConditionalEffect": "Solo, Catalyst"
       },
       "sourceRevision": "15707",
-      "ingestedAt": "2026-12-14T02:21:29.509Z"
+      "ingestedAt": "2026-12-15T04:41:09.897Z"
     },
     "fusees": {
       "name": "Fusees",
@@ -4358,7 +4404,7 @@
         "HeavyMeleeDamage": "27"
       },
       "sourceRevision": "16871",
-      "ingestedAt": "2026-12-14T02:20:57.991Z"
+      "ingestedAt": "2026-12-15T04:40:38.392Z"
     },
     "gator-legs": {
       "name": "Gator Legs",
@@ -4382,7 +4428,7 @@
         "Type": "Regular"
       },
       "sourceRevision": "15619",
-      "ingestedAt": "2026-12-14T02:22:20.570Z"
+      "ingestedAt": "2026-12-15T04:42:00.940Z"
     },
     "ghoul": {
       "name": "Ghoul",
@@ -4406,7 +4452,7 @@
         "Type": "Regular"
       },
       "sourceRevision": "15647",
-      "ingestedAt": "2026-12-14T02:21:43.009Z"
+      "ingestedAt": "2026-12-15T04:41:23.413Z"
     },
     "greyhound": {
       "name": "Greyhound",
@@ -4430,7 +4476,7 @@
         "Type": "Regular"
       },
       "sourceRevision": "15620",
-      "ingestedAt": "2026-12-14T02:21:31.000Z"
+      "ingestedAt": "2026-12-15T04:41:11.403Z"
     },
     "hand-crossbow": {
       "name": "Hand Crossbow",
@@ -4507,7 +4553,7 @@
         "StaminaConsumption": "10"
       },
       "sourceRevision": "16660",
-      "ingestedAt": "2026-12-14T02:17:06.833Z"
+      "ingestedAt": "2026-12-15T04:36:47.206Z"
     },
     "haymaker": {
       "name": "Haymaker",
@@ -4592,7 +4638,7 @@
         "StaminaConsumption": "20"
       },
       "sourceRevision": "17647",
-      "ingestedAt": "2026-12-14T02:17:53.359Z"
+      "ingestedAt": "2026-12-15T04:37:33.752Z"
     },
     "heavy-knife": {
       "name": "Heavy Knife",
@@ -4617,7 +4663,7 @@
         "HeavyStaminaConsumption": "20"
       },
       "sourceRevision": "17563",
-      "ingestedAt": "2026-12-14T02:20:50.396Z"
+      "ingestedAt": "2026-12-15T04:40:30.871Z"
     },
     "hellfire-bomb": {
       "name": "Hellfire Bomb",
@@ -4646,7 +4692,7 @@
         "HeavyMeleeDamage": "27"
       },
       "sourceRevision": "16930",
-      "ingestedAt": "2026-12-14T02:23:22.089Z"
+      "ingestedAt": "2026-12-15T04:43:06.995Z"
     },
     "hive-bomb": {
       "name": "Hive Bomb",
@@ -4675,7 +4721,7 @@
         "HeavyMeleeDamage": "27"
       },
       "sourceRevision": "16959",
-      "ingestedAt": "2026-12-14T02:23:04.068Z"
+      "ingestedAt": "2026-12-15T04:42:48.980Z"
     },
     "homestead-78": {
       "name": "Homestead 78",
@@ -4752,7 +4798,7 @@
         "StaminaConsumption": "25"
       },
       "sourceRevision": "17423",
-      "ingestedAt": "2026-12-14T02:18:20.372Z"
+      "ingestedAt": "2026-12-15T04:38:00.768Z"
     },
     "hornskin": {
       "name": "Hornskin",
@@ -4776,7 +4822,7 @@
         "Type": "Regular"
       },
       "sourceRevision": "15611",
-      "ingestedAt": "2026-12-14T02:22:22.036Z"
+      "ingestedAt": "2026-12-15T04:42:02.447Z"
     },
     "hundred-hands": {
       "name": "Hundred Hands",
@@ -4800,7 +4846,7 @@
         "Type": "Regular"
       },
       "sourceRevision": "15468",
-      "ingestedAt": "2026-12-14T02:21:52.020Z"
+      "ingestedAt": "2026-12-15T04:41:32.424Z"
     },
     "hunting-bow": {
       "name": "Hunting Bow",
@@ -4869,7 +4915,7 @@
         "StaminaConsumption": "25"
       },
       "sourceRevision": "16623",
-      "ingestedAt": "2026-12-14T02:17:18.845Z"
+      "ingestedAt": "2026-12-15T04:36:59.213Z"
     },
     "infantry-73l": {
       "name": "Infantry 73L",
@@ -4954,7 +5000,7 @@
         "StaminaConsumption": "25"
       },
       "sourceRevision": "17023",
-      "ingestedAt": "2026-12-14T02:18:03.871Z"
+      "ingestedAt": "2026-12-15T04:37:44.262Z"
     },
     "infantry-73l-bayonet": {
       "name": "Infantry 73L Bayonet",
@@ -5039,7 +5085,7 @@
         "StaminaConsumption": "25"
       },
       "sourceRevision": "17548",
-      "ingestedAt": "2026-12-14T02:18:59.413Z"
+      "ingestedAt": "2026-12-15T04:38:39.799Z"
     },
     "infantry-73l-sniper": {
       "name": "Infantry 73L Sniper",
@@ -5124,7 +5170,7 @@
         "StaminaConsumption": "25"
       },
       "sourceRevision": "17027",
-      "ingestedAt": "2026-12-14T02:19:00.921Z"
+      "ingestedAt": "2026-12-15T04:38:41.298Z"
     },
     "iron-eye": {
       "name": "Iron Eye",
@@ -5148,7 +5194,7 @@
         "Type": "Regular"
       },
       "sourceRevision": "15591",
-      "ingestedAt": "2026-12-14T02:21:38.521Z"
+      "ingestedAt": "2026-12-15T04:41:18.906Z"
     },
     "katana": {
       "name": "Katana",
@@ -5173,7 +5219,7 @@
         "HeavyStaminaConsumption": "35"
       },
       "sourceRevision": "16520",
-      "ingestedAt": "2026-12-14T02:18:24.807Z"
+      "ingestedAt": "2026-12-15T04:38:05.266Z"
     },
     "kiteskin": {
       "name": "Kiteskin",
@@ -5198,7 +5244,7 @@
         "ConditionalEffect": "Catalyst"
       },
       "sourceRevision": "15704",
-      "ingestedAt": "2026-12-14T02:21:32.517Z"
+      "ingestedAt": "2026-12-15T04:41:12.908Z"
     },
     "knife": {
       "name": "Knife",
@@ -5223,7 +5269,7 @@
         "HeavyStaminaConsumption": "25"
       },
       "sourceRevision": "17564",
-      "ingestedAt": "2026-12-14T02:20:48.969Z"
+      "ingestedAt": "2026-12-15T04:40:29.382Z"
     },
     "knuckle-knife": {
       "name": "Knuckle Knife",
@@ -5248,7 +5294,7 @@
         "HeavyStaminaConsumption": "21"
       },
       "sourceRevision": "17615",
-      "ingestedAt": "2026-12-14T02:21:12.993Z"
+      "ingestedAt": "2026-12-15T04:40:53.407Z"
     },
     "krag-bayonet": {
       "name": "Krag Bayonet",
@@ -5317,7 +5363,7 @@
         "StaminaConsumption": "25"
       },
       "sourceRevision": "17549",
-      "ingestedAt": "2026-12-14T02:19:02.328Z"
+      "ingestedAt": "2026-12-15T04:38:42.802Z"
     },
     "krag-m1894": {
       "name": "Krag",
@@ -5386,7 +5432,7 @@
         "StaminaConsumption": "25"
       },
       "sourceRevision": "17474",
-      "ingestedAt": "2026-12-14T02:17:44.265Z"
+      "ingestedAt": "2026-12-15T04:37:24.752Z"
     },
     "krag-silencer": {
       "name": "Krag Silencer",
@@ -5455,7 +5501,7 @@
         "StaminaConsumption": "25"
       },
       "sourceRevision": "17653",
-      "ingestedAt": "2026-12-14T02:19:03.829Z"
+      "ingestedAt": "2026-12-15T04:38:44.301Z"
     },
     "krag-sniper": {
       "name": "Krag Sniper",
@@ -5524,7 +5570,7 @@
         "StaminaConsumption": "25"
       },
       "sourceRevision": "15568",
-      "ingestedAt": "2026-12-14T02:19:05.396Z"
+      "ingestedAt": "2026-12-15T04:38:45.799Z"
     },
     "lancaster": {
       "name": "Lancaster",
@@ -5585,7 +5631,7 @@
         "StaminaConsumption": "20"
       },
       "sourceRevision": "17578",
-      "ingestedAt": "2026-12-14T02:20:44.408Z"
+      "ingestedAt": "2026-12-15T04:40:24.864Z"
     },
     "lancaster-cleaver": {
       "name": "Lancaster Cleaver",
@@ -5646,7 +5692,7 @@
         "StaminaConsumption": "20"
       },
       "sourceRevision": "17575",
-      "ingestedAt": "2026-12-14T02:20:45.880Z"
+      "ingestedAt": "2026-12-15T04:40:26.364Z"
     },
     "lebel-1886": {
       "name": "Lebel 1886",
@@ -5707,7 +5753,7 @@
         "StaminaConsumption": "25"
       },
       "sourceRevision": "16610",
-      "ingestedAt": "2026-12-14T02:17:47.269Z"
+      "ingestedAt": "2026-12-15T04:37:27.765Z"
     },
     "lebel-1886-aperture": {
       "name": "Lebel 1886 Aperture",
@@ -5768,7 +5814,7 @@
         "StaminaConsumption": "25"
       },
       "sourceRevision": "16609",
-      "ingestedAt": "2026-12-14T02:19:06.920Z"
+      "ingestedAt": "2026-12-15T04:38:47.297Z"
     },
     "lebel-1886-marksman": {
       "name": "Lebel 1886 Marksman",
@@ -5829,7 +5875,7 @@
         "StaminaConsumption": "25"
       },
       "sourceRevision": "16612",
-      "ingestedAt": "2026-12-14T02:19:08.406Z"
+      "ingestedAt": "2026-12-15T04:38:48.801Z"
     },
     "lebel-1886-talon": {
       "name": "Lebel 1886 Talon",
@@ -5890,7 +5936,7 @@
         "StaminaConsumption": "25"
       },
       "sourceRevision": "16611",
-      "ingestedAt": "2026-12-14T02:19:09.807Z"
+      "ingestedAt": "2026-12-15T04:38:50.326Z"
     },
     "lemat-carbine": {
       "name": "LeMat Carbine",
@@ -5983,7 +6029,7 @@
         "StaminaConsumption": "25"
       },
       "sourceRevision": "17649",
-      "ingestedAt": "2026-12-14T02:19:11.400Z"
+      "ingestedAt": "2026-12-15T04:38:51.880Z"
     },
     "lemat-carbine-marksman": {
       "name": "LeMat Carbine Marksman",
@@ -6076,7 +6122,7 @@
         "StaminaConsumption": "25"
       },
       "sourceRevision": "17651",
-      "ingestedAt": "2026-12-14T02:19:12.924Z"
+      "ingestedAt": "2026-12-15T04:38:53.349Z"
     },
     "lemat-mark-ii": {
       "name": "LeMat",
@@ -6169,7 +6215,7 @@
         "StaminaConsumption": "20"
       },
       "sourceRevision": "17551",
-      "ingestedAt": "2026-12-14T02:17:12.772Z"
+      "ingestedAt": "2026-12-15T04:36:53.204Z"
     },
     "levering": {
       "name": "Levering",
@@ -6193,7 +6239,7 @@
         "Type": "Regular"
       },
       "sourceRevision": "15592",
-      "ingestedAt": "2026-12-14T02:21:23.534Z"
+      "ingestedAt": "2026-12-15T04:41:03.902Z"
     },
     "lightfoot": {
       "name": "Lightfoot",
@@ -6218,7 +6264,7 @@
         "ConditionalEffect": "Catalyst"
       },
       "sourceRevision": "16598",
-      "ingestedAt": "2026-12-14T02:21:34.006Z"
+      "ingestedAt": "2026-12-15T04:41:14.416Z"
     },
     "liquid-fire-bomb": {
       "name": "Liquid Fire Bomb",
@@ -6248,7 +6294,7 @@
         "HeavyMeleeDamage": "27"
       },
       "sourceRevision": "16909",
-      "ingestedAt": "2026-12-14T02:23:02.595Z"
+      "ingestedAt": "2026-12-15T04:42:47.482Z"
     },
     "long-derringer": {
       "name": "Long Derringer",
@@ -6283,7 +6329,7 @@
         "HeavyMeleeDamage": "27"
       },
       "sourceRevision": "17577",
-      "ingestedAt": "2026-12-14T02:21:18.916Z"
+      "ingestedAt": "2026-12-15T04:40:59.405Z"
     },
     "machete": {
       "name": "Machete",
@@ -6308,7 +6354,7 @@
         "HeavyStaminaConsumption": "20"
       },
       "sourceRevision": "17655",
-      "ingestedAt": "2026-12-14T02:18:05.276Z"
+      "ingestedAt": "2026-12-15T04:37:45.761Z"
     },
     "magpie": {
       "name": "Magpie",
@@ -6333,7 +6379,7 @@
         "ConditionalEffect": "Solo"
       },
       "sourceRevision": "15708",
-      "ingestedAt": "2026-12-14T02:22:02.519Z"
+      "ingestedAt": "2026-12-15T04:41:42.928Z"
     },
     "mako-1895": {
       "name": "Mako 1895",
@@ -6394,7 +6440,7 @@
         "StaminaConsumption": "25"
       },
       "sourceRevision": "16297",
-      "ingestedAt": "2026-12-14T02:18:06.800Z"
+      "ingestedAt": "2026-12-15T04:37:47.262Z"
     },
     "mako-1895-aperture": {
       "name": "Mako 1895 Aperture",
@@ -6455,7 +6501,7 @@
         "StaminaConsumption": "25"
       },
       "sourceRevision": "16301",
-      "ingestedAt": "2026-12-14T02:19:14.316Z"
+      "ingestedAt": "2026-12-15T04:38:54.848Z"
     },
     "mako-1895-claw": {
       "name": "Mako 1895 Claw",
@@ -6516,7 +6562,7 @@
         "StaminaConsumption": "25"
       },
       "sourceRevision": "16299",
-      "ingestedAt": "2026-12-14T02:19:15.817Z"
+      "ingestedAt": "2026-12-15T04:38:56.344Z"
     },
     "marathon": {
       "name": "Marathon",
@@ -6593,7 +6639,7 @@
         "StaminaConsumption": "25"
       },
       "sourceRevision": "17657",
-      "ingestedAt": "2026-12-14T02:18:08.274Z"
+      "ingestedAt": "2026-12-15T04:37:48.777Z"
     },
     "marathon-swift": {
       "name": "Marathon Swift",
@@ -6670,7 +6716,7 @@
         "StaminaConsumption": "25"
       },
       "sourceRevision": "17083",
-      "ingestedAt": "2026-12-14T02:19:17.436Z"
+      "ingestedAt": "2026-12-15T04:38:57.832Z"
     },
     "martialist": {
       "name": "Martialist",
@@ -6694,7 +6740,7 @@
         "Type": "Regular"
       },
       "sourceRevision": "15602",
-      "ingestedAt": "2026-12-14T02:22:23.558Z"
+      "ingestedAt": "2026-12-15T04:42:03.941Z"
     },
     "martini-henry-deadeye": {
       "name": "Martini-Henry Deadeye",
@@ -6771,7 +6817,7 @@
         "StaminaConsumption": "25"
       },
       "sourceRevision": "16159",
-      "ingestedAt": "2026-12-14T02:19:18.910Z"
+      "ingestedAt": "2026-12-15T04:38:59.336Z"
     },
     "martini-henry-ic1": {
       "name": "Martini-Henry",
@@ -6848,7 +6894,7 @@
         "StaminaConsumption": "25"
       },
       "sourceRevision": "17424",
-      "ingestedAt": "2026-12-14T02:17:38.357Z"
+      "ingestedAt": "2026-12-15T04:37:18.763Z"
     },
     "martini-henry-ironside": {
       "name": "Martini-Henry Ironside",
@@ -6925,7 +6971,7 @@
         "StaminaConsumption": "25"
       },
       "sourceRevision": "16162",
-      "ingestedAt": "2026-12-14T02:19:20.407Z"
+      "ingestedAt": "2026-12-15T04:39:00.834Z"
     },
     "martini-henry-marksman": {
       "name": "Martini-Henry Marksman",
@@ -7002,7 +7048,7 @@
         "StaminaConsumption": "25"
       },
       "sourceRevision": "16161",
-      "ingestedAt": "2026-12-14T02:19:21.932Z"
+      "ingestedAt": "2026-12-15T04:39:02.340Z"
     },
     "martini-henry-riposte": {
       "name": "Martini-Henry Riposte",
@@ -7079,7 +7125,7 @@
         "StaminaConsumption": "25"
       },
       "sourceRevision": "17552",
-      "ingestedAt": "2026-12-14T02:19:23.408Z"
+      "ingestedAt": "2026-12-15T04:39:03.839Z"
     },
     "maynard-sniper": {
       "name": "Maynard Sniper",
@@ -7148,7 +7194,7 @@
         "StaminaConsumption": "25"
       },
       "sourceRevision": "17395",
-      "ingestedAt": "2026-12-14T02:18:09.805Z"
+      "ingestedAt": "2026-12-15T04:37:50.259Z"
     },
     "maynard-sniper-silencer": {
       "name": "Maynard Sniper Silencer",
@@ -7217,7 +7263,7 @@
         "StaminaConsumption": "25"
       },
       "sourceRevision": "17394",
-      "ingestedAt": "2026-12-14T02:19:24.821Z"
+      "ingestedAt": "2026-12-15T04:39:05.331Z"
     },
     "medical-pack": {
       "name": "Medical Pack",
@@ -7243,7 +7289,7 @@
         "HeavyMeleeDamage": "31"
       },
       "sourceRevision": "17594",
-      "ingestedAt": "2026-12-14T02:23:17.612Z"
+      "ingestedAt": "2026-12-15T04:43:02.497Z"
     },
     "mithridatist": {
       "name": "Mithridatist",
@@ -7267,7 +7313,7 @@
         "Type": "Regular"
       },
       "sourceRevision": "16392",
-      "ingestedAt": "2026-12-14T02:22:25.050Z"
+      "ingestedAt": "2026-12-15T04:42:05.441Z"
     },
     "mosin-nagant-avtomat": {
       "name": "Mosin-Nagant Avtomat",
@@ -7328,7 +7374,7 @@
         "StaminaConsumption": "25"
       },
       "sourceRevision": "17553",
-      "ingestedAt": "2026-12-14T02:17:50.266Z"
+      "ingestedAt": "2026-12-15T04:37:30.759Z"
     },
     "mosin-nagant-bayonet": {
       "name": "Mosin-Nagant Bayonet",
@@ -7389,7 +7435,7 @@
         "StaminaConsumption": "25"
       },
       "sourceRevision": "17554",
-      "ingestedAt": "2026-12-14T02:19:32.347Z"
+      "ingestedAt": "2026-12-15T04:39:12.830Z"
     },
     "mosin-nagant-m1891": {
       "name": "Mosin-Nagant",
@@ -7450,7 +7496,7 @@
         "StaminaConsumption": "25"
       },
       "sourceRevision": "17421",
-      "ingestedAt": "2026-12-14T02:17:45.788Z"
+      "ingestedAt": "2026-12-15T04:37:26.239Z"
     },
     "mosin-nagant-sniper": {
       "name": "Mosin-Nagant Sniper",
@@ -7511,7 +7557,7 @@
         "StaminaConsumption": "25"
       },
       "sourceRevision": "17306",
-      "ingestedAt": "2026-12-14T02:19:33.924Z"
+      "ingestedAt": "2026-12-15T04:39:14.337Z"
     },
     "mosin-obrez": {
       "name": "Mosin Obrez",
@@ -7572,7 +7618,7 @@
         "StaminaConsumption": "25"
       },
       "sourceRevision": "17430",
-      "ingestedAt": "2026-12-14T02:18:11.281Z"
+      "ingestedAt": "2026-12-15T04:37:51.777Z"
     },
     "mosin-obrez-extended": {
       "name": "Mosin Obrez Extended",
@@ -7633,7 +7679,7 @@
         "StaminaConsumption": "25"
       },
       "sourceRevision": "17432",
-      "ingestedAt": "2026-12-14T02:19:26.348Z"
+      "ingestedAt": "2026-12-15T04:39:06.852Z"
     },
     "mosin-obrez-mace": {
       "name": "Mosin Obrez Mace",
@@ -7694,7 +7740,7 @@
         "StaminaConsumption": "10"
       },
       "sourceRevision": "17431",
-      "ingestedAt": "2026-12-14T02:19:27.830Z"
+      "ingestedAt": "2026-12-15T04:39:08.338Z"
     },
     "mosin-obrez-match": {
       "name": "Mosin Obrez Match",
@@ -7755,7 +7801,7 @@
         "StaminaConsumption": "25"
       },
       "sourceRevision": "16167",
-      "ingestedAt": "2026-12-14T02:19:29.346Z"
+      "ingestedAt": "2026-12-15T04:39:09.830Z"
     },
     "mosin-obrez-sharpeye": {
       "name": "Mosin Obrez Sharpeye",
@@ -7816,7 +7862,7 @@
         "StaminaConsumption": "25"
       },
       "sourceRevision": "16310",
-      "ingestedAt": "2026-12-14T02:19:30.833Z"
+      "ingestedAt": "2026-12-15T04:39:11.332Z"
     },
     "nagant-m1895": {
       "name": "Nagant M1895",
@@ -7893,7 +7939,7 @@
         "StaminaConsumption": "20"
       },
       "sourceRevision": "17661",
-      "ingestedAt": "2026-12-14T02:16:59.229Z"
+      "ingestedAt": "2026-12-15T04:36:39.698Z"
     },
     "nagant-m1895-deadeye": {
       "name": "Nagant M1895 Deadeye",
@@ -7970,7 +8016,7 @@
         "StaminaConsumption": "25"
       },
       "sourceRevision": "17659",
-      "ingestedAt": "2026-12-14T02:19:35.428Z"
+      "ingestedAt": "2026-12-15T04:39:15.836Z"
     },
     "nagant-m1895-precision": {
       "name": "Nagant M1895 Precision",
@@ -8047,7 +8093,7 @@
         "StaminaConsumption": "25"
       },
       "sourceRevision": "17664",
-      "ingestedAt": "2026-12-14T02:19:36.918Z"
+      "ingestedAt": "2026-12-15T04:39:17.330Z"
     },
     "nagant-m1895-silencer": {
       "name": "Nagant M1895 Silencer",
@@ -8124,7 +8170,7 @@
         "StaminaConsumption": "20"
       },
       "sourceRevision": "17663",
-      "ingestedAt": "2026-12-14T02:19:38.422Z"
+      "ingestedAt": "2026-12-15T04:39:18.839Z"
     },
     "nagant-officer-carbine": {
       "name": "Officer Carbine",
@@ -8201,7 +8247,7 @@
         "StaminaConsumption": "25"
       },
       "sourceRevision": "16530",
-      "ingestedAt": "2026-12-14T02:17:17.348Z"
+      "ingestedAt": "2026-12-15T04:36:57.751Z"
     },
     "necromancer": {
       "name": "Necromancer",
@@ -8227,7 +8273,7 @@
         "ConditionalEffect": "Solo"
       },
       "sourceRevision": "17506",
-      "ingestedAt": "2026-12-14T02:21:49.150Z"
+      "ingestedAt": "2026-12-15T04:41:29.424Z"
     },
     "new-army": {
       "name": "New Army",
@@ -8288,7 +8334,7 @@
         "StaminaConsumption": "20"
       },
       "sourceRevision": "17666",
-      "ingestedAt": "2026-12-14T02:18:12.810Z"
+      "ingestedAt": "2026-12-15T04:37:53.263Z"
     },
     "new-army-swift": {
       "name": "New Army Swift",
@@ -8349,7 +8395,7 @@
         "StaminaConsumption": "20"
       },
       "sourceRevision": "17668",
-      "ingestedAt": "2026-12-14T02:19:39.937Z"
+      "ingestedAt": "2026-12-15T04:39:20.330Z"
     },
     "nitro-express": {
       "name": "Nitro Express",
@@ -8410,7 +8456,7 @@
         "StaminaConsumption": "25"
       },
       "sourceRevision": "17555",
-      "ingestedAt": "2026-12-14T02:17:51.795Z"
+      "ingestedAt": "2026-12-15T04:37:32.252Z"
     },
     "officer": {
       "name": "Officer",
@@ -8487,7 +8533,7 @@
         "StaminaConsumption": "20"
       },
       "sourceRevision": "16695",
-      "ingestedAt": "2026-12-14T02:18:14.277Z"
+      "ingestedAt": "2026-12-15T04:37:54.783Z"
     },
     "officer-brawler": {
       "name": "Officer Brawler",
@@ -8564,7 +8610,7 @@
         "StaminaConsumption": "10"
       },
       "sourceRevision": "16696",
-      "ingestedAt": "2026-12-14T02:19:41.337Z"
+      "ingestedAt": "2026-12-15T04:39:21.840Z"
     },
     "officer-carbine-deadeye": {
       "name": "Officer Carbine Deadeye",
@@ -8641,7 +8687,7 @@
         "StaminaConsumption": "25"
       },
       "sourceRevision": "16531",
-      "ingestedAt": "2026-12-14T02:19:42.939Z"
+      "ingestedAt": "2026-12-15T04:39:23.331Z"
     },
     "packmule": {
       "name": "Packmule",
@@ -8665,7 +8711,7 @@
         "Type": "Regular"
       },
       "sourceRevision": "15651",
-      "ingestedAt": "2026-12-14T02:21:28.008Z"
+      "ingestedAt": "2026-12-15T04:41:08.408Z"
     },
     "pain-sense": {
       "name": "Pain Sense",
@@ -8690,7 +8736,7 @@
         "ConditionalEffect": "Catalyst"
       },
       "sourceRevision": "15710",
-      "ingestedAt": "2026-12-14T02:21:59.530Z"
+      "ingestedAt": "2026-12-15T04:41:39.930Z"
     },
     "pax-claw": {
       "name": "Pax Claw",
@@ -8775,7 +8821,7 @@
         "StaminaConsumption": "25"
       },
       "sourceRevision": "17556",
-      "ingestedAt": "2026-12-14T02:19:44.424Z"
+      "ingestedAt": "2026-12-15T04:39:24.844Z"
     },
     "pax-trueshot": {
       "name": "Pax Trueshot",
@@ -8860,7 +8906,7 @@
         "StaminaConsumption": "20"
       },
       "sourceRevision": "17418",
-      "ingestedAt": "2026-12-14T02:19:45.844Z"
+      "ingestedAt": "2026-12-15T04:39:26.343Z"
     },
     "physician": {
       "name": "Physician",
@@ -8884,7 +8930,7 @@
         "Type": "Regular"
       },
       "sourceRevision": "15613",
-      "ingestedAt": "2026-12-14T02:21:26.521Z"
+      "ingestedAt": "2026-12-15T04:41:06.908Z"
     },
     "pitcher": {
       "name": "Pitcher",
@@ -8908,7 +8954,7 @@
         "Type": "Regular"
       },
       "sourceRevision": "15603",
-      "ingestedAt": "2026-12-14T02:21:35.527Z"
+      "ingestedAt": "2026-12-15T04:41:15.908Z"
     },
     "poacher": {
       "name": "Poacher",
@@ -8932,7 +8978,7 @@
         "Type": "Regular"
       },
       "sourceRevision": "15653",
-      "ingestedAt": "2026-12-14T02:22:26.562Z"
+      "ingestedAt": "2026-12-15T04:42:06.944Z"
     },
     "poison-bomb": {
       "name": "Poison Bomb",
@@ -8962,7 +9008,7 @@
         "HeavyMeleeDamage": "27"
       },
       "sourceRevision": "17596",
-      "ingestedAt": "2026-12-14T02:23:23.602Z"
+      "ingestedAt": "2026-12-15T04:43:08.502Z"
     },
     "poison-trip-mine": {
       "name": "Poison Trip Mines",
@@ -8989,7 +9035,7 @@
         "HeavyMeleeDamage": "27"
       },
       "sourceRevision": "16928",
-      "ingestedAt": "2026-12-14T02:21:08.517Z"
+      "ingestedAt": "2026-12-15T04:40:48.896Z"
     },
     "poltergeist": {
       "name": "Poltergeist",
@@ -9013,7 +9059,7 @@
         "Type": "Regular"
       },
       "sourceRevision": "15654",
-      "ingestedAt": "2026-12-14T02:22:28.043Z"
+      "ingestedAt": "2026-12-15T04:42:08.451Z"
     },
     "quad-derringer": {
       "name": "Quad Derringer",
@@ -9048,7 +9094,7 @@
         "HeavyMeleeDamage": "27"
       },
       "sourceRevision": "17448",
-      "ingestedAt": "2026-12-14T02:21:09.987Z"
+      "ingestedAt": "2026-12-15T04:40:50.406Z"
     },
     "quartermaster": {
       "name": "Quartermaster",
@@ -9072,7 +9118,7 @@
         "Type": "Regular"
       },
       "sourceRevision": "15655",
-      "ingestedAt": "2026-12-14T02:21:20.511Z"
+      "ingestedAt": "2026-12-15T04:41:00.911Z"
     },
     "railroad-hammer": {
       "name": "Railroad Hammer",
@@ -9097,7 +9143,7 @@
         "HeavyStaminaConsumption": "25"
       },
       "sourceRevision": "17094",
-      "ingestedAt": "2026-12-14T02:17:11.323Z"
+      "ingestedAt": "2026-12-15T04:36:51.713Z"
     },
     "rampage": {
       "name": "Rampage",
@@ -9121,7 +9167,7 @@
         "Type": "Burn, Scarce"
       },
       "sourceRevision": "17507",
-      "ingestedAt": "2026-12-14T02:22:40.063Z"
+      "ingestedAt": "2026-12-15T04:42:20.453Z"
     },
     "ranger-73-aperture": {
       "name": "Ranger 73 Aperture",
@@ -9206,7 +9252,7 @@
         "StaminaConsumption": "25"
       },
       "sourceRevision": "16421",
-      "ingestedAt": "2026-12-14T02:19:47.440Z"
+      "ingestedAt": "2026-12-15T04:39:27.837Z"
     },
     "ranger-73-swift": {
       "name": "Ranger 73 Swift",
@@ -9291,7 +9337,7 @@
         "StaminaConsumption": "25"
       },
       "sourceRevision": "16465",
-      "ingestedAt": "2026-12-14T02:19:48.842Z"
+      "ingestedAt": "2026-12-15T04:39:29.334Z"
     },
     "ranger-73-talon": {
       "name": "Ranger 73 Talon",
@@ -9376,7 +9422,7 @@
         "StaminaConsumption": "33"
       },
       "sourceRevision": "16422",
-      "ingestedAt": "2026-12-14T02:19:50.368Z"
+      "ingestedAt": "2026-12-15T04:39:30.846Z"
     },
     "recovery-shot": {
       "name": "Recovery Shot",
@@ -9400,7 +9446,7 @@
         "HeavyMeleeDamage": "27"
       },
       "sourceRevision": "17598",
-      "ingestedAt": "2026-12-14T02:23:16.082Z"
+      "ingestedAt": "2026-12-15T04:43:00.993Z"
     },
     "regeneration-shot": {
       "name": "Regeneration Shot",
@@ -9425,7 +9471,7 @@
         "HeavyMeleeDamage": "27"
       },
       "sourceRevision": "17567",
-      "ingestedAt": "2026-12-14T02:22:49.065Z"
+      "ingestedAt": "2026-12-15T04:42:33.961Z"
     },
     "regeneration-shot-weak": {
       "name": "Regeneration Shot (Weak)",
@@ -9450,7 +9496,7 @@
         "HeavyMeleeDamage": "27"
       },
       "sourceRevision": "17600",
-      "ingestedAt": "2026-12-14T02:23:11.589Z"
+      "ingestedAt": "2026-12-15T04:42:56.498Z"
     },
     "relentless": {
       "name": "Relentless",
@@ -9474,7 +9520,7 @@
         "Type": "Burn, Scarce"
       },
       "sourceRevision": "17508",
-      "ingestedAt": "2026-12-14T02:22:41.557Z"
+      "ingestedAt": "2026-12-15T04:42:21.949Z"
     },
     "remedy": {
       "name": "Remedy",
@@ -9498,7 +9544,7 @@
         "Type": "Burn, Scarce"
       },
       "sourceRevision": "17509",
-      "ingestedAt": "2026-12-14T02:22:43.062Z"
+      "ingestedAt": "2026-12-15T04:42:23.450Z"
     },
     "resilience": {
       "name": "Resilience",
@@ -9522,7 +9568,7 @@
         "Type": "Regular"
       },
       "sourceRevision": "15660",
-      "ingestedAt": "2026-12-14T02:21:46.007Z"
+      "ingestedAt": "2026-12-15T04:41:26.412Z"
     },
     "rival-78-mace": {
       "name": "Rival 78 Mace",
@@ -9599,7 +9645,7 @@
         "StaminaConsumption": "10"
       },
       "sourceRevision": "17456",
-      "ingestedAt": "2026-12-14T02:19:51.924Z"
+      "ingestedAt": "2026-12-15T04:39:32.334Z"
     },
     "rival-78-shorty": {
       "name": "Rival 78 Shorty",
@@ -9676,7 +9722,7 @@
         "StaminaConsumption": "20"
       },
       "sourceRevision": "17457",
-      "ingestedAt": "2026-12-14T02:19:53.590Z"
+      "ingestedAt": "2026-12-15T04:39:33.851Z"
     },
     "rival-78-trauma": {
       "name": "Rival 78 Trauma",
@@ -9753,7 +9799,7 @@
         "StaminaConsumption": "40"
       },
       "sourceRevision": "17455",
-      "ingestedAt": "2026-12-14T02:19:54.843Z"
+      "ingestedAt": "2026-12-15T04:39:35.341Z"
     },
     "romero-77": {
       "name": "Romero 77",
@@ -9830,7 +9876,7 @@
         "StaminaConsumption": "25"
       },
       "sourceRevision": "16572",
-      "ingestedAt": "2026-12-14T02:17:24.768Z"
+      "ingestedAt": "2026-12-15T04:37:05.220Z"
     },
     "romero-77-alamo": {
       "name": "Romero 77 Alamo",
@@ -9907,7 +9953,7 @@
         "StaminaConsumption": "25"
       },
       "sourceRevision": "16191",
-      "ingestedAt": "2026-12-14T02:19:56.365Z"
+      "ingestedAt": "2026-12-15T04:39:36.846Z"
     },
     "romero-77-hatchet": {
       "name": "Romero 77 Hatchet",
@@ -9984,7 +10030,7 @@
         "StaminaConsumption": "25"
       },
       "sourceRevision": "16575",
-      "ingestedAt": "2026-12-14T02:19:57.928Z"
+      "ingestedAt": "2026-12-15T04:39:38.347Z"
     },
     "romero-77-shorty": {
       "name": "Romero 77 Shorty",
@@ -10061,7 +10107,7 @@
         "StaminaConsumption": "20"
       },
       "sourceRevision": "16573",
-      "ingestedAt": "2026-12-14T02:19:59.455Z"
+      "ingestedAt": "2026-12-15T04:39:39.846Z"
     },
     "romero-77-talon": {
       "name": "Romero 77 Talon",
@@ -10138,7 +10184,7 @@
         "StaminaConsumption": "33"
       },
       "sourceRevision": "16574",
-      "ingestedAt": "2026-12-14T02:20:00.860Z"
+      "ingestedAt": "2026-12-15T04:39:41.346Z"
     },
     "salveskin": {
       "name": "Salveskin",
@@ -10162,7 +10208,7 @@
         "Type": "Regular"
       },
       "sourceRevision": "15614",
-      "ingestedAt": "2026-12-14T02:21:47.563Z"
+      "ingestedAt": "2026-12-15T04:41:27.919Z"
     },
     "scopesmith": {
       "name": "Scopesmith",
@@ -10186,7 +10232,7 @@
         "Type": "Regular"
       },
       "sourceRevision": "15604",
-      "ingestedAt": "2026-12-14T02:22:29.711Z"
+      "ingestedAt": "2026-12-15T04:42:09.945Z"
     },
     "scottfield-brawler": {
       "name": "Scottfield Brawler",
@@ -10263,7 +10309,7 @@
         "StaminaConsumption": "10"
       },
       "sourceRevision": "17412",
-      "ingestedAt": "2026-12-14T02:20:02.457Z"
+      "ingestedAt": "2026-12-15T04:39:42.843Z"
     },
     "scottfield-model-3": {
       "name": "Scottfield",
@@ -10340,7 +10386,7 @@
         "StaminaConsumption": "20"
       },
       "sourceRevision": "17411",
-      "ingestedAt": "2026-12-14T02:17:02.222Z"
+      "ingestedAt": "2026-12-15T04:36:42.713Z"
     },
     "scottfield-precision": {
       "name": "Scottfield Precision",
@@ -10417,7 +10463,7 @@
         "StaminaConsumption": "25"
       },
       "sourceRevision": "17414",
-      "ingestedAt": "2026-12-14T02:20:03.848Z"
+      "ingestedAt": "2026-12-15T04:39:44.342Z"
     },
     "scottfield-spitfire": {
       "name": "Scottfield Spitfire",
@@ -10494,7 +10540,7 @@
         "StaminaConsumption": "20"
       },
       "sourceRevision": "17413",
-      "ingestedAt": "2026-12-14T02:20:05.399Z"
+      "ingestedAt": "2026-12-15T04:39:45.851Z"
     },
     "scottfield-swift": {
       "name": "Scottfield Swift",
@@ -10571,7 +10617,7 @@
         "StaminaConsumption": "20"
       },
       "sourceRevision": "17415",
-      "ingestedAt": "2026-12-14T02:20:06.854Z"
+      "ingestedAt": "2026-12-15T04:39:47.343Z"
     },
     "serpent": {
       "name": "Serpent",
@@ -10596,7 +10642,7 @@
         "ConditionalEffect": "Solo"
       },
       "sourceRevision": "15711",
-      "ingestedAt": "2026-12-14T02:21:41.515Z"
+      "ingestedAt": "2026-12-15T04:41:21.914Z"
     },
     "shadow": {
       "name": "Shadow",
@@ -10619,7 +10665,7 @@
         "Type": "Scarce"
       },
       "sourceRevision": "17510",
-      "ingestedAt": "2026-12-14T02:22:44.555Z"
+      "ingestedAt": "2026-12-15T04:42:24.950Z"
     },
     "shadow-leap": {
       "name": "Shadow Leap",
@@ -10643,7 +10689,7 @@
         "ConditionalEffect": "Catalyst"
       },
       "sourceRevision": "17503",
-      "ingestedAt": "2026-12-14T02:22:46.058Z"
+      "ingestedAt": "2026-12-15T04:42:26.450Z"
     },
     "shredder": {
       "name": "Shredder",
@@ -10679,7 +10725,7 @@
         "StaminaConsumption": "25"
       },
       "sourceRevision": "15144",
-      "ingestedAt": "2026-12-14T02:18:21.876Z"
+      "ingestedAt": "2026-12-15T04:38:02.265Z"
     },
     "silent-killer": {
       "name": "Silent Killer",
@@ -10703,7 +10749,30 @@
         "Type": "Regular"
       },
       "sourceRevision": "15664",
-      "ingestedAt": "2026-12-14T02:21:55.034Z"
+      "ingestedAt": "2026-12-15T04:41:35.439Z"
+    },
+    "siphon": {
+      "name": "Siphon",
+      "wikiUrl": "https://huntshowdown.wiki.gg/wiki/Traits/Siphon",
+      "infoboxTitle": "Siphon",
+      "selectedBy": "canonical-title",
+      "variantCount": 1,
+      "description": "Allows you to loot a Scarce Trait off an enemy Hunter's body, leaving Siphon in its place.",
+      "dualWield": false,
+      "ammo": null,
+      "acquisition": "Burn, Scarce",
+      "acquisitionClasses": [
+        "Scarce",
+        "Burn"
+      ],
+      "priceStated": null,
+      "purchasable": null,
+      "fields": {
+        "Category": "Supportive",
+        "Type": "Burn, Scarce"
+      },
+      "sourceRevision": "17500",
+      "ingestedAt": "2026-12-15T04:42:29.455Z"
     },
     "slate": {
       "name": "Slate",
@@ -10764,7 +10833,7 @@
         "StaminaConsumption": "25"
       },
       "sourceRevision": "17670",
-      "ingestedAt": "2026-12-14T02:17:35.361Z"
+      "ingestedAt": "2026-12-15T04:37:15.744Z"
     },
     "slate-riposte": {
       "name": "Slate Riposte",
@@ -10825,7 +10894,7 @@
         "StaminaConsumption": "25"
       },
       "sourceRevision": "17672",
-      "ingestedAt": "2026-12-14T02:20:08.452Z"
+      "ingestedAt": "2026-12-15T04:39:48.846Z"
     },
     "sparks-lrr": {
       "name": "Sparks",
@@ -10902,7 +10971,7 @@
         "StaminaConsumption": "25"
       },
       "sourceRevision": "16417",
-      "ingestedAt": "2026-12-14T02:17:36.883Z"
+      "ingestedAt": "2026-12-15T04:37:17.235Z"
     },
     "sparks-pistol": {
       "name": "Sparks Pistol",
@@ -10979,7 +11048,7 @@
         "StaminaConsumption": "20"
       },
       "sourceRevision": "17091",
-      "ingestedAt": "2026-12-14T02:17:14.320Z"
+      "ingestedAt": "2026-12-15T04:36:54.702Z"
     },
     "sparks-pistol-silencer": {
       "name": "Sparks Pistol Silencer",
@@ -11056,7 +11125,7 @@
         "StaminaConsumption": "20"
       },
       "sourceRevision": "17092",
-      "ingestedAt": "2026-12-14T02:20:09.947Z"
+      "ingestedAt": "2026-12-15T04:39:50.348Z"
     },
     "sparks-silencer": {
       "name": "Sparks Silencer",
@@ -11133,7 +11202,7 @@
         "StaminaConsumption": "25"
       },
       "sourceRevision": "16418",
-      "ingestedAt": "2026-12-14T02:20:11.497Z"
+      "ingestedAt": "2026-12-15T04:39:51.853Z"
     },
     "sparks-sniper": {
       "name": "Sparks Sniper",
@@ -11210,7 +11279,7 @@
         "StaminaConsumption": "25"
       },
       "sourceRevision": "17674",
-      "ingestedAt": "2026-12-14T02:20:12.959Z"
+      "ingestedAt": "2026-12-15T04:39:53.367Z"
     },
     "specter-1882": {
       "name": "Specter 1882",
@@ -11287,7 +11356,7 @@
         "StaminaConsumption": "25"
       },
       "sourceRevision": "16208",
-      "ingestedAt": "2026-12-14T02:17:33.859Z"
+      "ingestedAt": "2026-12-15T04:37:14.220Z"
     },
     "specter-1882-bayonet": {
       "name": "Specter 1882 Bayonet",
@@ -11364,7 +11433,7 @@
         "StaminaConsumption": "25"
       },
       "sourceRevision": "17558",
-      "ingestedAt": "2026-12-14T02:20:14.501Z"
+      "ingestedAt": "2026-12-15T04:39:54.858Z"
     },
     "specter-1882-shorty": {
       "name": "Specter 1882 Shorty",
@@ -11441,7 +11510,7 @@
         "StaminaConsumption": "20"
       },
       "sourceRevision": "15744",
-      "ingestedAt": "2026-12-14T02:20:15.972Z"
+      "ingestedAt": "2026-12-15T04:39:56.353Z"
     },
     "springfield-1866": {
       "name": "Springfield 1866",
@@ -11518,7 +11587,7 @@
         "StaminaConsumption": "25"
       },
       "sourceRevision": "17481",
-      "ingestedAt": "2026-12-14T02:17:21.751Z"
+      "ingestedAt": "2026-12-15T04:37:02.207Z"
     },
     "springfield-1866-bayonet": {
       "name": "Springfield 1866 Bayonet",
@@ -11595,7 +11664,7 @@
         "StaminaConsumption": "25"
       },
       "sourceRevision": "17559",
-      "ingestedAt": "2026-12-14T02:20:17.468Z"
+      "ingestedAt": "2026-12-15T04:39:57.858Z"
     },
     "springfield-1866-bullseye": {
       "name": "Springfield 1866 Bullseye",
@@ -11672,7 +11741,7 @@
         "StaminaConsumption": "25"
       },
       "sourceRevision": "15760",
-      "ingestedAt": "2026-12-14T02:20:18.976Z"
+      "ingestedAt": "2026-12-15T04:39:59.358Z"
     },
     "springfield-1866-marksman": {
       "name": "Springfield 1866 Marksman",
@@ -11749,7 +11818,7 @@
         "StaminaConsumption": "25"
       },
       "sourceRevision": "15756",
-      "ingestedAt": "2026-12-14T02:20:20.494Z"
+      "ingestedAt": "2026-12-15T04:40:00.869Z"
     },
     "springfield-1866-shorty": {
       "name": "Springfield 1866 Shorty",
@@ -11826,7 +11895,7 @@
         "StaminaConsumption": "25"
       },
       "sourceRevision": "15758",
-      "ingestedAt": "2026-12-14T02:20:21.948Z"
+      "ingestedAt": "2026-12-15T04:40:02.362Z"
     },
     "springfield-1866-striker": {
       "name": "Springfield 1866 Striker",
@@ -11903,7 +11972,7 @@
         "StaminaConsumption": "21"
       },
       "sourceRevision": "17560",
-      "ingestedAt": "2026-12-14T02:20:23.474Z"
+      "ingestedAt": "2026-12-15T04:40:03.861Z"
     },
     "spyglass": {
       "name": "Spyglass",
@@ -11927,7 +11996,7 @@
         "HeavyMeleeDamage": "27"
       },
       "sourceRevision": "16996",
-      "ingestedAt": "2026-12-14T02:20:59.513Z"
+      "ingestedAt": "2026-12-15T04:40:39.891Z"
     },
     "stalker-beetle": {
       "name": "Stalker Beetle",
@@ -11957,7 +12026,7 @@
         "HeavyMeleeDamage": "27"
       },
       "sourceRevision": "17604",
-      "ingestedAt": "2026-12-14T02:23:29.615Z"
+      "ingestedAt": "2026-12-15T04:43:14.509Z"
     },
     "stamina-shot": {
       "name": "Stamina Shot",
@@ -11982,7 +12051,7 @@
         "HeavyMeleeDamage": "27"
       },
       "sourceRevision": "17347",
-      "ingestedAt": "2026-12-14T02:22:50.577Z"
+      "ingestedAt": "2026-12-15T04:42:35.471Z"
     },
     "stamina-shot-weak": {
       "name": "Stamina Shot (Weak)",
@@ -12007,7 +12076,7 @@
         "HeavyMeleeDamage": "27"
       },
       "sourceRevision": "16942",
-      "ingestedAt": "2026-12-14T02:23:13.088Z"
+      "ingestedAt": "2026-12-15T04:42:57.989Z"
     },
     "steady-aim": {
       "name": "Steady Aim",
@@ -12031,7 +12100,7 @@
         "Type": "Regular"
       },
       "sourceRevision": "15697",
-      "ingestedAt": "2026-12-14T02:21:53.530Z"
+      "ingestedAt": "2026-12-15T04:41:33.918Z"
     },
     "sticky-bomb": {
       "name": "Sticky Bomb",
@@ -12061,7 +12130,7 @@
         "HeavyMeleeDamage": "27"
       },
       "sourceRevision": "17380",
-      "ingestedAt": "2026-12-14T02:22:59.601Z"
+      "ingestedAt": "2026-12-15T04:42:44.479Z"
     },
     "surefoot": {
       "name": "Surefoot",
@@ -12085,7 +12154,7 @@
         "Type": "Regular"
       },
       "sourceRevision": "15624",
-      "ingestedAt": "2026-12-14T02:22:31.045Z"
+      "ingestedAt": "2026-12-15T04:42:11.449Z"
     },
     "terminus": {
       "name": "Terminus",
@@ -12162,7 +12231,7 @@
         "StaminaConsumption": "25"
       },
       "sourceRevision": "17676",
-      "ingestedAt": "2026-12-14T02:18:15.882Z"
+      "ingestedAt": "2026-12-15T04:37:56.264Z"
     },
     "terminus-shorty": {
       "name": "Terminus Shorty",
@@ -12239,7 +12308,31 @@
         "StaminaConsumption": "25"
       },
       "sourceRevision": "17678",
-      "ingestedAt": "2026-12-14T02:20:24.972Z"
+      "ingestedAt": "2026-12-15T04:40:05.378Z"
+    },
+    "the-atlas": {
+      "name": "The Atlas",
+      "wikiUrl": "https://huntshowdown.wiki.gg/wiki/Consumables/The_Atlas",
+      "infoboxTitle": "The Atlas",
+      "selectedBy": "canonical-title",
+      "variantCount": 1,
+      "description": "← Tarot Cards\nReveals all hidden locations on the map.",
+      "dualWield": false,
+      "ammo": null,
+      "acquisition": null,
+      "acquisitionClasses": [],
+      "priceStated": "Scarce",
+      "purchasable": false,
+      "capCategories": [
+        "Tarot Cards"
+      ],
+      "fields": {
+        "Price": "Scarce",
+        "MeleeDamage": "13",
+        "HeavyMeleeDamage": "27"
+      },
+      "sourceRevision": "17328",
+      "ingestedAt": "2026-12-15T04:43:38.516Z"
     },
     "the-chariot": {
       "name": "The Chariot",
@@ -12264,7 +12357,7 @@
         "HeavyMeleeDamage": "27"
       },
       "sourceRevision": "16994",
-      "ingestedAt": "2026-12-14T02:23:32.606Z"
+      "ingestedAt": "2026-12-15T04:43:17.500Z"
     },
     "the-devil": {
       "name": "The Devil",
@@ -12289,7 +12382,7 @@
         "HeavyMeleeDamage": "27"
       },
       "sourceRevision": "16997",
-      "ingestedAt": "2026-12-14T02:23:34.101Z"
+      "ingestedAt": "2026-12-15T04:43:18.996Z"
     },
     "the-empress": {
       "name": "The Empress",
@@ -12314,7 +12407,7 @@
         "HeavyMeleeDamage": "27"
       },
       "sourceRevision": "16998",
-      "ingestedAt": "2026-12-14T02:23:35.600Z"
+      "ingestedAt": "2026-12-15T04:43:20.505Z"
     },
     "the-fool": {
       "name": "The Fool",
@@ -12339,7 +12432,7 @@
         "HeavyMeleeDamage": "27"
       },
       "sourceRevision": "17000",
-      "ingestedAt": "2026-12-14T02:23:37.101Z"
+      "ingestedAt": "2026-12-15T04:43:22.001Z"
     },
     "the-garden": {
       "name": "The Garden",
@@ -12364,7 +12457,7 @@
         "HeavyMeleeDamage": "27"
       },
       "sourceRevision": "17002",
-      "ingestedAt": "2026-12-14T02:23:38.591Z"
+      "ingestedAt": "2026-12-15T04:43:23.501Z"
     },
     "the-hanged-man": {
       "name": "The Hanged Man",
@@ -12390,7 +12483,7 @@
         "HeavyMeleeDamage": "27"
       },
       "sourceRevision": "17004",
-      "ingestedAt": "2026-12-14T02:23:40.111Z"
+      "ingestedAt": "2026-12-15T04:43:24.992Z"
     },
     "the-high-priestess": {
       "name": "The High Priestess",
@@ -12416,7 +12509,7 @@
         "HeavyMeleeDamage": "27"
       },
       "sourceRevision": "17006",
-      "ingestedAt": "2026-12-14T02:23:41.625Z"
+      "ingestedAt": "2026-12-15T04:43:26.500Z"
     },
     "the-judgement": {
       "name": "The Judgement",
@@ -12441,7 +12534,7 @@
         "HeavyMeleeDamage": "27"
       },
       "sourceRevision": "17007",
-      "ingestedAt": "2026-12-14T02:23:43.102Z"
+      "ingestedAt": "2026-12-15T04:43:28.003Z"
     },
     "the-magician": {
       "name": "The Magician",
@@ -12466,7 +12559,7 @@
         "HeavyMeleeDamage": "27"
       },
       "sourceRevision": "17008",
-      "ingestedAt": "2026-12-14T02:23:44.616Z"
+      "ingestedAt": "2026-12-15T04:43:29.507Z"
     },
     "the-moon": {
       "name": "The Moon",
@@ -12489,7 +12582,7 @@
         "HeavyMeleeDamage": "27"
       },
       "sourceRevision": "17463",
-      "ingestedAt": "2026-12-14T02:23:46.109Z"
+      "ingestedAt": "2026-12-15T04:43:31.007Z"
     },
     "the-pathfinder": {
       "name": "The Pathfinder",
@@ -12515,7 +12608,7 @@
         "HeavyMeleeDamage": "27"
       },
       "sourceRevision": "17012",
-      "ingestedAt": "2026-12-14T02:23:47.630Z"
+      "ingestedAt": "2026-12-15T04:43:32.503Z"
     },
     "the-sun": {
       "name": "The Sun",
@@ -12541,7 +12634,31 @@
         "HeavyMeleeDamage": "27"
       },
       "sourceRevision": "17428",
-      "ingestedAt": "2026-12-14T02:23:49.102Z"
+      "ingestedAt": "2026-12-15T04:43:34.015Z"
+    },
+    "the-temperance": {
+      "name": "The Temperance",
+      "wikiUrl": "https://huntshowdown.wiki.gg/wiki/Consumables/The_Temperance",
+      "infoboxTitle": "The Temperance",
+      "selectedBy": "canonical-title",
+      "variantCount": 1,
+      "description": "← Tarot Cards\nRestores the last Trait lost by your Hunter this mission.",
+      "dualWield": false,
+      "ammo": null,
+      "acquisition": null,
+      "acquisitionClasses": [],
+      "priceStated": "Scarce",
+      "purchasable": false,
+      "capCategories": [
+        "Tarot Cards"
+      ],
+      "fields": {
+        "Price": "Scarce",
+        "MeleeDamage": "13",
+        "HeavyMeleeDamage": "27"
+      },
+      "sourceRevision": "17327",
+      "ingestedAt": "2026-12-15T04:43:40.013Z"
     },
     "the-tower": {
       "name": "The Tower",
@@ -12566,7 +12683,7 @@
         "HeavyMeleeDamage": "27"
       },
       "sourceRevision": "17014",
-      "ingestedAt": "2026-12-14T02:23:50.625Z"
+      "ingestedAt": "2026-12-15T04:43:35.523Z"
     },
     "the-world": {
       "name": "The World",
@@ -12591,7 +12708,7 @@
         "HeavyMeleeDamage": "27"
       },
       "sourceRevision": "17017",
-      "ingestedAt": "2026-12-14T02:23:52.105Z"
+      "ingestedAt": "2026-12-15T04:43:37.019Z"
     },
     "throwing-axes": {
       "name": "Throwing Axes",
@@ -12623,7 +12740,7 @@
         "ThrowStaminaConsumption": "20"
       },
       "sourceRevision": "17617",
-      "ingestedAt": "2026-12-14T02:20:55.002Z"
+      "ingestedAt": "2026-12-15T04:40:35.378Z"
     },
     "throwing-knives": {
       "name": "Throwing Knives",
@@ -12655,7 +12772,7 @@
         "ThrowStaminaConsumption": "15"
       },
       "sourceRevision": "17332",
-      "ingestedAt": "2026-12-14T02:20:53.484Z"
+      "ingestedAt": "2026-12-15T04:40:33.875Z"
     },
     "throwing-spear": {
       "name": "Throwing Spear",
@@ -12687,7 +12804,7 @@
         "ThrowStaminaConsumption": "34"
       },
       "sourceRevision": "17057",
-      "ingestedAt": "2026-12-14T02:21:11.509Z"
+      "ingestedAt": "2026-12-15T04:40:51.906Z"
     },
     "tool-box": {
       "name": "Tool Box",
@@ -12713,7 +12830,7 @@
         "HeavyMeleeDamage": "90"
       },
       "sourceRevision": "16929",
-      "ingestedAt": "2026-12-14T02:23:26.500Z"
+      "ingestedAt": "2026-12-15T04:43:11.504Z"
     },
     "uppercut-deadeye": {
       "name": "Uppercut Deadeye",
@@ -12782,7 +12899,7 @@
         "StaminaConsumption": "25"
       },
       "sourceRevision": "17086",
-      "ingestedAt": "2026-12-14T02:20:26.467Z"
+      "ingestedAt": "2026-12-15T04:40:06.865Z"
     },
     "uppercut-precision": {
       "name": "Uppercut Precision",
@@ -12851,7 +12968,7 @@
         "StaminaConsumption": "25"
       },
       "sourceRevision": "17085",
-      "ingestedAt": "2026-12-14T02:20:27.962Z"
+      "ingestedAt": "2026-12-15T04:40:08.381Z"
     },
     "vandal-73c": {
       "name": "Vandal 73C",
@@ -12936,7 +13053,7 @@
         "StaminaConsumption": "25"
       },
       "sourceRevision": "16185",
-      "ingestedAt": "2026-12-14T02:18:17.374Z"
+      "ingestedAt": "2026-12-15T04:37:57.773Z"
     },
     "vandal-73c-bullseye": {
       "name": "Vandal 73C Bullseye",
@@ -13021,7 +13138,7 @@
         "StaminaConsumption": "25"
       },
       "sourceRevision": "16183",
-      "ingestedAt": "2026-12-14T02:20:29.486Z"
+      "ingestedAt": "2026-12-15T04:40:09.860Z"
     },
     "vandal-73c-striker": {
       "name": "Vandal 73C Striker",
@@ -13106,7 +13223,7 @@
         "StaminaConsumption": "21"
       },
       "sourceRevision": "17561",
-      "ingestedAt": "2026-12-14T02:20:30.962Z"
+      "ingestedAt": "2026-12-15T04:40:11.364Z"
     },
     "vetterli-71-bayonet": {
       "name": "Vetterli 71 Bayonet",
@@ -13183,7 +13300,7 @@
         "StaminaConsumption": "25"
       },
       "sourceRevision": "17562",
-      "ingestedAt": "2026-12-14T02:20:32.463Z"
+      "ingestedAt": "2026-12-15T04:40:12.863Z"
     },
     "vetterli-71-cyclone": {
       "name": "Vetterli 71 Cyclone",
@@ -13260,7 +13377,7 @@
         "HeavyStaminaConsumption": "25"
       },
       "sourceRevision": "17443",
-      "ingestedAt": "2026-12-14T02:20:33.877Z"
+      "ingestedAt": "2026-12-15T04:40:14.367Z"
     },
     "vetterli-71-deadeye": {
       "name": "Vetterli 71 Deadeye",
@@ -13337,7 +13454,7 @@
         "HeavyStaminaConsumption": "25"
       },
       "sourceRevision": "17268",
-      "ingestedAt": "2026-12-14T02:20:35.473Z"
+      "ingestedAt": "2026-12-15T04:40:15.862Z"
     },
     "vetterli-71-karabiner": {
       "name": "Vetterli 71",
@@ -13414,7 +13531,7 @@
         "HeavyStaminaConsumption": "25"
       },
       "sourceRevision": "17267",
-      "ingestedAt": "2026-12-14T02:17:32.258Z"
+      "ingestedAt": "2026-12-15T04:37:12.741Z"
     },
     "vetterli-71-marksman": {
       "name": "Vetterli 71 Marksman",
@@ -13491,7 +13608,7 @@
         "HeavyStaminaConsumption": "25"
       },
       "sourceRevision": "17269",
-      "ingestedAt": "2026-12-14T02:20:36.972Z"
+      "ingestedAt": "2026-12-15T04:40:17.374Z"
     },
     "vetterli-71-silencer": {
       "name": "Vetterli 71 Silencer",
@@ -13568,7 +13685,7 @@
         "HeavyStaminaConsumption": "25"
       },
       "sourceRevision": "17271",
-      "ingestedAt": "2026-12-14T02:20:38.493Z"
+      "ingestedAt": "2026-12-15T04:40:18.873Z"
     },
     "vigilant": {
       "name": "Vigilant",
@@ -13593,7 +13710,7 @@
         "ConditionalEffect": "Catalyst"
       },
       "sourceRevision": "15712",
-      "ingestedAt": "2026-12-14T02:22:07.028Z"
+      "ingestedAt": "2026-12-15T04:41:47.425Z"
     },
     "vigor": {
       "name": "Vigor",
@@ -13617,7 +13734,7 @@
         "Type": "Regular"
       },
       "sourceRevision": "15615",
-      "ingestedAt": "2026-12-14T02:22:32.556Z"
+      "ingestedAt": "2026-12-15T04:42:12.950Z"
     },
     "vitality-shot": {
       "name": "Vitality Shot",
@@ -13641,7 +13758,7 @@
         "HeavyMeleeDamage": "27"
       },
       "sourceRevision": "17566",
-      "ingestedAt": "2026-12-14T02:22:47.579Z"
+      "ingestedAt": "2026-12-15T04:42:32.468Z"
     },
     "vitality-shot-weak": {
       "name": "Vitality Shot (Weak)",
@@ -13665,7 +13782,7 @@
         "HeavyMeleeDamage": "27"
       },
       "sourceRevision": "17608",
-      "ingestedAt": "2026-12-14T02:23:10.075Z"
+      "ingestedAt": "2026-12-15T04:42:54.994Z"
     },
     "vulture": {
       "name": "Vulture",
@@ -13690,7 +13807,7 @@
         "ConditionalEffect": "Catalyst"
       },
       "sourceRevision": "16578",
-      "ingestedAt": "2026-12-14T02:21:56.530Z"
+      "ingestedAt": "2026-12-15T04:41:36.926Z"
     },
     "waxed-dynamite-stick": {
       "name": "Waxed Dynamite Stick",
@@ -13720,7 +13837,7 @@
         "HeavyMeleeDamage": "27"
       },
       "sourceRevision": "17274",
-      "ingestedAt": "2026-12-14T02:23:19.165Z"
+      "ingestedAt": "2026-12-15T04:43:03.997Z"
     },
     "whispersmith": {
       "name": "Whispersmith",
@@ -13744,7 +13861,7 @@
         "Type": "Regular"
       },
       "sourceRevision": "15667",
-      "ingestedAt": "2026-12-14T02:21:58.012Z"
+      "ingestedAt": "2026-12-15T04:41:38.425Z"
     },
     "wildland": {
       "name": "Wildland",
@@ -13829,7 +13946,7 @@
         "StaminaConsumption": "25"
       },
       "sourceRevision": "15176",
-      "ingestedAt": "2026-12-14T02:18:23.368Z"
+      "ingestedAt": "2026-12-15T04:38:03.791Z"
     },
     "winfield-1876-centennial": {
       "name": "Centennial",
@@ -13914,7 +14031,7 @@
         "StaminaConsumption": "25"
       },
       "sourceRevision": "16510",
-      "ingestedAt": "2026-12-14T02:17:39.863Z"
+      "ingestedAt": "2026-12-15T04:37:20.236Z"
     },
     "winfield-m1873": {
       "name": "Ranger 73",
@@ -13999,7 +14116,7 @@
         "StaminaConsumption": "25"
       },
       "sourceRevision": "17034",
-      "ingestedAt": "2026-12-14T02:17:23.246Z"
+      "ingestedAt": "2026-12-15T04:37:03.742Z"
     },
     "witness": {
       "name": "Witness",
@@ -14023,7 +14140,7 @@
         "Type": "Regular"
       },
       "sourceRevision": "15668",
-      "ingestedAt": "2026-12-14T02:22:34.053Z"
+      "ingestedAt": "2026-12-15T04:42:14.451Z"
     }
   }
 }

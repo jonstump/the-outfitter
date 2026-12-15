@@ -1502,7 +1502,7 @@ const HATNOTE_PREFIXES = [/^see also\b/i, /^for (?:the|other)\b/i, /^not to be c
  * page that has a TOC and reported no description at all.
  *
  * Multiple paragraphs are joined with a newline rather than collapsed, because the second one is
- * load-bearing where it exists. 12 of the 58 traits carry one — beastface, conduit, frontiersman,
+ * load-bearing where it exists. 12 of the 61 traits carry one — beastface, conduit, frontiersman,
  * kiteskin, lightfoot, magpie, necromancer, pain-sense, serpent, shadow-leap, vigilant, vulture — and each is a conditional rule
  * (`SOLO:`, `CATALYST:` or `SOLO CATALYST:`) that replaces the base effect rather than restating
  * it. Collapsing to the first paragraph would drop a mechanic from twelve of them.

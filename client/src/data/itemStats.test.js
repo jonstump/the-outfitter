@@ -266,7 +266,7 @@ describe("descriptionFor", () => {
   });
 
   it("keeps multi-paragraph descriptions newline-joined rather than collapsed", () => {
-    // 12 of the 58 traits carry a second paragraph — beastface, conduit, frontiersman, kiteskin,
+    // 12 of the 61 traits carry a second paragraph — beastface, conduit, frontiersman, kiteskin,
     // lightfoot, magpie, necromancer, pain-sense, serpent, shadow-leap, vigilant, vulture. Each is a conditional rule (`SOLO:`,
     // `CATALYST:`, `SOLO CATALYST:`) that replaces the base effect rather than restating it, so
     // collapsing to the first paragraph would drop a mechanic from twelve of them.
@@ -280,13 +280,13 @@ describe("descriptionFor", () => {
   it("pins the trait catalog size that comment prose elsewhere cites by number (#369)", () => {
     // Several comments across this codebase — this file, LoadoutListsPanel.jsx, global.css,
     // scripts/scrape-stats.mjs and its test — state the trait catalog's size in prose ("58
-    // traits", "12 of the 58 traits carry a second paragraph") rather than deriving it inline,
+    // traits", "12 of the 61 traits carry a second paragraph") rather than deriving it inline,
     // because deriving it would bury each comment's actual point in a length computation.
     // That makes every one of those prose numbers a hardcoded copy of TRAITS.length, which is
     // exactly how issue #369 went stale: the catalog grew from 32 to 58 traits and five live
     // comments still said 32. Asserting both numbers here means the next roster growth fails
     // a test instead of leaving another batch of comments quietly wrong.
-    expect(TRAITS.length).toBe(58);
+    expect(TRAITS.length).toBe(61); // 58 -> 61 on 2026-12-14: Crack Shot, Siphon, Chupacabra
     const traitIds = new Set(TRAITS.map((t) => t[0]));
     const multiParagraphTraits = Object.keys(ITEM_STATS).filter(
       (k) => traitIds.has(k) && ITEM_STATS[k].description?.includes("\n")
@@ -415,37 +415,41 @@ describe("a zero cost is evidenced as unpurchasable", () => {
   });
 });
 
-// Governing: ADR-0018 (amended by #392), issue #362. Enumerates all twelve zero-cost rows by
+// Governing: ADR-0018 (amended by #392), issue #362. Enumerates all fourteen zero-cost rows by
 // name rather than sampling — the issue's own warning is that a reader keyed on
-// `acquisitionClasses` alone silently covers only 8 of the 12, so a sample could pass while the
+// `acquisitionClasses` alone silently covers only the traits (8 of 12 then, 10 of 14 now), so a sample could pass while the
 // four weapons stayed broken. Read directly off `itemStats.json` on 2026-08-16, matching
 // ADR-0018's own count (49 Regular/8 Scarce/5 Burn traits; the 4 Scarce weapons named in the
-// #392 amendment).
+// #392 amendment). Crack Shot and Siphon joined on 2026-12-14, making 14.
 describe("rarityFor / rarityLabel", () => {
   const SCARCE_TRAITS = [
     "berserker",
     "catalyst",
+    "crack-shot",
     "death-cheat",
     "rampage",
     "relentless",
     "remedy",
     "shadow",
     "shadow-leap",
+    "siphon",
   ];
-  const BURN_TRAITS = ["death-cheat", "necromancer", "rampage", "relentless", "remedy"];
+  // ADR-0018 counted eight Scarce and five Burn when it was written; Crack Shot (Scarce), Siphon
+  // (Scarce + Burn) and Chupacabra (Burn) joined on 2026-12-14, so the lists hold ten and seven.
+  const BURN_TRAITS = ["chupacabra", "death-cheat", "necromancer", "rampage", "relentless", "remedy", "siphon"];
   const SCARCE_WEAPONS = ["flame-rifle", "homestead-78", "shredder", "wildland"];
 
-  it("has exactly eight Scarce traits in the dataset, matching ADR-0018's own count", () => {
+  it("has exactly the ten Scarce traits listed above in the dataset", () => {
     const scarce = TRAITS.filter((t) => rarityFor(t[0]).scarce).map((t) => t[0]).sort();
     expect(scarce).toEqual([...SCARCE_TRAITS].sort());
   });
 
-  it("has exactly five Burn traits in the dataset, matching ADR-0018's own count", () => {
+  it("has exactly the seven Burn traits listed above in the dataset", () => {
     const burn = TRAITS.filter((t) => rarityFor(t[0]).burn).map((t) => t[0]).sort();
     expect(burn).toEqual([...BURN_TRAITS].sort());
   });
 
-  it("marks all eight Scarce traits scarce via acquisitionClasses", () => {
+  it("marks all ten Scarce traits scarce via acquisitionClasses", () => {
     for (const id of SCARCE_TRAITS) {
       expect(rarityFor(id).scarce, id).toBe(true);
     }
