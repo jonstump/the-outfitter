@@ -624,7 +624,7 @@ export const TOOLS = [
 // regrouping cannot invalidate a saved loadout or a share link.
 export const TOOL_GROUPS = ["Decoys", "Medical", "Melee", "Sidearms", "Throwing", "Traps", "Utility"];
 
-// ROSTER BOUNDARY — why this table is 44 rows against the wiki's 54.
+// ROSTER BOUNDARY — why this table is 46 rows against the wiki's 56 (44 against 54 until 2026-12-14).
 //
 // The accounting, from a discovery crawl (`node scripts/scrape-stats.mjs --discover`), which resolves
 // the 10-page difference exactly:
@@ -663,9 +663,9 @@ export const TOOL_GROUPS = ["Decoys", "Medical", "Melee", "Sidearms", "Throwing"
 // declared category with no rows is capped by the same mechanism the moment rows are admitted. (That
 // earlier draft also cited SPEC-0008, Loadout Randomization; the cap lives in SPEC-0006.)
 //
-// `catalog.test.js` names the fourteen and asserts each pairs its cost of 0 with the scrape's own
-// Scarce evidence, in both directions — the same assertion `itemStats.test.js` applies to the twelve
-// rows above. A card carried at 0 with no evidence fails.
+// `catalog.test.js` names all sixteen and asserts each pairs its cost of 0 with the scrape's own
+// Scarce evidence, in both directions — the same assertion `itemStats.test.js` applies to the zero-cost
+// weapon and trait rows (twelve when the cards arrived, fourteen since Crack Shot and Siphon). A card carried at 0 with no evidence fails.
 export const CONS = [
   ["vitality-shot", "Vitality Shot", 85, "Shot", "Shots"],
   ["regeneration-shot", "Regeneration Shot", 105, "Shot", "Shots"],
@@ -1081,7 +1081,7 @@ export const TRAITS = [
 // UI affordance this project authors, and the cost of a bad cut is paid by every future hand
 // assignment having a less obvious home.
 //
-// Medical at 16 is the one to watch, and it is worth naming why rather than just noting the count:
+// Medical — 16 when this was written, 17 since Chupacabra (2026-12-14) — is the one to watch, and it is worth naming why rather than just noting the count:
 // a third of it arrived in #157 under the `salveskin` precedent (mitigation and stamina read as
 // Medical). If that precedent is wrong, Bulwark, Hornskin, Bloodless and Mithridatist are the rows
 // that move, and Medical drops to 12 — which would resolve the imbalance without any split at all.

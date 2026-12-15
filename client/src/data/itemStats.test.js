@@ -415,12 +415,12 @@ describe("a zero cost is evidenced as unpurchasable", () => {
   });
 });
 
-// Governing: ADR-0018 (amended by #392), issue #362. Enumerates all twelve zero-cost rows by
+// Governing: ADR-0018 (amended by #392), issue #362. Enumerates all fourteen zero-cost rows by
 // name rather than sampling — the issue's own warning is that a reader keyed on
-// `acquisitionClasses` alone silently covers only 8 of the 12, so a sample could pass while the
+// `acquisitionClasses` alone silently covers only the traits (8 of 12 then, 10 of 14 now), so a sample could pass while the
 // four weapons stayed broken. Read directly off `itemStats.json` on 2026-08-16, matching
 // ADR-0018's own count (49 Regular/8 Scarce/5 Burn traits; the 4 Scarce weapons named in the
-// #392 amendment).
+// #392 amendment). Crack Shot and Siphon joined on 2026-12-14, making 14.
 describe("rarityFor / rarityLabel", () => {
   const SCARCE_TRAITS = [
     "berserker",

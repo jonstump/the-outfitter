@@ -852,7 +852,7 @@ describe("the TRAIT_GROUPS taxonomy rationale", () => {
 // These now assert ADMISSION rather than exclusion (#37). The shape is deliberately the same — the
 // point was never which way the boundary ran, it was that the boundary is pinned rather than argued.
 describe("the Tarot Card roster boundary", () => {
-  // The fourteen, from a discovery crawl rather than from memory. Each states its price as the
+  // The sixteen (fourteen from #37, two from 2026-12-14), from a discovery crawl rather than from memory. Each states its price as the
   // literal word "Scarce", which is why they land in the coverage report's `unpurchasable` bucket.
   const TAROT_CARDS = [
     "The Chariot", "The Devil", "The Empress", "The Fool", "The Garden", "The Hanged Man",
