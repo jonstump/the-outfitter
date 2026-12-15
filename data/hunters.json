@@ -7,8 +7,8 @@
     "source": "The Regiment's Last Stand Story Challenge",
     "acquisition": "story-challenge",
     "obtainable": true,
-    "sourceRevision": "15837",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "sourceRevision": "16978",
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "ambrose-hazen-officer",
@@ -18,8 +18,19 @@
     "source": "The Regiment's Last Stand Story Challenge",
     "acquisition": "story-challenge",
     "obtainable": true,
-    "sourceRevision": "15837",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "sourceRevision": "16978",
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
+  },
+  {
+    "id": "ambrose-hazen-righteous",
+    "name": "Ambrose Hazen: Righteous",
+    "description": "Ambrose Hazen joined The Righteous to hunt down Corruption’s newest horror–but he doesn’t care about the mission or the bounty this time. All he cares about is catching up to Lynch, and making sure her blood is the next to be spilled.",
+    "portrait": "ambrose-hazen-righteous",
+    "source": "Written in Blood Story Challenge",
+    "acquisition": "story-challenge",
+    "obtainable": true,
+    "sourceRevision": "16978",
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "ambrose-hazen-rookie",
@@ -29,8 +40,8 @@
     "source": "Bloodline Rank 50",
     "acquisition": "bloodline",
     "obtainable": true,
-    "sourceRevision": "15837",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "sourceRevision": "16978",
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "ambrose-hazen-survivor",
@@ -40,8 +51,8 @@
     "source": "Hunter Progression",
     "acquisition": "progression",
     "obtainable": true,
-    "sourceRevision": "15837",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "sourceRevision": "16978",
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "ambrose-hazen-veteran",
@@ -51,8 +62,8 @@
     "source": "Hunter Progression",
     "acquisition": "progression",
     "obtainable": true,
-    "sourceRevision": "15837",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "sourceRevision": "16978",
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "angel-of-death",
@@ -63,7 +74,7 @@
     "acquisition": "dlc",
     "obtainable": true,
     "sourceRevision": "12754",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "antonia-higuera-rookie",
@@ -74,7 +85,7 @@
     "acquisition": "bloodline",
     "obtainable": true,
     "sourceRevision": "13636",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "antonia-higuera-survivor",
@@ -85,7 +96,7 @@
     "acquisition": "progression",
     "obtainable": true,
     "sourceRevision": "13636",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "antonia-higuera-veteran",
@@ -96,7 +107,7 @@
     "acquisition": "progression",
     "obtainable": true,
     "sourceRevision": "13636",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "bad-hand",
@@ -107,7 +118,7 @@
     "acquisition": "dark-tribute",
     "obtainable": true,
     "sourceRevision": "13632",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "biatata",
@@ -118,7 +129,7 @@
     "acquisition": "dlc",
     "obtainable": true,
     "sourceRevision": "10135",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "billy-story",
@@ -129,7 +140,7 @@
     "acquisition": "twitch-drop",
     "obtainable": true,
     "sourceRevision": "16211",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "bloody-red-hood",
@@ -139,8 +150,8 @@
     "source": "900 Blood Bonds",
     "acquisition": "blood-bonds",
     "obtainable": true,
-    "sourceRevision": "11175",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "sourceRevision": "16979",
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "bloody-red-wolf",
@@ -150,8 +161,8 @@
     "source": "900 Blood Bonds",
     "acquisition": "blood-bonds",
     "obtainable": true,
-    "sourceRevision": "11175",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "sourceRevision": "16979",
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "bruja-crone",
@@ -162,7 +173,7 @@
     "acquisition": "blood-bonds",
     "obtainable": true,
     "sourceRevision": "14485",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "bruja-maiden",
@@ -173,7 +184,7 @@
     "acquisition": "blood-bonds",
     "obtainable": true,
     "sourceRevision": "14484",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "burnt-marshall",
@@ -184,7 +195,7 @@
     "acquisition": "event",
     "obtainable": true,
     "sourceRevision": "8059",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "butchers-cleaver",
@@ -195,7 +206,7 @@
     "acquisition": "event",
     "obtainable": true,
     "sourceRevision": "11212",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "cain",
@@ -206,7 +217,7 @@
     "acquisition": "dlc",
     "obtainable": true,
     "sourceRevision": "10140",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "caitlyn-hammond",
@@ -217,7 +228,7 @@
     "acquisition": "bloodline",
     "obtainable": true,
     "sourceRevision": "15840",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "captain-laffite",
@@ -228,7 +239,7 @@
     "acquisition": "dlc",
     "obtainable": true,
     "sourceRevision": "14920",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "carcass-gunrunner",
@@ -239,7 +250,7 @@
     "acquisition": "blood-bonds",
     "obtainable": true,
     "sourceRevision": "14965",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "cardinal-rain",
@@ -250,7 +261,7 @@
     "acquisition": "event",
     "obtainable": true,
     "sourceRevision": "13082",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "carter",
@@ -261,7 +272,7 @@
     "acquisition": "dlc",
     "obtainable": true,
     "sourceRevision": "15244",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "chum",
@@ -272,7 +283,7 @@
     "acquisition": "event",
     "obtainable": true,
     "sourceRevision": "12706",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "coal-bearer",
@@ -283,7 +294,7 @@
     "acquisition": "blood-bonds",
     "obtainable": true,
     "sourceRevision": "13163",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "commander-whitlaw",
@@ -294,7 +305,7 @@
     "acquisition": "event",
     "obtainable": true,
     "sourceRevision": "16306",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "corvid-bile",
@@ -304,8 +315,8 @@
     "source": "1000 Blood Bonds",
     "acquisition": "blood-bonds",
     "obtainable": true,
-    "sourceRevision": "11177",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "sourceRevision": "16740",
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "corvid-brood",
@@ -315,8 +326,19 @@
     "source": "1000 Blood Bonds",
     "acquisition": "blood-bonds",
     "obtainable": true,
-    "sourceRevision": "11168",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "sourceRevision": "16739",
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
+  },
+  {
+    "id": "cousin-jed",
+    "name": "Cousin Jed",
+    "description": "The troubled son of Pappy's brother, Cousin Jed has arrived to bring Hell upon the heads of his kin. Them rednecks think awful highly of themselves–it’s about time someone brought them down a notch. And by that, he means he’ll happily murder them all.",
+    "portrait": "cousin-jed",
+    "source": "Cursed Kin Story Challenge",
+    "acquisition": "story-challenge",
+    "obtainable": true,
+    "sourceRevision": "17073",
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "crossroads-walker",
@@ -327,7 +349,7 @@
     "acquisition": "dlc",
     "obtainable": true,
     "sourceRevision": "11853",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "dame-of-the-dead",
@@ -338,7 +360,7 @@
     "acquisition": "dlc",
     "obtainable": true,
     "sourceRevision": "10913",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "daughter-of-decay",
@@ -349,7 +371,7 @@
     "acquisition": "dlc",
     "obtainable": true,
     "sourceRevision": "11614",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "dead-blessing",
@@ -360,7 +382,7 @@
     "acquisition": "dlc",
     "obtainable": true,
     "sourceRevision": "10150",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "death-mask",
@@ -371,7 +393,7 @@
     "acquisition": "event",
     "obtainable": true,
     "sourceRevision": "10472",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "deckhand",
@@ -382,7 +404,7 @@
     "acquisition": "blood-bonds",
     "obtainable": true,
     "sourceRevision": "11178",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "desert-rose-blue-skies",
@@ -393,7 +415,7 @@
     "acquisition": "blood-bonds",
     "obtainable": true,
     "sourceRevision": "12687",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "desert-rose-dust-devil",
@@ -404,18 +426,18 @@
     "acquisition": "blood-bonds",
     "obtainable": true,
     "sourceRevision": "12687",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "desolations-delegate",
-    "name": "The Statesman: Desolation's Delegate",
+    "name": "Desolation's Delegate",
     "description": "Desolation’s Delegate survived his last encounter with Hunters, when he was called The Statesman, to acclaim from many interested and influential donors. To keep the money flowing, he sets out again to see if any trace remains of the Land of the Dead.",
     "portrait": "desolations-delegate",
     "source": "Desolation's Call Story Challenge",
     "acquisition": "story-challenge",
     "obtainable": true,
     "sourceRevision": "16275",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "devils-advocate",
@@ -426,7 +448,7 @@
     "acquisition": "event",
     "obtainable": true,
     "sourceRevision": "12689",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "dire-wolf",
@@ -437,7 +459,7 @@
     "acquisition": "blood-bonds",
     "obtainable": true,
     "sourceRevision": "10154",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "disciple-of-death",
@@ -448,7 +470,7 @@
     "acquisition": "event",
     "obtainable": true,
     "sourceRevision": "12890",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "dorothy-alice-dream",
@@ -459,7 +481,7 @@
     "acquisition": "blood-bonds",
     "obtainable": true,
     "sourceRevision": "13279",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "dorothy-alice-nightmare",
@@ -470,7 +492,7 @@
     "acquisition": "blood-bonds",
     "obtainable": true,
     "sourceRevision": "13279",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "false-saint",
@@ -481,7 +503,7 @@
     "acquisition": "event",
     "obtainable": true,
     "sourceRevision": "15915",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "felis",
@@ -491,8 +513,8 @@
     "source": "700 Blood Bonds",
     "acquisition": "blood-bonds",
     "obtainable": true,
-    "sourceRevision": "11180",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "sourceRevision": "17175",
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "gar",
@@ -503,7 +525,7 @@
     "acquisition": "event",
     "obtainable": true,
     "sourceRevision": "13081",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "ghost-face",
@@ -514,7 +536,7 @@
     "acquisition": "dlc",
     "obtainable": true,
     "sourceRevision": "10157",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "giggles",
@@ -525,7 +547,7 @@
     "acquisition": "blood-bonds",
     "obtainable": true,
     "sourceRevision": "12691",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "grotesque-gouge",
@@ -536,7 +558,7 @@
     "acquisition": "blood-bonds",
     "obtainable": true,
     "sourceRevision": "11181",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "grotesque-shank",
@@ -547,7 +569,7 @@
     "acquisition": "blood-bonds",
     "obtainable": true,
     "sourceRevision": "11181",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "hail-mary",
@@ -557,8 +579,8 @@
     "source": "900 Blood Bonds",
     "acquisition": "blood-bonds",
     "obtainable": true,
-    "sourceRevision": "11599",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "sourceRevision": "16977",
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "harvest-day",
@@ -569,7 +591,7 @@
     "acquisition": "event",
     "obtainable": true,
     "sourceRevision": "8096",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "harvest-dusk",
@@ -580,7 +602,7 @@
     "acquisition": "event",
     "obtainable": true,
     "sourceRevision": "8096",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "harvest-midnight",
@@ -591,7 +613,7 @@
     "acquisition": "event",
     "obtainable": true,
     "sourceRevision": "8096",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "hawkshaw-jack",
@@ -602,7 +624,7 @@
     "acquisition": "blood-bonds",
     "obtainable": true,
     "sourceRevision": "11182",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "hayali",
@@ -613,7 +635,7 @@
     "acquisition": "dlc",
     "obtainable": true,
     "sourceRevision": "12692",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "head-taker",
@@ -624,7 +646,18 @@
     "acquisition": "twitch-drop",
     "obtainable": true,
     "sourceRevision": "14765",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
+  },
+  {
+    "id": "hells-profiteer",
+    "name": "Hell's Profiteer",
+    "description": "The notoriously brutal Astor Todd is greedy for everything–coin, power, the bones of his victims. What many don’t know is that Lynch’s blood serum is responsible for how twisted he’s become, and that insatiable thirst will only get worse.",
+    "portrait": "hells-profiteer",
+    "source": "Blood Testament Event",
+    "acquisition": "event",
+    "obtainable": true,
+    "sourceRevision": "16736",
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "hex-breaker",
@@ -634,8 +667,8 @@
     "source": "1000 Blood Bonds",
     "acquisition": "blood-bonds",
     "obtainable": true,
-    "sourceRevision": "10163",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "sourceRevision": "16976",
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "iron-bark",
@@ -646,7 +679,7 @@
     "acquisition": "dlc",
     "obtainable": true,
     "sourceRevision": "10164",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "ironshod-bandit",
@@ -657,7 +690,7 @@
     "acquisition": "story-challenge",
     "obtainable": true,
     "sourceRevision": "15988",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "jane-eddings-rookie",
@@ -668,7 +701,7 @@
     "acquisition": "bloodline",
     "obtainable": true,
     "sourceRevision": "13634",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "jane-eddings-survivor",
@@ -679,7 +712,7 @@
     "acquisition": "progression",
     "obtainable": true,
     "sourceRevision": "13634",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "jane-eddings-veteran",
@@ -690,7 +723,7 @@
     "acquisition": "progression",
     "obtainable": true,
     "sourceRevision": "13634",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "jesse-buchanan-rookie",
@@ -701,7 +734,7 @@
     "acquisition": "prestige",
     "obtainable": true,
     "sourceRevision": "16024",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "jesse-buchanan-survivor",
@@ -712,7 +745,7 @@
     "acquisition": "progression",
     "obtainable": true,
     "sourceRevision": "16024",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "jesse-buchanan-veteran",
@@ -723,7 +756,7 @@
     "acquisition": "progression",
     "obtainable": true,
     "sourceRevision": "16024",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "joan-damon-rookie",
@@ -734,7 +767,7 @@
     "acquisition": "bloodline",
     "obtainable": true,
     "sourceRevision": "15246",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "joan-damon-survivor",
@@ -745,7 +778,7 @@
     "acquisition": "progression",
     "obtainable": true,
     "sourceRevision": "15246",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "joan-damon-tracker",
@@ -756,7 +789,7 @@
     "acquisition": "story-challenge",
     "obtainable": true,
     "sourceRevision": "15246",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "joan-damon-veteran",
@@ -767,7 +800,7 @@
     "acquisition": "progression",
     "obtainable": true,
     "sourceRevision": "15246",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "john-victor",
@@ -777,8 +810,8 @@
     "source": "Prestige Rank 100",
     "acquisition": "prestige",
     "obtainable": true,
-    "sourceRevision": "14946",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "sourceRevision": "17305",
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "justin-pierce",
@@ -789,7 +822,7 @@
     "acquisition": "blood-bonds",
     "obtainable": true,
     "sourceRevision": "10169",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "kendoka",
@@ -800,7 +833,7 @@
     "acquisition": "event",
     "obtainable": true,
     "sourceRevision": "8091",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "kill-buyer",
@@ -811,7 +844,7 @@
     "acquisition": "twitch-drop",
     "obtainable": true,
     "sourceRevision": "10170",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "krampus",
@@ -822,7 +855,7 @@
     "acquisition": "story-challenge",
     "obtainable": true,
     "sourceRevision": "14487",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "lady-lewis",
@@ -833,7 +866,18 @@
     "acquisition": "dlc",
     "obtainable": true,
     "sourceRevision": "15546",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
+  },
+  {
+    "id": "laura-gottschalk-righteous",
+    "name": "Laura Gottschalk: Righteous",
+    "description": "Laura Gottschalk's visions ceased after being shunned from Night of the Hunter, but she never stopped believing in a glorious, fast-approaching end. She joined The Righteous to track a new monster, convinced that killing it would bring enough blood to see the future once again.",
+    "portrait": "laura-gottschalk-righteous",
+    "source": "Written in Blood Story Challenge",
+    "acquisition": "story-challenge",
+    "obtainable": true,
+    "sourceRevision": "16980",
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "laura-gottschalk-rookie",
@@ -843,8 +887,8 @@
     "source": "Prestige Rank 3",
     "acquisition": "prestige",
     "obtainable": true,
-    "sourceRevision": "14923",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "sourceRevision": "16980",
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "laura-gottschalk-survivor",
@@ -854,8 +898,8 @@
     "source": "Hunter Progression",
     "acquisition": "progression",
     "obtainable": true,
-    "sourceRevision": "14923",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "sourceRevision": "16980",
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "laura-gottschalk-veteran",
@@ -865,8 +909,8 @@
     "source": "Hunter Progression",
     "acquisition": "progression",
     "obtainable": true,
-    "sourceRevision": "14923",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "sourceRevision": "16980",
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "leo-nunez",
@@ -877,7 +921,7 @@
     "acquisition": "blood-bonds",
     "obtainable": true,
     "sourceRevision": "10172",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "leon-ulitsky-eluder",
@@ -888,7 +932,7 @@
     "acquisition": "story-challenge",
     "obtainable": true,
     "sourceRevision": "14853",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "leon-ulitsky-rookie",
@@ -899,7 +943,7 @@
     "acquisition": "bloodline",
     "obtainable": true,
     "sourceRevision": "14853",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "leon-ulitsky-survivor",
@@ -910,7 +954,7 @@
     "acquisition": "progression",
     "obtainable": true,
     "sourceRevision": "14853",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "leon-ulitsky-veteran",
@@ -921,7 +965,7 @@
     "acquisition": "progression",
     "obtainable": true,
     "sourceRevision": "14853",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "lilith",
@@ -931,8 +975,8 @@
     "source": "Cry of the Caged Bird DLC",
     "acquisition": "dlc",
     "obtainable": true,
-    "sourceRevision": "13629",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "sourceRevision": "16975",
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "lloronas-heir",
@@ -943,7 +987,7 @@
     "acquisition": "dlc",
     "obtainable": true,
     "sourceRevision": "11595",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "lonely-howl",
@@ -954,7 +998,7 @@
     "acquisition": "dlc",
     "obtainable": true,
     "sourceRevision": "12693",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "lulu",
@@ -965,7 +1009,7 @@
     "acquisition": "twitch-drop",
     "obtainable": true,
     "sourceRevision": "11615",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "luna-wolf",
@@ -976,7 +1020,7 @@
     "acquisition": "blood-bonds",
     "obtainable": true,
     "sourceRevision": "10177",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "luz-mala",
@@ -987,7 +1031,18 @@
     "acquisition": "dlc",
     "obtainable": true,
     "sourceRevision": "10178",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
+  },
+  {
+    "id": "lynch",
+    "name": "Lynch",
+    "description": "The infamous white-haired witch of rumors both calamitous and cruel, Lynch once disappeared into obscurity. Now she’s back, ready to continue her fight against the Corruption with a bloody new concoction sure to magnify the chaos of the Hunt into utter devastation.",
+    "portrait": "lynch",
+    "source": "Blood Testament Event",
+    "acquisition": "event",
+    "obtainable": true,
+    "sourceRevision": "17172",
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "mama-maye",
@@ -998,7 +1053,7 @@
     "acquisition": "story-challenge",
     "obtainable": true,
     "sourceRevision": "11734",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "marian-lee",
@@ -1009,7 +1064,7 @@
     "acquisition": "blood-bonds",
     "obtainable": true,
     "sourceRevision": "11121",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "marrow-hawk",
@@ -1020,7 +1075,7 @@
     "acquisition": "story-challenge",
     "obtainable": true,
     "sourceRevision": "15987",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "marshall-brewer",
@@ -1031,7 +1086,7 @@
     "acquisition": "blood-bonds",
     "obtainable": true,
     "sourceRevision": "11589",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "mercy-zener-rookie",
@@ -1042,7 +1097,7 @@
     "acquisition": "bloodline",
     "obtainable": true,
     "sourceRevision": "13637",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "mercy-zener-survivor",
@@ -1053,7 +1108,7 @@
     "acquisition": "progression",
     "obtainable": true,
     "sourceRevision": "13637",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "mercy-zener-veteran",
@@ -1064,7 +1119,18 @@
     "acquisition": "progression",
     "obtainable": true,
     "sourceRevision": "13637",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
+  },
+  {
+    "id": "midnights-shadow",
+    "name": "Midnight's Shadow",
+    "description": "Among Hunters, moths are a symbol of death, with souls departing their corpses on dark, powdery wings. But Abigail Hathaway knows that some souls don’t deserve closure or peace, and she makes sure they never find it, destroying her enemies body and soul.",
+    "portrait": "midnights-shadow",
+    "source": null,
+    "acquisition": null,
+    "obtainable": null,
+    "sourceRevision": "16683",
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "monroe",
@@ -1075,7 +1141,7 @@
     "acquisition": "dlc",
     "obtainable": true,
     "sourceRevision": "11197",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "montresor",
@@ -1086,7 +1152,7 @@
     "acquisition": "dlc",
     "obtainable": true,
     "sourceRevision": "15245",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "mountie",
@@ -1097,7 +1163,7 @@
     "acquisition": "dlc",
     "obtainable": true,
     "sourceRevision": "12694",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "north-star",
@@ -1108,7 +1174,7 @@
     "acquisition": "dlc",
     "obtainable": true,
     "sourceRevision": "11154",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "ochenkovs-widow",
@@ -1119,7 +1185,7 @@
     "acquisition": "event",
     "obtainable": true,
     "sourceRevision": "16307",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "oliver-whitman-rookie",
@@ -1130,7 +1196,7 @@
     "acquisition": "bloodline",
     "obtainable": true,
     "sourceRevision": "13635",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "oliver-whitman-survivor",
@@ -1141,7 +1207,7 @@
     "acquisition": "progression",
     "obtainable": true,
     "sourceRevision": "13635",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "oliver-whitman-veteran",
@@ -1152,7 +1218,7 @@
     "acquisition": "progression",
     "obtainable": true,
     "sourceRevision": "13635",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "one-who-flies",
@@ -1163,7 +1229,7 @@
     "acquisition": "event",
     "obtainable": true,
     "sourceRevision": "14925",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "otis-blackwell",
@@ -1173,8 +1239,8 @@
     "source": "Bloodline Rank 11",
     "acquisition": "bloodline",
     "obtainable": true,
-    "sourceRevision": "15838",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "sourceRevision": "16963",
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "otis-blackwell-warhorse",
@@ -1184,8 +1250,8 @@
     "source": "The Regiment's Last Stand Story Challenge",
     "acquisition": "story-challenge",
     "obtainable": true,
-    "sourceRevision": "15838",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "sourceRevision": "16963",
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "pappy-redneck",
@@ -1195,8 +1261,8 @@
     "source": "500 Blood Bonds",
     "acquisition": "blood-bonds",
     "obtainable": true,
-    "sourceRevision": "11680",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "sourceRevision": "17069",
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "perchta-dawn",
@@ -1207,7 +1273,7 @@
     "acquisition": "dlc",
     "obtainable": true,
     "sourceRevision": "12701",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "perchta-dusk",
@@ -1218,7 +1284,7 @@
     "acquisition": "dlc",
     "obtainable": true,
     "sourceRevision": "12701",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "plague-doctor",
@@ -1228,8 +1294,19 @@
     "source": "As the Crow Flies Event",
     "acquisition": "event",
     "obtainable": true,
-    "sourceRevision": "11847",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "sourceRevision": "17373",
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
+  },
+  {
+    "id": "plague-doctor-plague-surgeon",
+    "name": "Plague Doctor: Plague Surgeon",
+    "description": "His desperation to understand the contagion drove the Plague Doctor to ever-riskier and more unethical experiments on Corrupted patients. Another ambitious operation has only given him more to study, and more ideas for future surgeries.",
+    "portrait": null,
+    "source": "As the Crow Carves Story Challenge",
+    "acquisition": "story-challenge",
+    "obtainable": true,
+    "sourceRevision": "17373",
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "plains-warden",
@@ -1240,7 +1317,7 @@
     "acquisition": "dlc",
     "obtainable": true,
     "sourceRevision": "10190",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "post-malone-deposed-king",
@@ -1251,7 +1328,7 @@
     "acquisition": "event",
     "obtainable": true,
     "sourceRevision": "12890",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "post-malone-ringmaster",
@@ -1262,7 +1339,7 @@
     "acquisition": "event",
     "obtainable": true,
     "sourceRevision": "12890",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "private-eye",
@@ -1273,7 +1350,7 @@
     "acquisition": "blood-bonds",
     "obtainable": true,
     "sourceRevision": "10191",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "prudence-stallworth",
@@ -1283,8 +1360,19 @@
     "source": "Prestige Rank 40",
     "acquisition": "prestige",
     "obtainable": true,
-    "sourceRevision": "10192",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "sourceRevision": "16981",
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
+  },
+  {
+    "id": "prudence-stallworth-righteous",
+    "name": "Prudence Stallworth: Righteous",
+    "description": "When the moon turned red, Prudence sought answers from above. A woodland sermon from The Dark Friar laid bare the plans of The Bloodthirsty, and the tragedy of their compulsion. Prudence loaned her knife to his cause. If they wanted blood, they’d get it.",
+    "portrait": "prudence-stallworth-righteous",
+    "source": "Written in Blood Story Challenge",
+    "acquisition": "story-challenge",
+    "obtainable": true,
+    "sourceRevision": "16981",
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "rangdas-shadow",
@@ -1295,7 +1383,7 @@
     "acquisition": "dlc",
     "obtainable": true,
     "sourceRevision": "13630",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "red-raven",
@@ -1306,7 +1394,7 @@
     "acquisition": "event",
     "obtainable": true,
     "sourceRevision": "14926",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "redneck",
@@ -1316,8 +1404,8 @@
     "source": "500 Blood Bonds",
     "acquisition": "blood-bonds",
     "obtainable": true,
-    "sourceRevision": "11588",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "sourceRevision": "17068",
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "redshirt",
@@ -1327,8 +1415,8 @@
     "source": "600 Blood Bonds",
     "acquisition": "blood-bonds",
     "obtainable": true,
-    "sourceRevision": "11185",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "sourceRevision": "17037",
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "ricky-leeds",
@@ -1339,7 +1427,18 @@
     "acquisition": "prestige",
     "obtainable": true,
     "sourceRevision": "11130",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
+  },
+  {
+    "id": "roaming-sage",
+    "name": "Roaming Sage",
+    "description": "Cho Byeong-hak, a seonbi, longed to leave the tidy boundaries of the royal court—and a diplomatic mission to the United States became his chance. Once there, he heard whispers about a strange new blight, and set out to lend his skills to quelling it.",
+    "portrait": "roaming-sage",
+    "source": "Sage of Joseon DLC",
+    "acquisition": "dlc",
+    "obtainable": true,
+    "sourceRevision": "17390",
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "sascha-romanov",
@@ -1350,7 +1449,7 @@
     "acquisition": "prestige",
     "obtainable": true,
     "sourceRevision": "10197",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "scaramuccia",
@@ -1361,7 +1460,7 @@
     "acquisition": "dlc",
     "obtainable": true,
     "sourceRevision": "10198",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "scourge-midian",
@@ -1372,7 +1471,7 @@
     "acquisition": "dlc",
     "obtainable": true,
     "sourceRevision": "11198",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "scourge-morrigan",
@@ -1383,7 +1482,7 @@
     "acquisition": "dlc",
     "obtainable": true,
     "sourceRevision": "11132",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "sea-wolf",
@@ -1394,7 +1493,7 @@
     "acquisition": "blood-bonds",
     "obtainable": true,
     "sourceRevision": "11196",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "servant-of-the-void",
@@ -1405,7 +1504,7 @@
     "acquisition": "blood-bonds",
     "obtainable": true,
     "sourceRevision": "14482",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "sgt-bridgewater",
@@ -1415,8 +1514,8 @@
     "source": "Bridgewater's Honor DLC",
     "acquisition": "dlc",
     "obtainable": true,
-    "sourceRevision": "15905",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "sourceRevision": "16964",
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "sgt-riggins",
@@ -1427,7 +1526,7 @@
     "acquisition": "event",
     "obtainable": true,
     "sourceRevision": "15843",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "shade-drifter",
@@ -1438,7 +1537,7 @@
     "acquisition": "event",
     "obtainable": true,
     "sourceRevision": "6290",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "shade-high-noon",
@@ -1449,7 +1548,7 @@
     "acquisition": "event",
     "obtainable": true,
     "sourceRevision": "6290",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "sheriff-hardin",
@@ -1460,7 +1559,7 @@
     "acquisition": "blood-bonds",
     "obtainable": true,
     "sourceRevision": "11186",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "silver-spur",
@@ -1471,7 +1570,18 @@
     "acquisition": "dlc",
     "obtainable": true,
     "sourceRevision": "12696",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
+  },
+  {
+    "id": "sister-tabitha",
+    "name": "Sister Tabitha",
+    "description": "Sister Tabitha fights as though the devil himself put his fire in her soul–and maybe he has. Because while she may claim her unsettling mask is to hide leprosy scars, the truth is that she’s been partially infected with the very evil she condemns.",
+    "portrait": "sister-tabitha",
+    "source": "1500 Blood Bonds",
+    "acquisition": "blood-bonds",
+    "obtainable": true,
+    "sourceRevision": "17078",
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "skull-taker",
@@ -1482,7 +1592,7 @@
     "acquisition": "dlc",
     "obtainable": true,
     "sourceRevision": "10206",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "sofia",
@@ -1493,7 +1603,7 @@
     "acquisition": "dlc",
     "obtainable": true,
     "sourceRevision": "11604",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "steel-eyed",
@@ -1504,7 +1614,7 @@
     "acquisition": "twitch-drop",
     "obtainable": true,
     "sourceRevision": "16227",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "stormseer",
@@ -1514,8 +1624,8 @@
     "source": "Web of the Empress Event",
     "acquisition": "event",
     "obtainable": true,
-    "sourceRevision": "14928",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "sourceRevision": "17081",
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "sunshine",
@@ -1526,7 +1636,7 @@
     "acquisition": "blood-bonds",
     "obtainable": true,
     "sourceRevision": "13227",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "teche-wraith",
@@ -1537,7 +1647,7 @@
     "acquisition": "dlc",
     "obtainable": true,
     "sourceRevision": "10209",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "tennessee-morgan-rookie",
@@ -1548,7 +1658,7 @@
     "acquisition": "story-challenge",
     "obtainable": true,
     "sourceRevision": "12699",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "tennessee-morgan-survivor",
@@ -1559,7 +1669,7 @@
     "acquisition": "story-challenge",
     "obtainable": true,
     "sourceRevision": "12699",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "tennessee-morgan-veteran",
@@ -1570,7 +1680,7 @@
     "acquisition": "story-challenge",
     "obtainable": true,
     "sourceRevision": "12699",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "thaddeus-sumner",
@@ -1581,7 +1691,7 @@
     "acquisition": "prestige",
     "obtainable": true,
     "sourceRevision": "10210",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "the-archaeologist",
@@ -1592,7 +1702,7 @@
     "acquisition": "dlc",
     "obtainable": true,
     "sourceRevision": "11596",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "the-bandit",
@@ -1603,7 +1713,7 @@
     "acquisition": "blood-bonds",
     "obtainable": true,
     "sourceRevision": "14238",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "the-banished",
@@ -1614,7 +1724,7 @@
     "acquisition": "story-challenge",
     "obtainable": true,
     "sourceRevision": "14929",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "the-beast-hunter",
@@ -1625,7 +1735,7 @@
     "acquisition": "dlc",
     "obtainable": true,
     "sourceRevision": "11598",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "the-beekeeper",
@@ -1636,7 +1746,7 @@
     "acquisition": "event",
     "obtainable": true,
     "sourceRevision": "11611",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "the-black-coat",
@@ -1647,7 +1757,7 @@
     "acquisition": "blood-bonds",
     "obtainable": true,
     "sourceRevision": "11187",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "the-bone-doctor",
@@ -1658,7 +1768,7 @@
     "acquisition": "dlc",
     "obtainable": true,
     "sourceRevision": "11199",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "the-bone-mason",
@@ -1669,7 +1779,7 @@
     "acquisition": "dlc",
     "obtainable": true,
     "sourceRevision": "11200",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "the-centipede",
@@ -1680,7 +1790,7 @@
     "acquisition": "event",
     "obtainable": true,
     "sourceRevision": "11216",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "the-concubine",
@@ -1691,7 +1801,7 @@
     "acquisition": "dlc",
     "obtainable": true,
     "sourceRevision": "11617",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "the-conspirator",
@@ -1702,7 +1812,7 @@
     "acquisition": "dlc",
     "obtainable": true,
     "sourceRevision": "10217",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "the-cook",
@@ -1713,7 +1823,7 @@
     "acquisition": "event",
     "obtainable": true,
     "sourceRevision": "14930",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "the-cowl",
@@ -1724,7 +1834,18 @@
     "acquisition": "dlc",
     "obtainable": true,
     "sourceRevision": "11135",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
+  },
+  {
+    "id": "the-dark-friar",
+    "name": "The Dark Friar",
+    "description": "For 700 years, the friars of his order have guided people to their Truth. But Corrupted students require a different kind of lesson. Now, while inflicting his sacred knowledge upon the Hunt, Friar Daniel hammers his lessons home with a bullet, or a chain-wrapped fist.",
+    "portrait": "the-dark-friar",
+    "source": "Blood Testament Event",
+    "acquisition": "event",
+    "obtainable": true,
+    "sourceRevision": "17176",
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "the-drowned-kid",
@@ -1735,7 +1856,7 @@
     "acquisition": "blood-bonds",
     "obtainable": true,
     "sourceRevision": "11188",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "the-drowned-rat",
@@ -1746,7 +1867,7 @@
     "acquisition": "blood-bonds",
     "obtainable": true,
     "sourceRevision": "11189",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "the-empress",
@@ -1756,8 +1877,8 @@
     "source": "Web of the Empress Event",
     "acquisition": "event",
     "obtainable": true,
-    "sourceRevision": "11830",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "sourceRevision": "17262",
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "the-exile",
@@ -1768,7 +1889,7 @@
     "acquisition": "event",
     "obtainable": true,
     "sourceRevision": "14929",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "the-fang-shearer",
@@ -1779,7 +1900,7 @@
     "acquisition": "event",
     "obtainable": true,
     "sourceRevision": "13079",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "the-fool-fugitive",
@@ -1789,8 +1910,8 @@
     "source": "Judgement of The Fool Event",
     "acquisition": "event",
     "obtainable": true,
-    "sourceRevision": "11351",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "sourceRevision": "16416",
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "the-fool-outlaw",
@@ -1800,8 +1921,8 @@
     "source": "Judgement of The Fool Event",
     "acquisition": "event",
     "obtainable": true,
-    "sourceRevision": "11351",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "sourceRevision": "16416",
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "the-foxhound",
@@ -1812,7 +1933,7 @@
     "acquisition": null,
     "obtainable": null,
     "sourceRevision": "14938",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "the-gunslinger",
@@ -1823,7 +1944,7 @@
     "acquisition": "dlc",
     "obtainable": true,
     "sourceRevision": "10220",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "the-hanged-man",
@@ -1833,8 +1954,8 @@
     "source": "Web of the Empress Event",
     "acquisition": "event",
     "obtainable": true,
-    "sourceRevision": "11607",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "sourceRevision": "17403",
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "the-headsman",
@@ -1845,7 +1966,7 @@
     "acquisition": "event",
     "obtainable": true,
     "sourceRevision": "11602",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "the-highwayman",
@@ -1856,7 +1977,7 @@
     "acquisition": "blood-bonds",
     "obtainable": true,
     "sourceRevision": "15824",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "the-hornback",
@@ -1867,7 +1988,7 @@
     "acquisition": "blood-bonds",
     "obtainable": true,
     "sourceRevision": "10222",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "the-hyena",
@@ -1878,7 +1999,7 @@
     "acquisition": "dlc",
     "obtainable": true,
     "sourceRevision": "12700",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "the-infected",
@@ -1889,7 +2010,7 @@
     "acquisition": "twitch-drop",
     "obtainable": true,
     "sourceRevision": "10224",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "the-ironclad",
@@ -1899,8 +2020,8 @@
     "source": "It Takes a Rogue DLC",
     "acquisition": "dlc",
     "obtainable": true,
-    "sourceRevision": "15251",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "sourceRevision": "17173",
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "the-kid",
@@ -1911,7 +2032,7 @@
     "acquisition": "dlc",
     "obtainable": true,
     "sourceRevision": "11188",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "the-mercenary",
@@ -1921,8 +2042,8 @@
     "source": "Twice a Renegade DLC",
     "acquisition": "dlc",
     "obtainable": true,
-    "sourceRevision": "15963",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "sourceRevision": "17348",
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "the-miko",
@@ -1933,7 +2054,7 @@
     "acquisition": "dlc",
     "obtainable": true,
     "sourceRevision": "11202",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "the-moorhound",
@@ -1944,7 +2065,7 @@
     "acquisition": "dlc",
     "obtainable": true,
     "sourceRevision": "10227",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "the-mountain-man",
@@ -1955,7 +2076,7 @@
     "acquisition": "blood-bonds",
     "obtainable": true,
     "sourceRevision": "14931",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "the-night-acolyte",
@@ -1965,8 +2086,8 @@
     "source": "300 Blood Bonds",
     "acquisition": "blood-bonds",
     "obtainable": true,
-    "sourceRevision": "11612",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "sourceRevision": "16974",
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "the-night-mother",
@@ -1977,7 +2098,7 @@
     "acquisition": "blood-bonds",
     "obtainable": true,
     "sourceRevision": "10230",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "the-night-seer",
@@ -1987,8 +2108,8 @@
     "source": "300 Blood Bonds",
     "acquisition": "blood-bonds",
     "obtainable": true,
-    "sourceRevision": "10231",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "sourceRevision": "16973",
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "the-ol-cowpoke",
@@ -1999,7 +2120,7 @@
     "acquisition": null,
     "obtainable": null,
     "sourceRevision": "14943",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "the-pale-judge",
@@ -2009,8 +2130,8 @@
     "source": "Judgement of The Fool Event",
     "acquisition": "event",
     "obtainable": true,
-    "sourceRevision": "11136",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "sourceRevision": "16424",
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "the-penitent",
@@ -2021,7 +2142,7 @@
     "acquisition": "dlc",
     "obtainable": true,
     "sourceRevision": "11593",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "the-phantom",
@@ -2032,7 +2153,7 @@
     "acquisition": "dlc",
     "obtainable": true,
     "sourceRevision": "10234",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "the-prescient",
@@ -2043,7 +2164,7 @@
     "acquisition": "dlc",
     "obtainable": true,
     "sourceRevision": "11597",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "the-prodigal-daughter",
@@ -2054,7 +2175,7 @@
     "acquisition": "dlc",
     "obtainable": true,
     "sourceRevision": "14932",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "the-prodigal-son",
@@ -2065,7 +2186,18 @@
     "acquisition": "dlc",
     "obtainable": true,
     "sourceRevision": "14933",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
+  },
+  {
+    "id": "the-protegee",
+    "name": "The Protegee",
+    "description": "After a lifetime of hiding her monstrous tendencies in plain sight, Sophie Laurent was thrilled to catch the eye of someone as powerful and dangerous as Lynch. Now, with blood newly laced with Corruption, she’d rather die than disappoint her mentor like those who came before her.",
+    "portrait": "the-protegee",
+    "source": "Bound by Blood DLC",
+    "acquisition": "dlc",
+    "obtainable": true,
+    "sourceRevision": "17088",
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "the-rat",
@@ -2076,7 +2208,7 @@
     "acquisition": "dlc",
     "obtainable": true,
     "sourceRevision": "11189",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "the-reaper",
@@ -2087,7 +2219,7 @@
     "acquisition": "dlc",
     "obtainable": true,
     "sourceRevision": "11613",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "the-rednecks-daughter",
@@ -2097,8 +2229,8 @@
     "source": "700 Blood Bonds",
     "acquisition": "blood-bonds",
     "obtainable": true,
-    "sourceRevision": "11192",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "sourceRevision": "17070",
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "the-reptilian",
@@ -2109,7 +2241,7 @@
     "acquisition": "dlc",
     "obtainable": true,
     "sourceRevision": "11616",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "the-researcher",
@@ -2119,8 +2251,8 @@
     "source": "The Researcher DLC",
     "acquisition": "dlc",
     "obtainable": true,
-    "sourceRevision": "14947",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "sourceRevision": "16856",
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "the-revenant",
@@ -2131,7 +2263,7 @@
     "acquisition": "dlc",
     "obtainable": true,
     "sourceRevision": "13632",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "the-reverend",
@@ -2141,8 +2273,8 @@
     "source": "600 Blood Bonds",
     "acquisition": "blood-bonds",
     "obtainable": true,
-    "sourceRevision": "12880",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "sourceRevision": "16982",
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "the-ronin",
@@ -2153,7 +2285,7 @@
     "acquisition": "dlc",
     "obtainable": true,
     "sourceRevision": "11594",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "the-royal-phantom",
@@ -2164,7 +2296,7 @@
     "acquisition": "blood-bonds",
     "obtainable": true,
     "sourceRevision": "10234",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "the-scaled-ward",
@@ -2175,7 +2307,7 @@
     "acquisition": "story-challenge",
     "obtainable": true,
     "sourceRevision": "11142",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "the-scaled-warrior",
@@ -2186,7 +2318,7 @@
     "acquisition": "blood-bonds",
     "obtainable": true,
     "sourceRevision": "11142",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "the-scarecrow",
@@ -2197,7 +2329,7 @@
     "acquisition": "blood-bonds",
     "obtainable": true,
     "sourceRevision": "13119",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "the-sharpshooter",
@@ -2207,8 +2339,8 @@
     "source": "Post Malone's Murder Circus Encore Event",
     "acquisition": "event",
     "obtainable": true,
-    "sourceRevision": "13092",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "sourceRevision": "17174",
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "the-shroud",
@@ -2219,7 +2351,7 @@
     "acquisition": "event",
     "obtainable": true,
     "sourceRevision": "6336",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "the-skinflint",
@@ -2230,7 +2362,7 @@
     "acquisition": "event",
     "obtainable": true,
     "sourceRevision": "12702",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "the-skinned",
@@ -2241,7 +2373,7 @@
     "acquisition": "story-challenge",
     "obtainable": true,
     "sourceRevision": "11609",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "the-skinner",
@@ -2252,7 +2384,7 @@
     "acquisition": "blood-bonds",
     "obtainable": true,
     "sourceRevision": "11609",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "the-sovereign",
@@ -2263,7 +2395,7 @@
     "acquisition": "dlc",
     "obtainable": true,
     "sourceRevision": "11155",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "the-spinning-blade",
@@ -2274,7 +2406,7 @@
     "acquisition": "blood-bonds",
     "obtainable": true,
     "sourceRevision": "12703",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "the-spirited",
@@ -2285,7 +2417,7 @@
     "acquisition": "blood-bonds",
     "obtainable": true,
     "sourceRevision": "13633",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "the-statesman",
@@ -2296,7 +2428,7 @@
     "acquisition": "event",
     "obtainable": true,
     "sourceRevision": "16275",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "the-strongman",
@@ -2307,7 +2439,7 @@
     "acquisition": "event",
     "obtainable": true,
     "sourceRevision": "12891",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "the-third-brother",
@@ -2318,7 +2450,7 @@
     "acquisition": "story-challenge",
     "obtainable": true,
     "sourceRevision": "14934",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "the-third-son",
@@ -2329,7 +2461,7 @@
     "acquisition": "event",
     "obtainable": true,
     "sourceRevision": "14934",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "the-turncoat",
@@ -2340,7 +2472,7 @@
     "acquisition": "dlc",
     "obtainable": true,
     "sourceRevision": "15247",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "the-viper-frenzy",
@@ -2351,7 +2483,7 @@
     "acquisition": "event",
     "obtainable": true,
     "sourceRevision": "11600",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "the-viper-onset",
@@ -2362,7 +2494,7 @@
     "acquisition": "event",
     "obtainable": true,
     "sourceRevision": "11600",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "the-viper-rise",
@@ -2373,7 +2505,7 @@
     "acquisition": "event",
     "obtainable": true,
     "sourceRevision": "11600",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "the-viper-surge",
@@ -2384,7 +2516,7 @@
     "acquisition": "event",
     "obtainable": true,
     "sourceRevision": "11600",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "the-waldmann",
@@ -2395,7 +2527,7 @@
     "acquisition": "blood-bonds",
     "obtainable": true,
     "sourceRevision": "10254",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "the-wayfarer",
@@ -2406,7 +2538,7 @@
     "acquisition": "event",
     "obtainable": true,
     "sourceRevision": "14936",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "the-waymaker",
@@ -2417,7 +2549,7 @@
     "acquisition": "story-challenge",
     "obtainable": true,
     "sourceRevision": "14936",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "the-witch-hunter",
@@ -2427,8 +2559,8 @@
     "source": "They Came From Salem DLC",
     "acquisition": "dlc",
     "obtainable": true,
-    "sourceRevision": "11146",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "sourceRevision": "16972",
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "thirteenth-mate",
@@ -2439,7 +2571,7 @@
     "acquisition": "event",
     "obtainable": true,
     "sourceRevision": "8064",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "thorn-wreath",
@@ -2450,7 +2582,7 @@
     "acquisition": "event",
     "obtainable": true,
     "sourceRevision": "10256",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "tonya-wegman",
@@ -2461,7 +2593,7 @@
     "acquisition": "blood-bonds",
     "obtainable": true,
     "sourceRevision": "10257",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "trapper-buckshot",
@@ -2472,7 +2604,7 @@
     "acquisition": "dlc",
     "obtainable": true,
     "sourceRevision": "11147",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "trapper-snare",
@@ -2483,7 +2615,7 @@
     "acquisition": "dlc",
     "obtainable": true,
     "sourceRevision": "11148",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "umpires-bane",
@@ -2494,7 +2626,7 @@
     "acquisition": "twitch-drop",
     "obtainable": true,
     "sourceRevision": "11610",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "union-suit-red",
@@ -2505,7 +2637,7 @@
     "acquisition": "dark-tribute",
     "obtainable": true,
     "sourceRevision": "10261",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "union-suit-white",
@@ -2516,7 +2648,7 @@
     "acquisition": "dark-tribute",
     "obtainable": true,
     "sourceRevision": "10261",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "vaquero",
@@ -2527,7 +2659,7 @@
     "acquisition": "blood-bonds",
     "obtainable": true,
     "sourceRevision": "10262",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "vinson-hayes",
@@ -2538,7 +2670,7 @@
     "acquisition": "bloodline",
     "obtainable": true,
     "sourceRevision": "15839",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "wayward-helmsman",
@@ -2549,7 +2681,7 @@
     "acquisition": "event",
     "obtainable": true,
     "sourceRevision": "13083",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "weird-sister",
@@ -2560,7 +2692,7 @@
     "acquisition": "dlc",
     "obtainable": true,
     "sourceRevision": "10264",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "welder-flame",
@@ -2571,7 +2703,7 @@
     "acquisition": "blood-bonds",
     "obtainable": true,
     "sourceRevision": "14248",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "welder-torch",
@@ -2582,7 +2714,7 @@
     "acquisition": "blood-bonds",
     "obtainable": true,
     "sourceRevision": "14249",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "wight-raven",
@@ -2593,7 +2725,7 @@
     "acquisition": "blood-bonds",
     "obtainable": true,
     "sourceRevision": "11195",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "willa-thomas",
@@ -2604,7 +2736,7 @@
     "acquisition": "prestige",
     "obtainable": true,
     "sourceRevision": "14937",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "winky",
@@ -2615,7 +2747,7 @@
     "acquisition": "event",
     "obtainable": true,
     "sourceRevision": "12705",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "worm-bite",
@@ -2626,7 +2758,7 @@
     "acquisition": "blood-bonds",
     "obtainable": true,
     "sourceRevision": "11152",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "zachary-jones",
@@ -2637,7 +2769,7 @@
     "acquisition": "prestige",
     "obtainable": true,
     "sourceRevision": "10270",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "zhong-kui",
@@ -2648,7 +2780,7 @@
     "acquisition": "dlc",
     "obtainable": true,
     "sourceRevision": "11209",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   },
   {
     "id": "zhuge-liu",
@@ -2659,6 +2791,6 @@
     "acquisition": "blood-bonds",
     "obtainable": true,
     "sourceRevision": "11153",
-    "ingestedAt": "2026-08-11T00:15:01.470Z"
+    "ingestedAt": "2026-12-15T21:47:41.647Z"
   }
 ]

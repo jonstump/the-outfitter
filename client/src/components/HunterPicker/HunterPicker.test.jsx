@@ -8,13 +8,13 @@ import HunterPicker from "./HunterPicker.jsx";
 // REQ "Favorite Hunters", SPEC-0003 REQ "Focus Management", SPEC-0003 REQ "Keyboard
 // Navigation"
 //
-// A five-entry fixture roster stands in for the 242. Two entries share a name prefix so
+// A five-entry fixture roster stands in for the 254. Two entries share a name prefix so
 // the free-text filter has something to actually narrow, and one has a null `acquisition`
 // and a null `obtainable` — the two live entries that shape do exist for, and the reason
 // the filters need an explicit Unknown bucket rather than dropping them.
 // The specifier must resolve to the SAME file `client/src/data/hunters.js` imports — the
 // repo-root `data/hunters.json`, not a client-workspace path. If the two ever disagree the
-// mock silently stops applying and this suite quietly runs against the real 242-hunter
+// mock silently stops applying and this suite quietly runs against the real 254-hunter
 // roster instead of the five below.
 // "bad-hand"'s `obtainable: false` is deliberately synthetic (issue #388, #127).
 // `deriveObtainable` (scripts/scrape-hunters.mjs) can currently only emit `true` or `null` —
@@ -290,7 +290,7 @@ describe("HunterPicker favorites", () => {
 
     // A real <button>, so Enter and Space activate it natively — fireEvent.click is what
     // jsdom gives us for that activation, and it is reached by the grid's arrow keys
-    // (asserted in the keyboard suite) rather than by 242 Tab stops.
+    // (asserted in the keyboard suite) rather than by 254 Tab stops.
     fireEvent.click(favButton("bad-hand"));
     expect(onToggle).toHaveBeenCalledWith({
       hunterId: "bad-hand",
@@ -578,7 +578,7 @@ describe("HunterPicker focus and keyboard", () => {
     const options = tiles();
 
     // Roving tabindex: exactly one cell in the whole grid is tabbable, so Tab reaches the
-    // grid in one stop rather than walking 242 tiles and their 242 favorite buttons.
+    // grid in one stop rather than walking 254 tiles and their 254 favorite buttons.
     const tabbable = within(grid())
       .getAllByRole("gridcell")
       .flatMap((cell) => [cell, ...cell.querySelectorAll("button")])

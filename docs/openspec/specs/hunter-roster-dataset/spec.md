@@ -241,7 +241,7 @@ The card is therefore rendered at roughly **1.9× upscale**. This SHALL be treat
 
 ### Requirement: Portrait Payload Budget
 
-Portraits are the heaviest assets this application ships. The roster is **242 hunters**, so a per-asset budget alone is not a budget — it is a per-asset budget multiplied by the roster.
+Portraits are the heaviest assets this application ships. The roster is **254 hunters** (242 when written; 2026-12-15 refresh), so a per-asset budget alone is not a budget — it is a per-asset budget multiplied by the roster.
 
 *(amended 2026-08-10; implemented in #147 — the per-size ceilings are replaced by a single per-asset ceiling, since there is now one asset per hunter)*
 

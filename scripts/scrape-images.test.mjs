@@ -872,18 +872,19 @@ test("image coverage: every catalog row has art, and no file is orphaned", async
 
 // Governing: SPEC-0004, SPEC-0001, issue #389. Related: #147.
 //
-// The fifth on-disk coverage tree — hunter portraits, 242 of the 498 committed image files
-// (2.49 MB), the largest single tree and previously the only one with NO on-disk test. Every
+// The fifth on-disk coverage tree — hunter portraits, 253 of the 532 committed image files
+// (2.72 MB, 2026-12-15; 242 of 498 and 2.49 MB when written), the largest single tree and previously the only one with NO on-disk test. Every
 // hunter-scraper filesystem test up to this point uses an in-memory fake; this is the one place
 // that reads the real directory, same as the four-tree test above and for the same reason: the
 // failure mode is a missing or misnamed FILE, so a fixture would test the wrong thing.
 //
 // #147 deleted all 242 `-thumb` files and a human caught it, not a test — this closes that gap.
 //
-// Keyed on the dataset's own `portrait` field, NOT `slugify(name)`: three roster entries'
-// `portrait` differs from `slugify(name)` (e.g. "The Statesman: Desolation's Delegate" carries
-// portrait "desolations-delegate", not the full slugified title), so keying on the slug would
-// produce three false failures. Keyed on `.avif`, the format every hunter portrait is encoded
+// Keyed on the dataset's own `portrait` field, NOT `slugify(name)`: two roster entries'
+// `portrait` differs from `slugify(name)` ("Union Suit: Red Drawers" carries portrait
+// "union-suit-red", and "Union Suit: Sunday Best" carries "union-suit-white"), so keying on the
+// slug would produce two false failures. It was three until the wiki relabelled "The Statesman:
+// Desolation's Delegate" as "Desolation's Delegate" (2026-12-15), whose slug now matches. Keyed on `.avif`, the format every hunter portrait is encoded
 // to (unlike the four trees above, which keep their scraped extension) — every file under this
 // directory is `.avif` today, and the strip-any-extension comparison below would silently accept
 // a stray `.png` if one were ever added, so this test would not catch a format regression, only

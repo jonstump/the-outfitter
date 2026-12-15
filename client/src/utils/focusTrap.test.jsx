@@ -44,7 +44,7 @@ function Harness(props) {
 describe("focusableWithin", () => {
   it("skips elements parked out of the tab order by a roving tabindex", () => {
     // The picker grid puts tabindex="-1" on every option but the active one; Tab must land
-    // on that single option rather than walking all 242.
+    // on that single option rather than walking all 254.
     render(<Dialog />);
     const names = focusableWithin(screen.getByRole("dialog")).map((el) => el.textContent);
     expect(names).toEqual(["First", "Last"]);

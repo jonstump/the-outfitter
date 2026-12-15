@@ -30,21 +30,21 @@ describe("the generated hunter dataset", () => {
 // would break stored `hunterId` references and contradicts the id/name divergence
 // SPEC-0004 sanctions (docs/openspec/specs/hunter-roster-dataset/spec.md, "A renamed
 // hunter keeps its id") — so this pins `HUNTERS_BY_NAME`, the consumption-seam fix, instead.
+//
+// UPDATED 2026-12-15: the wiki relabelled the variant to plain "Desolation's Delegate" (page revision
+// unchanged at 16275; the gallery label is the scrape's authoritative display name), and with that
+// id order now equals name order for EVERY live entry. So the live-data tests below can no longer
+// catch a regression of #387 — `HUNTERS_BY_NAME = [...HUNTERS]` would pass them all (#539 review).
+// What still guards #387 is HunterPicker.test.jsx, whose fixture roster lists its entries out of
+// alphabetical order on purpose. The adjacency test that lived here was retired with the rename:
+// adjacency was only ever a consequence of the shared name prefix, and the picker now files the
+// variant under D, exactly as the wiki does.
 describe("HUNTERS_BY_NAME", () => {
-  it("orders every one of the 242 entries alphabetically by name", () => {
+  it("orders every one of the 254 entries alphabetically by name", () => {
     expect(HUNTERS_BY_NAME).toHaveLength(HUNTERS.length);
     const names = HUNTERS_BY_NAME.map((h) => h.name);
     const expected = [...names].sort((a, b) => a.localeCompare(b));
     expect(names).toEqual(expected);
-  });
-
-  it("keeps the-statesman and desolations-delegate adjacent", () => {
-    const ids = HUNTERS_BY_NAME.map((h) => h.id);
-    const i = ids.indexOf("the-statesman");
-    const j = ids.indexOf("desolations-delegate");
-    expect(i).toBeGreaterThanOrEqual(0);
-    expect(j).toBeGreaterThanOrEqual(0);
-    expect(Math.abs(i - j)).toBe(1);
   });
 
   it("carries the same set of entries as HUNTERS — reordered, not filtered or re-keyed", () => {
@@ -55,9 +55,11 @@ describe("HUNTERS_BY_NAME", () => {
   // still resolves the same entry whether looked up via HUNTERS or the name-ordered view.
   it("leaves hunterId lookups (hunterFor / hunterNameFor) unaffected — ids are untouched", () => {
     expect(hunterFor("the-statesman")?.name).toBe("The Statesman");
-    expect(hunterFor("desolations-delegate")?.name).toBe("The Statesman: Desolation's Delegate");
+    // The id survived the wiki's 2026-12-15 relabel untouched — SPEC-0004 "A renamed hunter keeps
+    // its id" — so a stored hunterId still resolves; only the displayed name moved.
+    expect(hunterFor("desolations-delegate")?.name).toBe("Desolation's Delegate");
     expect(hunterNameFor("the-statesman")).toBe("The Statesman");
-    expect(hunterNameFor("desolations-delegate")).toBe("The Statesman: Desolation's Delegate");
+    expect(hunterNameFor("desolations-delegate")).toBe("Desolation's Delegate");
   });
 });
 
@@ -68,7 +70,8 @@ describe("HUNTERS_BY_NAME", () => {
 // — `false` requires `acquisition === "mythic"`, and no stored `source` in the live scrape
 // matches `/\bmythic\b/i`. Two audit passes (docs/audits/adversarial-data-qa-2026-08-14.md,
 // finding S4-F4) re-derived the domain over all 242 entries and found it exactly
-// {true: 240, null: 2, false: 0}. Whether it SHOULD be able to produce `false` is #127's
+// {true: 240, null: 2, false: 0}; the 2026-12-15 refresh made it {true: 251, null: 3, false: 0}
+// (Midnight's Shadow's page has no Source row). Whether it SHOULD be able to produce `false` is #127's
 // open question, not settled here — this test only pins what the generated dataset
 // actually contains today, so it fails loudly the moment a re-scrape (or a #127 fix)
 // changes that, which is precisely the event #127 is deciding about.

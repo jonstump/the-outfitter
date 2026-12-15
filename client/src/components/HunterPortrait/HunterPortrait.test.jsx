@@ -7,10 +7,12 @@ import { portraitSources } from "../../data/hunters.js";
 // Compatibility", SPEC-0003 REQ "Hunter Dataset Consumption Contract"
 //
 // EVERY case in this file is synthesized, and that is not laziness — it is forced.
-// The shipped roster has 242 entries, all with a non-null `portrait`, and all 242 assets
-// exist on disk. So "portrait missing" and "hunterId absent from the dataset" have no live
-// data that can reach them, while being exactly the paths the spec requires to degrade
-// gracefully. Untestable-against-real-data is precisely when a fixture earns its place.
+// The shipped roster has 254 entries. Until 2026-12-15 every one had a non-null `portrait`;
+// since then exactly one does not (`plague-doctor-plague-surgeon`, whose wiki tab has no art
+// yet), and every non-null portrait's asset exists on disk. So "portrait missing" has one
+// live entry today, which will lose that status as soon as the wiki adds its art, and
+// "hunterId absent from the dataset" has none at all — while both are exactly the paths the
+// spec requires to degrade gracefully. Untestable-against-real-data is precisely when a fixture earns its place.
 //
 // The mock is on hunters.JSON, not on hunters.js: the real seam logic (slug -> path
 // derivation, the empty-array cases) is the thing under test, so mocking the module that
@@ -122,7 +124,7 @@ describe("HunterPortrait degradation", () => {
 });
 
 describe("HunterPortrait loading and origin", () => {
-  it("defers the fetch by default, so a 242-tile picker loads what was scrolled to", () => {
+  it("defers the fetch by default, so a 254-tile picker loads what was scrolled to", () => {
     const { container } = render(<HunterPortrait hunterId="one-asset" />);
     expect(container.querySelector("img")).toHaveAttribute("loading", "lazy");
   });

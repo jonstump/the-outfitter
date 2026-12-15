@@ -5,7 +5,7 @@
 // Default Past a Threshold", SPEC-0003 REQ "Focus Management", SPEC-0003 REQ "Keyboard
 // Navigation", SPEC-0003 Accessibility "The Favorites Section Is Exposed, Not Merely Drawn"
 //
-// 242 hunters. Four properties follow from that number and none of them are refinements:
+// 254 hunters. Four properties follow from that number and none of them are refinements:
 //
 //   Filtering is functional.  A free-text name filter plus acquisition/obtainable. The
 //     name filter carries the design — the three largest acquisition buckets hold 72% of
@@ -20,7 +20,7 @@
 // The picker is a modal dialog rather than the inline section the design handoff sketches
 // (§5). Two reasons: SPEC-0003 "Focus Management" requires a trap, focus-in, and
 // focus-return, which are dialog semantics and read as a bug on an inline region a user can
-// still tab past; and an inline 242-tile grid inside the roster panel buries the roster it
+// still tab past; and an inline 254-tile grid inside the roster panel buries the roster it
 // is being chosen for. The create-list form around it stays inline exactly as designed.
 //
 // ---------------------------------------------------------------------------------------
@@ -166,7 +166,7 @@ export default function HunterPicker({
   // the sort order. The server's data file has no field for it.
   const [favoritesOnly, setFavoritesOnly] = useState(() => favoritesOnlyDefault(favored.size));
   // Roving tabindex: exactly one cell is tabbable at a time, so Tab reaches the grid in one
-  // stop instead of walking 242 tiles, and the arrow keys do the navigating within it.
+  // stop instead of walking 254 tiles, and the arrow keys do the navigating within it.
   const [activeRow, setActiveRow] = useState(0);
   const [activeCol, setActiveCol] = useState(0);
 
@@ -192,7 +192,7 @@ export default function HunterPicker({
     if (noFavorites) setFavoritesOnly(false);
   }, [noFavorites]);
 
-  // 242 entries filtered on every keystroke; memoised on the inputs it reads. `sections`
+  // 254 entries filtered on every keystroke; memoised on the inputs it reads. `sections`
   // arrives with empty groups already dropped, so mapping over it faithfully is what
   // satisfies "a section with no members SHALL be omitted rather than rendered as an empty
   // heading" — there is no empty-check to forget here.
@@ -513,7 +513,7 @@ export default function HunterPicker({
         </div>
 
         {/* Offered unconditionally so the feature is discoverable, but inert until there is
-            something to filter TO: with nothing favorited it would narrow 242 hunters to
+            something to filter TO: with nothing favorited it would narrow 254 hunters to
             zero, which is exactly the empty picker SPEC-0003 forbids. The hint says so
             rather than leaving a control that appears broken. */}
         <div className="hp-fav-only-row">
@@ -625,7 +625,7 @@ export default function HunterPicker({
                                 "Consumption Contract Compatibility". No size is passed:
                                 the tile asks for the hunter's one portrait. It used to ask
                                 for a `-thumb` companion that #147 deleted, which made every
-                                one of these 242 tiles issue a 404 before falling back. */}
+                                one of these 254 tiles issue a 404 before falling back. */}
                             <HunterPortrait hunterId={h.id} alt="" />
                           </span>
                           <span className="hp-tile-name">{h.name}</span>
@@ -634,7 +634,7 @@ export default function HunterPicker({
                         <div role="gridcell" className="hp-fav-cell">
                           {/* The accessible name carries BOTH the action and the hunter, per
                               SPEC-0003's rule for icon-only controls — "Favorite The Rat",
-                              not a bare star repeated 242 times. aria-pressed carries the
+                              not a bare star repeated 254 times. aria-pressed carries the
                               state, so the glyph is decoration and is hidden. */}
                           <button
                             type="button"

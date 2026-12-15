@@ -172,7 +172,7 @@ describe("explicit source chain (SPEC-0003 portraits)", () => {
   });
 
   it("defers loading only when asked", () => {
-    // 242 picker tiles must load what was scrolled to; a handful of item rows should not
+    // 254 picker tiles must load what was scrolled to; a handful of item rows should not
     // pay the deferral cost, so eager stays the default.
     const { container: lazy } = render(
       <ItemThumb sources={["/a.avif"]} name="x" alt="" svgPath={SVG_PATH} loading="lazy" />
