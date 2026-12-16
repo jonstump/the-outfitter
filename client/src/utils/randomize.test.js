@@ -5,6 +5,7 @@ import { fromData, toData } from "./loadoutCodec.js";
 
 import { TRAIT_MAX } from "./calc.js";
 import { randomizeLoadout } from "./randomize.js";
+import { seededRng } from "../test/seededRng.js";
 
 // Governing: issue #26 (randomize.js's loadout shape must match what the store
 // accepts and the new catalog tuple shapes it reads)
@@ -153,5 +154,52 @@ describe("randomizeLoadout", () => {
     // Most catalog weapons have one ammo slot, so 50 loadouts all but guarantee one;
     // if not, the slot-1 assertion above never ran.
     expect(sawOneSlotWeapon).toBe(true);
+  });
+
+  // Governing: ADR-0010, SPEC-0008 REQ "Randomness Is Injectable and Reproducible"
+  //
+  // Only reproducibility is asserted — never an exact build for an exact seed. A
+  // pinned build would break on the next generator rewrite; equality between two
+  // identically seeded runs survives it.
+  describe("injectable rng", () => {
+    const optionSets = [
+      { blocked: [] },
+      { blocked: [0, 3] },
+      // budgetOn exercises the retry loop, so every retry must draw from rng too.
+      { blocked: [], budgetOn: true, budget: 150 },
+      { blocked: [2], budgetOn: true, budget: 400, upBudgetOn: true, upBudget: 5 },
+    ];
+
+    it("returns deeply equal builds for two generators seeded identically", () => {
+      for (const opts of optionSets) {
+        for (const seed of [1, 42, 20261216]) {
+          const a = randomizeLoadout({ ...opts, rng: seededRng(seed) });
+          const b = randomizeLoadout({ ...opts, rng: seededRng(seed) });
+          expect(a).toEqual(b);
+        }
+      }
+    });
+
+    it("actually draws from the injected rng (so equality above is not vacuous)", () => {
+      for (const opts of optionSets) {
+        const inner = seededRng(7);
+        let calls = 0;
+        const counting = () => {
+          calls++;
+          return inner();
+        };
+        randomizeLoadout({ ...opts, rng: counting });
+        expect(calls).toBeGreaterThan(0);
+      }
+    });
+
+    it("uses the injected rng for every draw: a constant rng yields a constant build", () => {
+      // If any draw bypassed rng, repeated calls with the same constant would vary.
+      const opts = { blocked: [], budgetOn: true, budget: 150 };
+      const first = randomizeLoadout({ ...opts, rng: () => 0.5 });
+      for (let k = 0; k < 20; k++) {
+        expect(randomizeLoadout({ ...opts, rng: () => 0.5 })).toEqual(first);
+      }
+    });
   });
 });
