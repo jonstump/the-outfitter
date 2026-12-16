@@ -193,12 +193,16 @@ describe("randomizeLoadout", () => {
       }
     });
 
-    it("uses the injected rng for every draw: a constant rng yields a constant build", () => {
-      // If any draw bypassed rng, repeated calls with the same constant would vary.
+    it("a constant rng yields a constant build", () => {
+      // If a draw bypassed rng, repeated calls with the same constant would vary.
+      // Two constants: 0.5 skips the 30% ammo roll, so the ammo-id draw never
+      // runs; 0.1 passes it, so that draw is exercised too.
       const opts = { blocked: [], budgetOn: true, budget: 150 };
-      const first = randomizeLoadout({ ...opts, rng: () => 0.5 });
-      for (let k = 0; k < 20; k++) {
-        expect(randomizeLoadout({ ...opts, rng: () => 0.5 })).toEqual(first);
+      for (const c of [0.5, 0.1]) {
+        const first = randomizeLoadout({ ...opts, rng: () => c });
+        for (let k = 0; k < 20; k++) {
+          expect(randomizeLoadout({ ...opts, rng: () => c })).toEqual(first);
+        }
       }
     });
   });
