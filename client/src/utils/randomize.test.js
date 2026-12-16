@@ -128,11 +128,11 @@ describe("randomizeLoadout", () => {
   });
 
   // Governing: SPEC-0008 REQ "The Returned Payload Is Store-Acceptable" (amended
-  // 2026-12-15 to the SPEC-0010 two-slot id contract), Scenario "A one-slot weapon never
-  // fills its second ammo slot". #211 rewrites this generator; this pins the shape it must
-  // keep: `ammo` is exactly two entries, the legacy integer `a` is never emitted, and a
-  // weapon with a single ammo slot leaves slot 1 empty.
-  it("emits the two-slot ammo shape and never fills a one-slot weapon's second slot", () => {
+  // 2026-12-15 to the SPEC-0010 two-slot id contract), Scenario "A weapon never fills an
+  // ammo slot it does not have". #211 rewrites this generator; this pins the shape it must
+  // keep: `ammo` is exactly two entries, the legacy integer `a` is never emitted, a weapon
+  // with one ammo slot leaves slot 1 empty, and a weapon with none leaves both empty.
+  it("emits the two-slot ammo shape and never fills a slot the weapon does not have", () => {
     let sawOneSlotWeapon = false;
     for (let k = 0; k < 50; k++) {
       const r = randomizeLoadout({ blocked: [] });
@@ -142,10 +142,12 @@ describe("randomizeLoadout", () => {
         expect(Array.isArray(w.ammo)).toBe(true);
         expect(w.ammo).toHaveLength(2);
         expect(typeof w.d).toBe("boolean");
-        if (ammoSlotsFor(WEAPONS[w.i][0]).count < 2) {
+        const { count } = ammoSlotsFor(WEAPONS[w.i][0]);
+        if (count < 2) {
           sawOneSlotWeapon = true;
           expect(w.ammo[1]).toBeNull();
         }
+        if (count === 0) expect(w.ammo[0]).toBeNull();
       }
     }
     // Most catalog weapons have one ammo slot, so 50 loadouts all but guarantee one;
