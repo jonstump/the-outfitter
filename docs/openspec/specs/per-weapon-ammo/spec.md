@@ -490,6 +490,11 @@ renamed in any of the four specs. Left below as a record of what was required, n
    gains a new per-pair shape. SPEC-0007 should record both.
 4. **SPEC-0009 REQ "A Pair Carries One Weapon's Ammo"** needs no change — it was written to hold
    under this model — but its version table stops at 4 and should be checked against what ships.
+5. **SPEC-0008 REQ "The Returned Payload Is Store-Acceptable"** — *missed from this list when it was
+   written, added 2026-12-15.* Its ammo field was still `-1` or an index into the drawn weapon's
+   `AMMO` class, although #344 had already moved the randomizer to this spec's two-slot id array.
+   Amended to that contract by PR #540, ahead of #211's generator rewrite. The four items above
+   were done via #348; this fifth one was not.
 
 ## Open Questions
 
