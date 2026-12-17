@@ -29,12 +29,12 @@ function place(equip, blocked, entry) {
   return true;
 }
 
-function attempt({ blockedArray, upBudgetOn, upBudget }) {
+function attempt({ blockedArray, upBudgetOn, upBudget, rng }) {
   const blocked = new Set(blockedArray || []);
   const upCap = upBudgetOn ? upBudget : Infinity;
 
   const traits = [];
-  if (Math.random() < 0.3) traits.push(QM);
+  if (rng() < 0.3) traits.push(QM);
   let upSpent = traits.reduce((a, id) => a + TRAITS.find((t) => t[0] === id)[2], 0);
   if (upSpent > upCap) {
     traits.length = 0;
@@ -49,7 +49,7 @@ function attempt({ blockedArray, upBudgetOn, upBudget }) {
   // is what bounds the loop, because Quartermaster may already be in `traits`.
   const nT = Math.min(RANDOM_TRAIT_COUNT, poolIds.length, Math.max(TRAIT_MAX - traits.length, 0));
   for (let k = 0; k < nT && poolIds.length; k++) {
-    const p = poolIds.splice(Math.floor(Math.random() * poolIds.length), 1)[0];
+    const p = poolIds.splice(Math.floor(rng() * poolIds.length), 1)[0];
     const up = TRAITS.find((t) => t[0] === p)[2];
     if (upSpent + up <= upCap) {
       traits.push(p);
@@ -66,10 +66,10 @@ function attempt({ blockedArray, upBudgetOn, upBudget }) {
   // makes the generator emit pairs, the same +1 the reducer/picker use gates here too and
   // the draw cannot silently exceed the cap.
   const w1c = WEAPONS.map((w, i) => i).filter((i) => weaponSize({ i, d: false }) <= cap - 1);
-  const i1 = w1c[Math.floor(Math.random() * w1c.length)];
+  const i1 = w1c[Math.floor(rng() * w1c.length)];
   const rem = cap - weaponSize({ i: i1, d: false });
   const w2c = WEAPONS.map((w, i) => i).filter((i) => weaponSize({ i, d: false }) <= rem);
-  const i2 = w2c.length ? w2c[Math.floor(Math.random() * w2c.length)] : null;
+  const i2 = w2c.length ? w2c[Math.floor(rng() * w2c.length)] : null;
   // Governing: ADR-0014, SPEC-0010 REQ "A Weapon Holds Up to Two Independently Chosen
   // Rounds", issue #344 (mirrors #384's original AMMO-lookup guard, now per-weapon-slot).
   //
@@ -82,8 +82,8 @@ function attempt({ blockedArray, upBudgetOn, upBudget }) {
     const slots = ammoSlotsFor(WEAPONS[i][0]);
     return [0, 1].map((slotIndex) => {
       const group = slotIndex < slots.count ? slots.groups[slotIndex] : null;
-      if (!group || !group.length || Math.random() >= 0.3) return null;
-      return group[Math.floor(Math.random() * group.length)].id;
+      if (!group || !group.length || rng() >= 0.3) return null;
+      return group[Math.floor(rng() * group.length)].id;
     });
   };
   const weapons = [{ i: i1, ammo: mkAmmo(i1), d: false }, i2 === null ? null : { i: i2, ammo: mkAmmo(i2), d: false }];
@@ -94,14 +94,14 @@ function attempt({ blockedArray, upBudgetOn, upBudget }) {
   const starter = { t: "T", i: TOOLS.findIndex((t) => t[0] === FIRST_AID_KIT) };
   if (!place(equip, blocked, starter)) return { weapons, equip, traits };
 
-  const n = Math.min(5 + Math.floor(Math.random() * 4), 8 - blocked.size);
+  const n = Math.min(5 + Math.floor(rng() * 4), 8 - blocked.size);
   let guard = 0;
   while (held(equip) < n && guard++ < EQUIP_FILL_GUARD) {
-    if (Math.random() < 0.5) {
-      const i = 1 + Math.floor(Math.random() * (TOOLS.length - 1));
+    if (rng() < 0.5) {
+      const i = 1 + Math.floor(rng() * (TOOLS.length - 1));
       if (i !== starter.i && !equip.some((e) => e && e.t === "T" && e.i === i)) place(equip, blocked, { t: "T", i });
     } else {
-      const i = Math.floor(Math.random() * CONS.length);
+      const i = Math.floor(rng() * CONS.length);
       const candidate = { t: "C", i };
       // Governing: ADR-0015 (four per cap category), SPEC-0008 (the generator obeys
       // the same cap). The SAME consAllowed predicate the reducer uses, so a random
@@ -126,11 +126,25 @@ function equipAsLoadout(equip) {
 // the per-category consumable cap, and — when `budgetOn` — retrying up to 80 times to
 // land at or under `budget`. `equip` is a full eight-cell grid (ADR-0009); blocked
 // positions stay holes.
-export function randomizeLoadout({ blocked, budgetOn, budget, upBudgetOn, upBudget }) {
-  let best = attempt({ blockedArray: blocked, upBudgetOn, upBudget });
+//
+// `rng` is a zero-argument function returning a float in [0, 1). Every random draw —
+// including each budget retry — routes through it, and it is threaded into `attempt`
+// as a parameter rather than held in module state, so the same `rng` sequence and the
+// same options yield a deeply equal build. Callers that omit it (randomizeThunk) get
+// the platform default (the parameter default below), unchanged.
+export function randomizeLoadout({
+  blocked,
+  budgetOn,
+  budget,
+  upBudgetOn,
+  upBudget,
+  // Governing: ADR-0010, SPEC-0008 REQ "Randomness Is Injectable and Reproducible"
+  rng = Math.random,
+}) {
+  let best = attempt({ blockedArray: blocked, upBudgetOn, upBudget, rng });
   if (budgetOn) {
     for (let k = 0; k < BUDGET_RETRY_ATTEMPTS; k++) {
-      const a = attempt({ blockedArray: blocked, upBudgetOn, upBudget });
+      const a = attempt({ blockedArray: blocked, upBudgetOn, upBudget, rng });
       if (totalCost(a) <= budget) {
         best = a;
         break;
