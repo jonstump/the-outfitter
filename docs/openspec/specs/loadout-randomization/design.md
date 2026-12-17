@@ -58,7 +58,7 @@ Related artifacts: ADR-0010 (the governing decision), SPEC-0007 (the catalog id 
 
 **Rationale**: It gives the coherence requirement a computable predicate, which is what makes the contract testable rather than aspirational. It also separates the two failure modes: an archetype whose pools cannot satisfy its own required traits fails validation at build time, while a generated build that carries an unsatisfied trait fails a seeded test. Without the map, both collapse into "the table looks wrong".
 
-The map's *contents* are a data question, not an architecture question. Initial membership — Fanning against single-action pistols, Levering against the lever-action Winfields, Bolt Thrower against bows and crossbows, Pitcher against throwables — needs review by someone who plays the game, and errors there are corrections rather than redesigns.
+The map's *contents* are a data question, not an architecture question. Initial membership — Fanning against single-action pistols, Levering against the lever-action Winfields, Bolt Thrower against crossbows, bomb launchers and bomb lances (corrected 2026-12-16 from "bows and crossbows", per the scraped trait text), Pitcher against throwables — needs review by someone who plays the game, and errors there are corrections rather than redesigns.
 
 **Alternatives considered**:
 - *Encode affinity implicitly in archetype pools*: the pools would carry the knowledge but nothing could assert it, so a mistake in a pool would produce exactly the incoherent build the capability exists to prevent, silently.

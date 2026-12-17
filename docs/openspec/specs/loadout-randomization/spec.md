@@ -13,11 +13,11 @@ Realizes [ADR-0010](../../../adrs/ADR-0010-archetype-driven-loadout-randomizer.m
 
 The defect this capability closes is structural, not a tuning problem. In `client/src/utils/randomize.js` traits are drawn at lines 27–49, before weapons are drawn at lines 51–59, so no pairing rule can exist at any price — Fanning cannot consult a weapon that has not been rolled yet. The observable result is builds that carry traits with nothing in the build to act on.
 
-Two secondary gaps are in scope because the primary one cannot be verified without them. `Math.random()` is called directly at ten sites, so no test can assert a coherence rule; and the dollar budget is 80 blind re-rolls that keep the cheapest miss while the UP cap is a greedy accept/skip with no retry, so a tight UP cap silently yields a shorter trait list rather than a cheaper build.
+Two secondary gaps are in scope because the primary one cannot be verified without them. `Math.random()` was called directly at ten sites, so no test could assert a coherence rule *(closed 2026-12-16 by #210: every draw now routes through an injected `rng`)*; and the dollar budget is 80 blind re-rolls that keep the cheapest miss while the UP cap is a greedy accept/skip with no retry, so a tight UP cap silently yields a shorter trait list rather than a cheaper build.
 
 *Line citations and the `Math.random()` count corrected 2026-08-13.* They were written against the pre-SPEC-0006 generator and read 18–27, 30–37, and "seven places"; the sparse-grid and per-category-cap work moved every one of them. The ordering defect they point at is unchanged — that is the premise of this capability, and it still holds.
 
-*Line citations drifted a second time after #344 (SPEC-0010's ammo rework), corrected 2026-08-17 per `/sdd:audit`.* Traits are now drawn at `randomize.js:36-58`, weapons at `:60-72` (this paragraph's own "27–49"/"51–59" was already the first correction's numbers, and #344 moved them again). The `Math.random()` count of ten still holds. The `Array(8).fill(null)` line cited elsewhere in this spec as line 63 is now `randomize.js:93`, and `EQUIP_FILL_GUARD`'s consultation is now `randomize.js:99` (declared at `:7`). See the corrected citations inline below.
+*Line citations drifted a second time after #344 (SPEC-0010's ammo rework), corrected 2026-08-17 per `/sdd:audit`.* Traits are now drawn at `randomize.js:36-58`, weapons at `:60-72` (this paragraph's own "27–49"/"51–59" was already the first correction's numbers, and #344 moved them again). The `Math.random()` count of ten held until #210 (2026-12-16), which routed all ten draws through the injected `rng`; the only `Math.random` left in `randomize.js` is that option's default. The `Array(8).fill(null)` line cited elsewhere in this spec as line 63 is now `randomize.js:93`, and `EQUIP_FILL_GUARD`'s consultation is now `randomize.js:99` (declared at `:7`). See the corrected citations inline below.
 
 **Scope.** The generator module (`client/src/utils/randomize.js`), a new archetype table, and a new trait-affinity map. Out of scope: the picker UI, the "Random loadout" button itself, the loadout wire format, and the saved-loadout API — this capability changes what the generator returns, not what any consumer does with it.
 
@@ -29,9 +29,11 @@ SPEC-0008 does not declare `requires: [SPEC-0006]`. That edge was omitted so thi
 
 **Relationship to SPEC-0007.** Archetype pools and the trait-affinity map are authored as stable catalog `id` strings, which is why this spec `requires` SPEC-0007 (Equipment Catalog Dataset) — it depends on the catalog's id contract, not on the scraped stat block. The scraped dataset carries no weapon action type and no trait weapon-conditions, so it cannot supply affinity today; ADR-0010 records deriving affinity from the wiki as a considered and deferred option.
 
-**Implementation status.** The capability's core — archetypes — is not implemented. `randomize.js` is still the uniform sampler described above: no archetype table, no weighted selection, no required-trait or affinity handling, `Math.random()` called directly rather than injected, the dollar budget still 80 blind re-rolls, and the UP cap still a greedy accept/skip.
+**Implementation status.** The capability's core — drawing builds from archetypes — is not implemented. The archetype table and trait-affinity map exist as of 2026-12-16 (`client/src/utils/archetypes.js`, #209, validated against the live catalog) but nothing imports them yet, and randomness is injectable (#210). `randomize.js` is otherwise still the uniform sampler described above: no weighted archetype selection, no required-trait or affinity handling, the dollar budget still 80 blind re-rolls, and the UP cap still a greedy accept/skip. Wiring the table into the generator is #211.
 
-Unbuilt: "Every Build Originates From an Archetype", "Archetypes Are Authored as Catalog Ids", "A Required Trait Is Satisfied by the Build That Carries It", "Randomness Is Injectable and Reproducible", "The Dollar Budget Is Searched Within the Chosen Archetype", "The Upgrade-Point Budget Sheds Flavor Before Required Traits", and "Generated Builds Remain Varied".
+Built (2026-12-16): "Archetypes Are Authored as Catalog Ids" (#209) and "Randomness Is Injectable and Reproducible" (#210).
+
+Unbuilt: "Every Build Originates From an Archetype", "A Required Trait Is Satisfied by the Build That Carries It", "The Dollar Budget Is Searched Within the Chosen Archetype", "The Upgrade-Point Budget Sheds Flavor Before Required Traits", and "Generated Builds Remain Varied".
 
 Three requirements are nonetheless *already satisfied, wholly or in part*, incidentally — by the SPEC-0006 and ADR-0015 work rather than by anything done under this capability. This note previously read "Nothing in this capability is implemented", which invited a reader to rebuild them:
 
@@ -77,7 +79,7 @@ Archetype records SHALL live in a dedicated module (`client/src/utils/archetypes
 
 ### Requirement: A Required Trait Is Satisfied by the Build That Carries It
 
-A **trait-affinity map** SHALL declare, for each trait that depends on specific equipment, the set of catalog ids that make that trait live — for example Fanning against the single-action pistols, Levering against the lever-action Winfields, Bolt Thrower against the bows and crossbows, Pitcher against the throwables.
+A **trait-affinity map** SHALL declare, for each trait that depends on specific equipment, the set of catalog ids that make that trait live — for example Fanning against the single-action pistols, Levering against the lever-action Winfields, Bolt Thrower against the crossbows, bomb launchers, and bomb lances (its scraped description names those three; bows are not included — *corrected 2026-12-16, read "the bows and crossbows"*), Pitcher against the throwables.
 
 Every archetype's required-trait list SHALL be satisfiable by that archetype's pools: for each required trait, at least one member of the trait's affinity set MUST be reachable from the archetype's weapon or equipment pools. A generated build SHALL contain, for every required trait it carries, at least one item from that trait's affinity set.
 
