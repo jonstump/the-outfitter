@@ -1,5 +1,5 @@
 ---
-status: approved
+status: implemented
 date: 2026-08-11
 implements: [ADR-0010, ADR-0015]
 requires: [SPEC-0007, SPEC-0003]
@@ -29,7 +29,17 @@ SPEC-0008 does not declare `requires: [SPEC-0006]`. That edge was omitted so thi
 
 **Relationship to SPEC-0007.** Archetype pools and the trait-affinity map are authored as stable catalog `id` strings, which is why this spec `requires` SPEC-0007 (Equipment Catalog Dataset) — it depends on the catalog's id contract, not on the scraped stat block. The scraped dataset carries no weapon action type and no trait weapon-conditions, so it cannot supply affinity today; ADR-0010 records deriving affinity from the wiki as a considered and deferred option.
 
-**Implementation status.** The capability's core — drawing builds from archetypes — is not implemented. The archetype table and trait-affinity map exist as of 2026-12-16 (`client/src/utils/archetypes.js`, #209, validated against the live catalog) but nothing imports them yet, and randomness is injectable (#210). `randomize.js` is otherwise still the uniform sampler described above: no weighted archetype selection, no required-trait or affinity handling, the dollar budget still 80 blind re-rolls, and the UP cap still a greedy accept/skip. Wiring the table into the generator is #211.
+**Implementation status.** ***Implemented 2026-12-18*** by #211 (PR #545), on top of #209 (the archetype table, PR #542), #210 (the injected `rng`, PR #541) and #226 (the trait-cap requirement, PR #544). Every requirement below is built and pinned by tests in `client/src/utils/randomize.test.js` and `client/src/utils/randomizeArchetypes.test.js`. `randomize.js` now selects a weighted archetype first. It then draws weapons, required-then-flavor traits and equipment from that archetype's pools, and searches the dollar budget within that archetype. `EQUIP_FILL_GUARD` and the 80 blind re-rolls are gone.
+
+Line citations into `randomize.js` elsewhere in this spec, in the Overview, in the paragraph below, and in the 2026-08 and 2026-12-15/18 notes, describe the **pre-#545** uniform sampler. They are kept as the record of the defect this capability closed, not as pointers into the current file.
+
+Three behaviours of the shipped generator are worth knowing. They are consistent with the requirements but not spelled out by them:
+
+- **Grid feasibility exchanges an archetype.** An archetype whose required traits cannot be satisfied within the free equipment cells is exchanged, just as one over `upBudget` or `TRAIT_MAX` is. Demolitionist's Pitcher needs a consumable placed, so with one free cell it is exchanged. See the clause added to "Equipment Fill Respects Grid Capacity and Existing Item Rules".
+- **Flavor traits are coherent too.** In non-`wildcard` builds, a flavor trait whose affinity set the drawn build does not meet is dropped rather than carried.
+- **Quartermaster is reachable only through `wildcard`.** No authored archetype lists it, so it appears far less often than under the old generator's independent 30% roll: 14 builds in 4000 in review. The "Quartermaster widens the cap" scenario is therefore exercised in tests with a synthetic archetype. Whether an authored archetype should carry Quartermaster is a question for the archetype table (`client/src/utils/archetypes.js`), not for this spec.
+
+*Status as of 2026-12-16, kept as history:* The capability's core — drawing builds from archetypes — is not implemented. The archetype table and trait-affinity map exist as of 2026-12-16 (`client/src/utils/archetypes.js`, #209, validated against the live catalog) but nothing imports them yet, and randomness is injectable (#210). `randomize.js` is otherwise still the uniform sampler described above: no weighted archetype selection, no required-trait or affinity handling, the dollar budget still 80 blind re-rolls, and the UP cap still a greedy accept/skip. Wiring the table into the generator is #211.
 
 Built (2026-12-16): "Archetypes Are Authored as Catalog Ids" (#209) and "Randomness Is Injectable and Reproducible" (#210).
 
@@ -200,6 +210,8 @@ The generated build SHALL occupy no more than `slotMax` equipment cells. It SHAL
 The requirement is now phrased against "whatever predicate the reducer enforces" rather than naming `consCount`, so the generator and the builder cannot drift apart the way this requirement and SPEC-0006 did.
 
 Equipment fill SHALL draw from the selected archetype's tool and consumable pools and SHALL terminate deterministically — the fill MUST NOT rely on an iteration guard to exit.
+
+When an archetype's required traits cannot all be satisfied within the free cells (for example, a required trait whose affinity set is met only by a consumable, with no free cell left after the First Aid Kit), the archetype SHALL be exchanged exactly as one whose required traits exceed `upBudget` is, and SHALL NOT be returned with an unsatisfied required trait. *Added 2026-12-18, recording the behaviour #211 shipped (PR #545).*
 
 #### Scenario: Capacity is never exceeded
 
