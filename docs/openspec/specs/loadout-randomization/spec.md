@@ -2,7 +2,7 @@
 status: approved
 date: 2026-08-11
 implements: [ADR-0010, ADR-0015]
-requires: [SPEC-0007]
+requires: [SPEC-0007, SPEC-0003]
 ---
 
 # SPEC-0008: Loadout Randomization
@@ -35,10 +35,11 @@ Built (2026-12-16): "Archetypes Are Authored as Catalog Ids" (#209) and "Randomn
 
 Unbuilt: "Every Build Originates From an Archetype", "A Required Trait Is Satisfied by the Build That Carries It", "The Dollar Budget Is Searched Within the Chosen Archetype", "The Upgrade-Point Budget Sheds Flavor Before Required Traits", and "Generated Builds Remain Varied".
 
-Three requirements are nonetheless *already satisfied, wholly or in part*, incidentally — by the SPEC-0006 and ADR-0015 work rather than by anything done under this capability. This note previously read "Nothing in this capability is implemented", which invited a reader to rebuild them:
+Four requirements are nonetheless *already satisfied, wholly or in part*, incidentally — by the SPEC-0006 and ADR-0015 work rather than by anything done under this capability. This note previously read "Nothing in this capability is implemented", which invited a reader to rebuild them:
 
 - **"Weapon Size Caps Are Honored"** — satisfied. The cap is `5 + Quartermaster`, the primary is filtered to that cap and the secondary to the remainder, and `weapons` always has exactly two elements. One caveat for whoever implements the archetype draw: the primary filter reserves a point (`size <= cap - 1`), so with size-1 weapons in the catalog a secondary always fits and the `null`-secondary path the requirement describes is currently unreachable. The scenario is not falsifiable against today's generator.
 - **"Equipment Fill Respects Grid Capacity and Existing Item Rules"** — satisfied except for the archetype pools. The fill honours `slotMax` and blocked cells, always places the First Aid Kit resolved by its stable `first-aid-kit` id, refuses a duplicate tool, and enforces the four-per-cap-category limit through `consAllowed`, the same predicate the reducer uses. Also *not* satisfied: terminating without a guard — `EQUIP_FILL_GUARD`, declared at `randomize.js:7` and consulted at `:99` *(line citation corrected 2026-08-17, was 69)*, is exactly the iteration guard this requirement forbids.
+- **"Generated Builds Hold At Most Fifteen Traits"**: satisfied today (added 2026-12-18, #226). The trait draw is clamped by `TRAIT_MAX` at `randomize.js:50`. The requirement exists so that #211's rewrite keeps the clamp.
 - **"The Returned Payload Is Store-Acceptable"** — ***satisfied again as of 2026-12-15: the requirement was amended to match the generator, not the other way round.*** The 2026-08-17 note that follows is kept as the record of the drift. *Original note:* ***no longer satisfied, corrected 2026-08-17 per `/sdd:audit`.*** This bullet previously said the generator "gives ammo `-1` or an index valid for that weapon's own class," which was true when written but stopped being true when #344 (SPEC-0010) switched every reader, including the randomizer, off that shape. `mkAmmo()` (`randomize.js:81-89`) now returns `ammo: [id|null, id|null]` — a two-slot array of stable round ids drawn from `ammoSlotsFor()`'s per-weapon groups — which is the wire-format-4 shape SPEC-0010 requires, not the `{i, a}`/`-1` shape this requirement's own text (below) still describes. This is now a genuine spec-vs-spec contradiction: SPEC-0010's cross-spec amendment list (`per-weapon-ammo/spec.md`) never named this spec, so the drift was never queued as work. *Resolved 2026-12-15, ahead of #211:* the requirement below now states the two-slot id contract SPEC-0010 established, and its scenario is pinned by two tests in `randomize.test.js`: "never selects an ammo id outside the weapon's own accepted list" and "emits the two-slot ammo shape and never fills a slot the weapon does not have". Everything else in this bullet — `{ weapons, equip, traits }`, omitted `name`/`blocked`, stable-id traits — remains accurate.
 
 Read that as an inventory of what a future implementation must *preserve*, not as progress toward the archetype model.
@@ -171,6 +172,24 @@ When an archetype's required traits alone exceed `upBudget`, the generator SHALL
 
 - **WHEN** `upBudgetOn` is false
 - **THEN** trait selection is unconstrained by UP and `upTotal` of the result may exceed any value
+
+### Requirement: Generated Builds Hold At Most Fifteen Traits
+
+The generator SHALL NOT return a build holding more traits than SPEC-0003 REQ "A Loadout Holds At Most Fifteen Traits" permits (ADR-0012: "Generation SHALL draw within the bound"). The bound SHALL be read from `TRAIT_MAX` (`client/src/utils/calc.js`), not restated as a literal. It applies to the combined required-plus-flavor list, whatever an archetype declares, and holds whether `upBudgetOn` is true or false.
+
+When an archetype's required traits alone exceed `TRAIT_MAX`, the archetype SHALL be treated as unaffordable and exchanged exactly as an archetype whose required traits exceed `upBudget` is, never truncated to a partial required list.
+
+*Added 2026-12-18 (#226), before #211 rewrites the generator.* The pre-archetype generator already honours this bound — the trait draw at `randomize.js:50` is clamped by `TRAIT_MAX - traits.length` — but no requirement here carried it, so the archetype rewrite could drop the clamp with no scenario failing. SPEC-0003 is now declared in `requires:` for this reason.
+
+#### Scenario: No generated build exceeds the trait cap
+
+- **WHEN** a build is generated from any archetype, with any combination of `budgetOn` and `upBudgetOn`
+- **THEN** it holds at most `TRAIT_MAX` traits
+
+#### Scenario: An archetype with too many required traits is exchanged, not truncated
+
+- **WHEN** the selected archetype's required traits number more than `TRAIT_MAX`
+- **THEN** a different archetype is selected whose required traits fit, or `wildcard` is used, and the returned build carries a complete required-trait list
 
 ### Requirement: Equipment Fill Respects Grid Capacity and Existing Item Rules
 
